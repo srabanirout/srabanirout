@@ -1,0 +1,73 @@
+# Place this file beside the DAG in the Composer dags/ folder.
+gcp:
+  project_id: "helpful-cosine-398010"
+  dataset_id: "event_based_trigger_sravani"
+  location: "us-east4"  # must match the BigQuery dataset location (your batch form uses us-east4)
+
+gcs:
+  bucket: "event-based-trigger-sravani"
+  source_prefix: "source-files/"
+  archive_prefix: "archive/"
+
+schedule:
+  cron: "0 5 * * *"
+  timezone: "Asia/Kolkata"
+
+bigquery:
+  target_table: "processed_sales_data"
+  source_table_prefix: ""  # Each CSV becomes a table named after its filename.
+  create_target_if_missing: true
+  audit_table: "audit_table"      # one row per file per attempt (status, rows, timings, errors)
+  metadata_table: "metadata_table"    # one row per file per attempt (GCS details, archive path)
+
+# Email notifications (HTML emails sent directly over SMTP from the DAG).
+notification:
+  enabled: true
+  email_to:
+    - "venkata.sreeram07@gmail.com"
+  skip_when_no_files: true   # event-based runs that find no files send no email
+  smtp:
+    host: "smtp.gmail.com"
+    port: 587                # 587 = STARTTLS, 465 = SSL
+    user: "srabanirout78@gmail.com"
+    app_password: "vfwsasphwokuyffe"   # Gmail app password (16 chars); can be overridden by Airflow Variable smtp_app_password
+    from_name: "Sales Data Pipeline"
+
+# One DAG run per upload burst: the Cloud Run function keeps a lock object in the bucket while a burst is open,
+# so every file uploaded meanwhile joins the same run. The DAG waits until uploads go quiet, then closes the burst.
+batching:
+  quiet_seconds: 30                              # no new upload for this long = the burst is complete
+  max_wait_seconds: 300                          # never wait longer than this
+  lock_object: "dataproc/locks/open_burst.json"  # kept by the Cloud Run function while a burst is open (same default in main.py)
+
+# Dataproc Serverless (the pipeline runs as a PySpark batch submitted by the DAG).
+dataproc:
+  region: "us-east4"               # same region as Composer (us-east4); keep the bucket in the same region if you can
+  runtime_version: "1.2"           # 1.2 documents google-cloud-bigquery + google-cloud-storage as pre-installed
+  # service_account: "dataproc-batch@helpful-cosine-398010.iam.gserviceaccount.com"  # optional (default: Compute Engine default SA)
+  # subnetwork_uri: "projects/helpful-cosine-398010/regions/us-east4/subnetworks/default"  # needs Private Google Access
+  script_uri: "gs://event-based-trigger-sravani/dataproc/scripts/sales_csv_batch_job.py"   # the DAG uploads sales_csv_batch_job.py here on every run
+  temp_bucket: "event-based-trigger-sravani"     # used by the BigQuery connector for staging loads
+  summary_prefix: "dataproc/summaries/"          # the job writes its JSON run summary here
+  timeout_minutes: 120
+  schedule_cron: null              # DAG gcs_sales_csv_to_bigquery_dataproc_sravani: null = event/manual triggers only
+  properties:
+    spark.dynamicAllocation.maxExecutors: "4"    # cap cost for small daily files
+
+# CSV column order and types from the supplied sample file.
+source_schema:
+  - {name: "Transaction_ID", type: "STRING"}
+  - {name: "Date", type: "DATE"}
+  - {name: "Time", type: "TIME"}
+  - {name: "Store_ID", type: "STRING"}
+  - {name: "Store_Location", type: "STRING"}
+  - {name: "Product_ID", type: "STRING"}
+  - {name: "Product_Name", type: "STRING"}
+  - {name: "Category", type: "STRING"}
+  - {name: "Quantity", type: "INT64"}
+  - {name: "Unit_Price", type: "NUMERIC"}
+  - {name: "Discount_Percent", type: "NUMERIC"}
+  - {name: "Total_Amount", type: "NUMERIC"}
+  - {name: "Payment_Method", type: "STRING"}
+  - {name: "Customer_Type", type: "STRING"}
+  - {name: "Cashier_ID", type: "STRING"}

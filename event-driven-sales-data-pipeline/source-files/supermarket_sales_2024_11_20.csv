@@ -1,0 +1,1261 @@
+Transaction_ID,Date,Time,Store_ID,Store_Location,Product_ID,Product_Name,Category,Quantity,Unit_Price,Discount_Percent,Total_Amount,Payment_Method,Customer_Type,Cashier_ID
+T8000000,2024-11-20,08:00:29,S005,Southgate,P1017,Cola 2L,Beverages,3,2.80,0,8.40,Debit Card,Non-Member,C115
+T8000001,2024-11-20,08:00:57,S003,North Plaza,P1026,Rice 2kg,Pantry,3,6.19,10,16.71,Credit Card,Non-Member,C119
+T8000002,2024-11-20,08:01:38,S001,Downtown,P1012,Chicken Breast 1kg,Meat,2,13.03,0,26.06,Debit Card,Non-Member,C118
+T8000003,2024-11-20,08:01:50,S002,Westside Mall,P1024,Cookies 300g,Snacks,2,4.27,10,7.69,Mobile Wallet,Member,C109
+T8000004,2024-11-20,08:02:11,S003,North Plaza,P1027,Olive Oil 1L,Pantry,1,10.59,0,10.59,Cash,Non-Member,C118
+T8000005,2024-11-20,08:02:36,S005,Southgate,P1015,Shrimp 500g,Seafood,2,12.27,0,24.54,Mobile Wallet,Member,C101
+T8000006,2024-11-20,08:02:39,S001,Downtown,P1003,Greek Yogurt 500g,Dairy,5,4.49,0,22.45,Mobile Wallet,Member,C103
+T8000007,2024-11-20,08:03:32,S002,Westside Mall,P1024,Cookies 300g,Snacks,2,5.08,0,10.16,Gift Card,Non-Member,C102
+T8000008,2024-11-20,08:03:58,S005,Southgate,P1032,Toothpaste 100ml,Personal Care,6,4.00,0,24.00,Gift Card,Member,C111
+T8000009,2024-11-20,08:04:58,S001,Downtown,P1005,White Bread Loaf,Bakery,4,2.48,0,9.92,Cash,Member,C110
+T8000010,2024-11-20,08:05:18,S004,East Market,P1019,Coffee Beans 500g,Beverages,1,13.02,5,12.37,Gift Card,Non-Member,C108
+T8000011,2024-11-20,08:05:39,S001,Downtown,P1019,Coffee Beans 500g,Beverages,1,12.57,5,11.94,Gift Card,Non-Member,C118
+T8000012,2024-11-20,08:05:56,S005,Southgate,P1019,Coffee Beans 500g,Beverages,3,13.97,10,37.72,Mobile Wallet,Member,C116
+T8000013,2024-11-20,08:06:42,S005,Southgate,P1033,Shampoo 400ml,Personal Care,4,7.35,0,29.40,Debit Card,Member,C110
+T8000014,2024-11-20,08:07:17,S004,East Market,P1014,Salmon Fillet 500g,Seafood,1,15.19,10,13.67,Mobile Wallet,Non-Member,C114
+T8000015,2024-11-20,08:08:32,S005,Southgate,P1036,Ice Cream 1L,Frozen,5,5.81,0,29.05,Mobile Wallet,Member,C104
+T8000016,2024-11-20,08:10:56,S002,Westside Mall,P1039,Cereal 500g,Pantry,2,4.77,0,9.54,Mobile Wallet,Member,C117
+T8000017,2024-11-20,08:11:27,S005,Southgate,P1015,Shrimp 500g,Seafood,2,11.90,10,21.42,Cash,Non-Member,C101
+T8000018,2024-11-20,08:11:44,S001,Downtown,P1033,Shampoo 400ml,Personal Care,1,7.69,0,7.69,Cash,Member,C112
+T8000019,2024-11-20,08:11:51,S005,Southgate,P1017,Cola 2L,Beverages,6,2.70,0,16.20,Cash,Member,C116
+T8000020,2024-11-20,08:11:54,S004,East Market,P1037,Frozen Veggies 1kg,Frozen,1,4.57,0,4.57,Credit Card,Member,C106
+T8000021,2024-11-20,08:12:05,S001,Downtown,P1004,Butter 250g,Dairy,1,4.96,0,4.96,Mobile Wallet,Non-Member,C102
+T8000022,2024-11-20,08:13:13,S002,Westside Mall,P1030,Paper Towels 6pk,Household,4,8.37,10,30.13,Debit Card,Member,C105
+T8000023,2024-11-20,08:13:16,S003,North Plaza,P1029,Dish Soap 750ml,Household,2,4.11,0,8.22,Debit Card,Non-Member,C107
+T8000024,2024-11-20,08:13:50,S002,Westside Mall,P1003,Greek Yogurt 500g,Dairy,1,4.41,20,3.53,Debit Card,Member,C114
+T8000025,2024-11-20,08:14:10,S001,Downtown,P1016,Orange Juice 1L,Beverages,2,4.27,0,8.54,Gift Card,Non-Member,C113
+T8000026,2024-11-20,08:15:07,S002,Westside Mall,P1010,Tomatoes 1kg,Produce,1,3.65,15,3.10,Debit Card,Member,C113
+T8000027,2024-11-20,08:15:08,S005,Southgate,P1002,Cheddar Cheese 200g,Dairy,1,5.38,0,5.38,Mobile Wallet,Member,C116
+T8000028,2024-11-20,08:16:57,S003,North Plaza,P1005,White Bread Loaf,Bakery,3,2.32,10,6.26,Debit Card,Member,C120
+T8000029,2024-11-20,08:17:02,S003,North Plaza,P1026,Rice 2kg,Pantry,3,5.90,0,17.70,Debit Card,Member,C104
+T8000030,2024-11-20,08:17:24,S001,Downtown,P1020,Green Tea 25 bags,Beverages,5,4.15,5,19.71,Mobile Wallet,Member,C102
+T8000031,2024-11-20,08:18:11,S002,Westside Mall,P1038,Eggs 12pk,Dairy,2,4.99,0,9.98,Debit Card,Member,C108
+T8000032,2024-11-20,08:19:24,S004,East Market,P1039,Cereal 500g,Pantry,1,4.88,15,4.15,Gift Card,Non-Member,C103
+T8000033,2024-11-20,08:20:39,S005,Southgate,P1003,Greek Yogurt 500g,Dairy,3,4.66,0,13.98,Mobile Wallet,Non-Member,C113
+T8000034,2024-11-20,08:20:48,S003,North Plaza,P1001,Whole Milk 1L,Dairy,2,3.47,0,6.94,Debit Card,Member,C105
+T8000035,2024-11-20,08:22:02,S002,Westside Mall,P1015,Shrimp 500g,Seafood,2,13.12,5,24.93,Mobile Wallet,Member,C110
+T8000036,2024-11-20,08:22:05,S004,East Market,P1001,Whole Milk 1L,Dairy,2,3.63,0,7.26,Debit Card,Member,C118
+T8000037,2024-11-20,08:24:19,S001,Downtown,P1021,Potato Chips 150g,Snacks,6,3.53,10,19.06,Gift Card,Member,C101
+T8000038,2024-11-20,08:24:46,S005,Southgate,P1037,Frozen Veggies 1kg,Frozen,1,5.13,0,5.13,Gift Card,Non-Member,C112
+T8000039,2024-11-20,08:25:26,S002,Westside Mall,P1010,Tomatoes 1kg,Produce,4,3.17,0,12.68,Gift Card,Member,C114
+T8000040,2024-11-20,08:25:29,S003,North Plaza,P1021,Potato Chips 150g,Snacks,2,3.11,25,4.67,Debit Card,Member,C110
+T8000041,2024-11-20,08:25:45,S002,Westside Mall,P1039,Cereal 500g,Pantry,6,4.89,0,29.34,Mobile Wallet,Member,C120
+T8000042,2024-11-20,08:25:58,S005,Southgate,P1032,Toothpaste 100ml,Personal Care,4,3.96,5,15.05,Cash,Member,C112
+T8000043,2024-11-20,08:26:29,S001,Downtown,P1017,Cola 2L,Beverages,1,2.89,5,2.75,Cash,Member,C119
+T8000044,2024-11-20,08:26:51,S003,North Plaza,P1005,White Bread Loaf,Bakery,1,2.45,5,2.33,Cash,Member,C104
+T8000045,2024-11-20,08:26:59,S001,Downtown,P1009,Apples 1kg,Produce,2,3.07,20,4.91,Debit Card,Member,C107
+T8000046,2024-11-20,08:27:30,S002,Westside Mall,P1011,Spinach 250g,Produce,1,2.06,0,2.06,Gift Card,Member,C103
+T8000047,2024-11-20,08:27:33,S004,East Market,P1023,Mixed Nuts 250g,Snacks,4,7.55,15,25.67,Credit Card,Member,C104
+T8000048,2024-11-20,08:28:31,S002,Westside Mall,P1024,Cookies 300g,Snacks,4,4.58,0,18.32,Gift Card,Member,C106
+T8000049,2024-11-20,08:28:51,S004,East Market,P1014,Salmon Fillet 500g,Seafood,2,15.92,25,23.88,Gift Card,Non-Member,C105
+T8000050,2024-11-20,08:29:28,S001,Downtown,P1022,Chocolate Bar,Snacks,2,2.01,0,4.02,Debit Card,Member,C107
+T8000051,2024-11-20,08:29:38,S002,Westside Mall,P1029,Dish Soap 750ml,Household,6,4.01,20,19.25,Credit Card,Member,C120
+T8000052,2024-11-20,08:29:44,S003,North Plaza,P1038,Eggs 12pk,Dairy,2,4.48,0,8.96,Credit Card,Member,C119
+T8000053,2024-11-20,08:30:00,S004,East Market,P1005,White Bread Loaf,Bakery,1,2.49,0,2.49,Credit Card,Member,C103
+T8000054,2024-11-20,08:31:58,S001,Downtown,P1006,Croissant Pack,Bakery,2,7.07,0,14.14,Mobile Wallet,Non-Member,C102
+T8000055,2024-11-20,08:33:30,S005,Southgate,P1032,Toothpaste 100ml,Personal Care,1,3.79,0,3.79,Gift Card,Member,C112
+T8000056,2024-11-20,08:33:39,S002,Westside Mall,P1001,Whole Milk 1L,Dairy,1,3.51,5,3.33,Debit Card,Non-Member,C114
+T8000057,2024-11-20,08:34:01,S003,North Plaza,P1018,Mineral Water 1.5L,Beverages,4,1.16,10,4.18,Gift Card,Member,C111
+T8000058,2024-11-20,08:35:04,S002,Westside Mall,P1011,Spinach 250g,Produce,6,2.35,0,14.10,Cash,Member,C111
+T8000059,2024-11-20,08:36:32,S005,Southgate,P1022,Chocolate Bar,Snacks,6,2.25,5,12.83,Debit Card,Member,C115
+T8000060,2024-11-20,08:37:05,S003,North Plaza,P1038,Eggs 12pk,Dairy,4,4.90,20,15.68,Cash,Non-Member,C111
+T8000061,2024-11-20,08:37:32,S003,North Plaza,P1016,Orange Juice 1L,Beverages,1,4.06,10,3.65,Debit Card,Non-Member,C110
+T8000062,2024-11-20,08:37:36,S001,Downtown,P1030,Paper Towels 6pk,Household,3,9.30,10,25.11,Cash,Member,C115
+T8000063,2024-11-20,08:37:49,S002,Westside Mall,P1029,Dish Soap 750ml,Household,1,4.41,0,4.41,Debit Card,Member,C120
+T8000064,2024-11-20,08:38:12,S003,North Plaza,P1035,Frozen Pizza,Frozen,1,6.56,0,6.56,Debit Card,Member,C108
+T8000065,2024-11-20,08:38:13,S004,East Market,P1031,Laundry Detergent 2L,Household,4,12.91,0,51.64,Mobile Wallet,Non-Member,C119
+T8000066,2024-11-20,08:38:20,S002,Westside Mall,P1038,Eggs 12pk,Dairy,3,4.61,10,12.45,Credit Card,Member,C103
+T8000067,2024-11-20,08:40:08,S003,North Plaza,P1002,Cheddar Cheese 200g,Dairy,3,5.48,10,14.80,Credit Card,Member,C115
+T8000068,2024-11-20,08:40:47,S004,East Market,P1001,Whole Milk 1L,Dairy,2,3.62,0,7.24,Mobile Wallet,Non-Member,C101
+T8000069,2024-11-20,08:42:22,S004,East Market,P1019,Coffee Beans 500g,Beverages,1,13.00,0,13.00,Cash,Non-Member,C118
+T8000070,2024-11-20,08:42:35,S002,Westside Mall,P1031,Laundry Detergent 2L,Household,2,13.73,0,27.46,Debit Card,Member,C108
+T8000071,2024-11-20,08:42:43,S001,Downtown,P1037,Frozen Veggies 1kg,Frozen,1,4.84,0,4.84,Cash,Member,C101
+T8000072,2024-11-20,08:43:05,S002,Westside Mall,P1015,Shrimp 500g,Seafood,3,13.61,0,40.83,Mobile Wallet,Member,C110
+T8000073,2024-11-20,08:43:39,S001,Downtown,P1038,Eggs 12pk,Dairy,1,4.74,0,4.74,Gift Card,Member,C119
+T8000074,2024-11-20,08:43:47,S003,North Plaza,P1013,Ground Beef 1kg,Meat,3,8.90,15,22.70,Cash,Member,C113
+T8000075,2024-11-20,08:44:29,S002,Westside Mall,P1024,Cookies 300g,Snacks,2,4.32,0,8.64,Debit Card,Non-Member,C114
+T8000076,2024-11-20,08:44:43,S002,Westside Mall,P1007,Bagels 6pk,Bakery,3,5.20,0,15.60,Cash,Member,C103
+T8000077,2024-11-20,08:45:02,S005,Southgate,P1017,Cola 2L,Beverages,2,2.66,25,3.99,Gift Card,Member,C105
+T8000078,2024-11-20,08:46:23,S004,East Market,P1009,Apples 1kg,Produce,4,2.96,0,11.84,Debit Card,Member,C103
+T8000079,2024-11-20,08:46:30,S005,Southgate,P1004,Butter 250g,Dairy,1,5.09,10,4.58,Debit Card,Non-Member,C106
+T8000080,2024-11-20,08:46:59,S002,Westside Mall,P1008,Bananas 1kg,Produce,1,1.41,0,1.41,Mobile Wallet,Non-Member,C106
+T8000081,2024-11-20,08:47:26,S005,Southgate,P1034,Hand Soap 300ml,Personal Care,5,3.49,0,17.45,Gift Card,Member,C113
+T8000082,2024-11-20,08:48:04,S001,Downtown,P1025,Pasta 500g,Pantry,2,2.34,0,4.68,Debit Card,Non-Member,C115
+T8000083,2024-11-20,08:48:06,S003,North Plaza,P1008,Bananas 1kg,Produce,2,1.19,15,2.02,Credit Card,Member,C103
+T8000084,2024-11-20,08:48:24,S002,Westside Mall,P1016,Orange Juice 1L,Beverages,1,4.11,0,4.11,Cash,Member,C114
+T8000085,2024-11-20,08:48:25,S004,East Market,P1007,Bagels 6pk,Bakery,1,4.89,0,4.89,Gift Card,Non-Member,C103
+T8000086,2024-11-20,08:48:32,S004,East Market,P1028,Tomato Sauce 500g,Pantry,3,3.44,15,8.77,Gift Card,Non-Member,C118
+T8000087,2024-11-20,08:48:37,S003,North Plaza,P1011,Spinach 250g,Produce,2,2.24,10,4.03,Credit Card,Non-Member,C113
+T8000088,2024-11-20,08:48:52,S001,Downtown,P1026,Rice 2kg,Pantry,1,6.51,0,6.51,Mobile Wallet,Member,C111
+T8000089,2024-11-20,08:48:54,S002,Westside Mall,P1005,White Bread Loaf,Bakery,1,2.30,10,2.07,Cash,Member,C116
+T8000090,2024-11-20,08:52:01,S002,Westside Mall,P1014,Salmon Fillet 500g,Seafood,1,14.17,0,14.17,Cash,Non-Member,C114
+T8000091,2024-11-20,08:52:27,S002,Westside Mall,P1032,Toothpaste 100ml,Personal Care,6,3.73,5,21.26,Credit Card,Non-Member,C116
+T8000092,2024-11-20,08:54:28,S002,Westside Mall,P1025,Pasta 500g,Pantry,2,2.39,0,4.78,Debit Card,Member,C103
+T8000093,2024-11-20,08:54:52,S005,Southgate,P1009,Apples 1kg,Produce,2,3.19,20,5.10,Cash,Member,C104
+T8000094,2024-11-20,08:55:06,S002,Westside Mall,P1021,Potato Chips 150g,Snacks,3,3.41,0,10.23,Debit Card,Member,C105
+T8000095,2024-11-20,08:56:27,S001,Downtown,P1018,Mineral Water 1.5L,Beverages,4,1.19,0,4.76,Gift Card,Member,C106
+T8000096,2024-11-20,08:56:29,S004,East Market,P1012,Chicken Breast 1kg,Meat,4,12.48,0,49.92,Credit Card,Non-Member,C105
+T8000097,2024-11-20,08:56:36,S004,East Market,P1018,Mineral Water 1.5L,Beverages,1,1.12,20,0.90,Debit Card,Non-Member,C116
+T8000098,2024-11-20,08:56:57,S005,Southgate,P1014,Salmon Fillet 500g,Seafood,1,14.30,15,12.16,Cash,Member,C101
+T8000099,2024-11-20,08:57:13,S003,North Plaza,P1009,Apples 1kg,Produce,2,2.71,10,4.88,Mobile Wallet,Member,C117
+T8000100,2024-11-20,08:57:41,S001,Downtown,P1027,Olive Oil 1L,Pantry,3,10.47,0,31.41,Credit Card,Member,C118
+T8000101,2024-11-20,08:58:27,S003,North Plaza,P1036,Ice Cream 1L,Frozen,2,5.28,10,9.50,Debit Card,Member,C111
+T8000102,2024-11-20,08:59:22,S004,East Market,P1023,Mixed Nuts 250g,Snacks,4,7.54,0,30.16,Mobile Wallet,Non-Member,C101
+T8000103,2024-11-20,09:01:10,S005,Southgate,P1038,Eggs 12pk,Dairy,4,5.27,0,21.08,Cash,Non-Member,C114
+T8000104,2024-11-20,09:01:13,S002,Westside Mall,P1014,Salmon Fillet 500g,Seafood,1,15.16,0,15.16,Mobile Wallet,Non-Member,C120
+T8000105,2024-11-20,09:01:56,S005,Southgate,P1020,Green Tea 25 bags,Beverages,3,4.89,10,13.20,Cash,Non-Member,C111
+T8000106,2024-11-20,09:02:02,S003,North Plaza,P1005,White Bread Loaf,Bakery,2,2.43,0,4.86,Credit Card,Member,C114
+T8000107,2024-11-20,09:03:04,S005,Southgate,P1035,Frozen Pizza,Frozen,1,7.57,20,6.06,Gift Card,Member,C108
+T8000108,2024-11-20,09:04:04,S001,Downtown,P1035,Frozen Pizza,Frozen,2,6.80,10,12.24,Credit Card,Non-Member,C107
+T8000109,2024-11-20,09:04:13,S005,Southgate,P1008,Bananas 1kg,Produce,5,1.31,0,6.55,Cash,Non-Member,C108
+T8000110,2024-11-20,09:07:21,S003,North Plaza,P1014,Salmon Fillet 500g,Seafood,1,14.11,25,10.58,Mobile Wallet,Non-Member,C110
+T8000111,2024-11-20,09:07:29,S001,Downtown,P1039,Cereal 500g,Pantry,6,4.84,10,26.14,Debit Card,Member,C108
+T8000112,2024-11-20,09:07:31,S002,Westside Mall,P1004,Butter 250g,Dairy,2,4.57,0,9.14,Debit Card,Member,C113
+T8000113,2024-11-20,09:08:54,S002,Westside Mall,P1030,Paper Towels 6pk,Household,3,8.77,15,22.36,Credit Card,Non-Member,C110
+T8000114,2024-11-20,09:09:13,S002,Westside Mall,P1001,Whole Milk 1L,Dairy,5,3.63,10,16.34,Cash,Member,C116
+T8000115,2024-11-20,09:10:24,S004,East Market,P1007,Bagels 6pk,Bakery,2,5.14,0,10.28,Credit Card,Non-Member,C108
+T8000116,2024-11-20,09:10:35,S004,East Market,P1022,Chocolate Bar,Snacks,2,2.00,5,3.80,Mobile Wallet,Member,C101
+T8000117,2024-11-20,09:10:59,S001,Downtown,P1037,Frozen Veggies 1kg,Frozen,6,4.91,0,29.46,Gift Card,Non-Member,C101
+T8000118,2024-11-20,09:11:06,S005,Southgate,P1024,Cookies 300g,Snacks,1,4.25,0,4.25,Gift Card,Member,C120
+T8000119,2024-11-20,09:12:28,S005,Southgate,P1040,Honey 500g,Pantry,1,7.78,25,5.84,Gift Card,Member,C118
+T8000120,2024-11-20,09:12:45,S003,North Plaza,P1033,Shampoo 400ml,Personal Care,1,7.12,0,7.12,Gift Card,Non-Member,C119
+T8000121,2024-11-20,09:13:42,S005,Southgate,P1005,White Bread Loaf,Bakery,1,2.65,5,2.52,Credit Card,Non-Member,C103
+T8000122,2024-11-20,09:13:55,S005,Southgate,P1023,Mixed Nuts 250g,Snacks,1,8.10,0,8.10,Mobile Wallet,Member,C109
+T8000123,2024-11-20,09:14:18,S003,North Plaza,P1015,Shrimp 500g,Seafood,3,13.27,5,37.82,Cash,Non-Member,C111
+T8000124,2024-11-20,09:14:46,S003,North Plaza,P1039,Cereal 500g,Pantry,1,5.22,25,3.92,Credit Card,Member,C105
+T8000125,2024-11-20,09:14:52,S001,Downtown,P1029,Dish Soap 750ml,Household,1,4.39,0,4.39,Mobile Wallet,Non-Member,C120
+T8000126,2024-11-20,09:15:03,S005,Southgate,P1030,Paper Towels 6pk,Household,1,8.08,0,8.08,Debit Card,Member,C111
+T8000127,2024-11-20,09:16:20,S005,Southgate,P1031,Laundry Detergent 2L,Household,1,13.37,0,13.37,Gift Card,Non-Member,C106
+T8000128,2024-11-20,09:16:26,S003,North Plaza,P1030,Paper Towels 6pk,Household,4,9.53,5,36.21,Gift Card,Non-Member,C119
+T8000129,2024-11-20,09:17:14,S001,Downtown,P1035,Frozen Pizza,Frozen,3,6.41,0,19.23,Mobile Wallet,Non-Member,C105
+T8000130,2024-11-20,09:17:17,S001,Downtown,P1036,Ice Cream 1L,Frozen,5,5.49,0,27.45,Credit Card,Member,C102
+T8000131,2024-11-20,09:18:00,S003,North Plaza,P1017,Cola 2L,Beverages,2,2.84,0,5.68,Debit Card,Member,C103
+T8000132,2024-11-20,09:19:17,S002,Westside Mall,P1009,Apples 1kg,Produce,3,2.73,0,8.19,Cash,Member,C106
+T8000133,2024-11-20,09:19:50,S004,East Market,P1021,Potato Chips 150g,Snacks,2,2.94,10,5.29,Mobile Wallet,Member,C112
+T8000134,2024-11-20,09:21:03,S003,North Plaza,P1032,Toothpaste 100ml,Personal Care,1,3.47,0,3.47,Debit Card,Member,C114
+T8000135,2024-11-20,09:21:07,S002,Westside Mall,P1003,Greek Yogurt 500g,Dairy,3,4.27,10,11.53,Mobile Wallet,Member,C103
+T8000136,2024-11-20,09:21:15,S003,North Plaza,P1011,Spinach 250g,Produce,3,2.17,0,6.51,Gift Card,Member,C105
+T8000137,2024-11-20,09:21:55,S004,East Market,P1025,Pasta 500g,Pantry,2,2.27,20,3.63,Cash,Member,C116
+T8000138,2024-11-20,09:22:44,S005,Southgate,P1010,Tomatoes 1kg,Produce,4,3.19,0,12.76,Credit Card,Non-Member,C111
+T8000139,2024-11-20,09:23:53,S002,Westside Mall,P1025,Pasta 500g,Pantry,2,2.40,0,4.80,Gift Card,Non-Member,C115
+T8000140,2024-11-20,09:25:25,S003,North Plaza,P1025,Pasta 500g,Pantry,1,2.06,0,2.06,Cash,Member,C115
+T8000141,2024-11-20,09:25:39,S001,Downtown,P1006,Croissant Pack,Bakery,3,7.43,0,22.29,Gift Card,Non-Member,C119
+T8000142,2024-11-20,09:26:23,S001,Downtown,P1008,Bananas 1kg,Produce,1,1.38,0,1.38,Gift Card,Member,C117
+T8000143,2024-11-20,09:26:37,S003,North Plaza,P1038,Eggs 12pk,Dairy,5,4.88,15,20.74,Cash,Non-Member,C118
+T8000144,2024-11-20,09:27:40,S003,North Plaza,P1012,Chicken Breast 1kg,Meat,4,12.38,15,42.09,Debit Card,Member,C119
+T8000145,2024-11-20,09:28:00,S004,East Market,P1031,Laundry Detergent 2L,Household,1,13.28,0,13.28,Mobile Wallet,Member,C112
+T8000146,2024-11-20,09:28:28,S005,Southgate,P1015,Shrimp 500g,Seafood,3,11.88,0,35.64,Mobile Wallet,Member,C111
+T8000147,2024-11-20,09:28:43,S001,Downtown,P1025,Pasta 500g,Pantry,4,2.29,0,9.16,Credit Card,Member,C115
+T8000148,2024-11-20,09:28:58,S002,Westside Mall,P1018,Mineral Water 1.5L,Beverages,1,1.33,20,1.06,Gift Card,Member,C111
+T8000149,2024-11-20,09:30:13,S001,Downtown,P1005,White Bread Loaf,Bakery,3,2.62,5,7.47,Credit Card,Member,C102
+T8000150,2024-11-20,09:30:22,S002,Westside Mall,P1034,Hand Soap 300ml,Personal Care,1,3.10,0,3.10,Debit Card,Non-Member,C115
+T8000151,2024-11-20,09:30:26,S005,Southgate,P1001,Whole Milk 1L,Dairy,1,3.38,0,3.38,Cash,Member,C116
+T8000152,2024-11-20,09:30:52,S004,East Market,P1012,Chicken Breast 1kg,Meat,3,12.95,20,31.08,Mobile Wallet,Member,C104
+T8000153,2024-11-20,09:31:08,S004,East Market,P1007,Bagels 6pk,Bakery,1,5.40,5,5.13,Mobile Wallet,Member,C103
+T8000154,2024-11-20,09:31:28,S003,North Plaza,P1039,Cereal 500g,Pantry,1,5.13,0,5.13,Mobile Wallet,Non-Member,C112
+T8000155,2024-11-20,09:32:24,S005,Southgate,P1020,Green Tea 25 bags,Beverages,5,4.70,0,23.50,Gift Card,Non-Member,C114
+T8000156,2024-11-20,09:32:25,S002,Westside Mall,P1020,Green Tea 25 bags,Beverages,3,4.84,0,14.52,Gift Card,Member,C112
+T8000157,2024-11-20,09:32:27,S003,North Plaza,P1031,Laundry Detergent 2L,Household,1,12.80,5,12.16,Credit Card,Non-Member,C119
+T8000158,2024-11-20,09:32:43,S001,Downtown,P1012,Chicken Breast 1kg,Meat,4,12.24,0,48.96,Credit Card,Non-Member,C117
+T8000159,2024-11-20,09:32:52,S004,East Market,P1032,Toothpaste 100ml,Personal Care,1,3.41,0,3.41,Mobile Wallet,Member,C113
+T8000160,2024-11-20,09:33:50,S003,North Plaza,P1025,Pasta 500g,Pantry,3,2.11,0,6.33,Mobile Wallet,Member,C105
+T8000161,2024-11-20,09:34:43,S005,Southgate,P1018,Mineral Water 1.5L,Beverages,1,1.32,10,1.19,Credit Card,Member,C102
+T8000162,2024-11-20,09:36:04,S001,Downtown,P1039,Cereal 500g,Pantry,3,5.36,5,15.28,Mobile Wallet,Member,C105
+T8000163,2024-11-20,09:36:34,S005,Southgate,P1039,Cereal 500g,Pantry,1,4.98,15,4.23,Mobile Wallet,Non-Member,C104
+T8000164,2024-11-20,09:37:54,S003,North Plaza,P1018,Mineral Water 1.5L,Beverages,1,1.12,0,1.12,Credit Card,Member,C107
+T8000165,2024-11-20,09:38:45,S002,Westside Mall,P1018,Mineral Water 1.5L,Beverages,1,1.25,0,1.25,Cash,Member,C119
+T8000166,2024-11-20,09:39:15,S002,Westside Mall,P1018,Mineral Water 1.5L,Beverages,2,1.18,5,2.24,Gift Card,Member,C108
+T8000167,2024-11-20,09:39:39,S001,Downtown,P1037,Frozen Veggies 1kg,Frozen,1,4.98,10,4.48,Cash,Non-Member,C104
+T8000168,2024-11-20,09:40:09,S005,Southgate,P1008,Bananas 1kg,Produce,6,1.34,10,7.24,Gift Card,Member,C111
+T8000169,2024-11-20,09:40:40,S002,Westside Mall,P1005,White Bread Loaf,Bakery,1,2.64,15,2.24,Gift Card,Member,C102
+T8000170,2024-11-20,09:41:15,S004,East Market,P1023,Mixed Nuts 250g,Snacks,1,8.02,0,8.02,Gift Card,Non-Member,C111
+T8000171,2024-11-20,09:41:16,S001,Downtown,P1038,Eggs 12pk,Dairy,2,4.53,0,9.06,Debit Card,Member,C116
+T8000172,2024-11-20,09:41:18,S004,East Market,P1033,Shampoo 400ml,Personal Care,3,6.85,15,17.47,Debit Card,Non-Member,C115
+T8000173,2024-11-20,09:41:52,S001,Downtown,P1007,Bagels 6pk,Bakery,2,5.25,5,9.98,Gift Card,Member,C107
+T8000174,2024-11-20,09:41:57,S004,East Market,P1021,Potato Chips 150g,Snacks,3,3.06,0,9.18,Credit Card,Member,C112
+T8000175,2024-11-20,09:42:42,S001,Downtown,P1012,Chicken Breast 1kg,Meat,4,11.01,0,44.04,Mobile Wallet,Member,C114
+T8000176,2024-11-20,09:43:14,S001,Downtown,P1022,Chocolate Bar,Snacks,2,2.07,15,3.52,Gift Card,Member,C106
+T8000177,2024-11-20,09:43:35,S002,Westside Mall,P1027,Olive Oil 1L,Pantry,3,11.60,0,34.80,Mobile Wallet,Member,C117
+T8000178,2024-11-20,09:43:45,S004,East Market,P1036,Ice Cream 1L,Frozen,6,5.84,5,33.29,Cash,Non-Member,C115
+T8000179,2024-11-20,09:44:03,S004,East Market,P1003,Greek Yogurt 500g,Dairy,1,4.08,0,4.08,Mobile Wallet,Non-Member,C107
+T8000180,2024-11-20,09:44:09,S005,Southgate,P1016,Orange Juice 1L,Beverages,6,3.60,20,17.28,Credit Card,Non-Member,C113
+T8000181,2024-11-20,09:44:24,S001,Downtown,P1030,Paper Towels 6pk,Household,5,9.09,0,45.45,Gift Card,Member,C108
+T8000182,2024-11-20,09:44:45,S002,Westside Mall,P1029,Dish Soap 750ml,Household,2,4.40,0,8.80,Credit Card,Member,C105
+T8000183,2024-11-20,09:46:10,S001,Downtown,P1034,Hand Soap 300ml,Personal Care,4,3.71,10,13.36,Credit Card,Non-Member,C117
+T8000184,2024-11-20,09:46:45,S005,Southgate,P1031,Laundry Detergent 2L,Household,4,12.31,20,39.39,Debit Card,Non-Member,C109
+T8000185,2024-11-20,09:47:44,S005,Southgate,P1027,Olive Oil 1L,Pantry,2,10.50,5,19.95,Debit Card,Member,C109
+T8000186,2024-11-20,09:47:46,S002,Westside Mall,P1029,Dish Soap 750ml,Household,2,4.29,0,8.58,Gift Card,Non-Member,C110
+T8000187,2024-11-20,09:48:32,S001,Downtown,P1037,Frozen Veggies 1kg,Frozen,3,4.70,0,14.10,Cash,Member,C115
+T8000188,2024-11-20,09:49:06,S003,North Plaza,P1021,Potato Chips 150g,Snacks,5,3.28,0,16.40,Mobile Wallet,Member,C113
+T8000189,2024-11-20,09:49:15,S002,Westside Mall,P1035,Frozen Pizza,Frozen,2,7.44,10,13.39,Gift Card,Member,C112
+T8000190,2024-11-20,09:49:39,S002,Westside Mall,P1040,Honey 500g,Pantry,2,8.82,5,16.76,Gift Card,Non-Member,C109
+T8000191,2024-11-20,09:50:52,S003,North Plaza,P1038,Eggs 12pk,Dairy,2,4.68,0,9.36,Credit Card,Member,C111
+T8000192,2024-11-20,09:51:15,S004,East Market,P1002,Cheddar Cheese 200g,Dairy,6,6.44,5,36.71,Mobile Wallet,Non-Member,C113
+T8000193,2024-11-20,09:51:44,S005,Southgate,P1022,Chocolate Bar,Snacks,3,2.09,0,6.27,Credit Card,Member,C120
+T8000194,2024-11-20,09:51:45,S004,East Market,P1009,Apples 1kg,Produce,3,2.73,0,8.19,Cash,Member,C105
+T8000195,2024-11-20,09:52:46,S005,Southgate,P1019,Coffee Beans 500g,Beverages,3,13.58,0,40.74,Gift Card,Member,C117
+T8000196,2024-11-20,09:53:59,S004,East Market,P1011,Spinach 250g,Produce,1,2.16,15,1.84,Mobile Wallet,Member,C116
+T8000197,2024-11-20,09:54:20,S002,Westside Mall,P1016,Orange Juice 1L,Beverages,6,4.18,25,18.81,Gift Card,Member,C116
+T8000198,2024-11-20,09:54:25,S003,North Plaza,P1033,Shampoo 400ml,Personal Care,3,7.61,0,22.83,Mobile Wallet,Member,C102
+T8000199,2024-11-20,09:56:10,S003,North Plaza,P1014,Salmon Fillet 500g,Seafood,1,14.75,15,12.54,Mobile Wallet,Member,C103
+T8000200,2024-11-20,09:57:02,S005,Southgate,P1025,Pasta 500g,Pantry,2,2.38,0,4.76,Gift Card,Member,C116
+T8000201,2024-11-20,09:58:16,S002,Westside Mall,P1001,Whole Milk 1L,Dairy,6,3.40,0,20.40,Debit Card,Non-Member,C114
+T8000202,2024-11-20,09:58:37,S005,Southgate,P1021,Potato Chips 150g,Snacks,3,3.47,0,10.41,Cash,Member,C105
+T8000203,2024-11-20,09:59:11,S003,North Plaza,P1007,Bagels 6pk,Bakery,1,5.20,5,4.94,Mobile Wallet,Non-Member,C115
+T8000204,2024-11-20,09:59:16,S003,North Plaza,P1033,Shampoo 400ml,Personal Care,2,7.83,15,13.31,Gift Card,Member,C101
+T8000205,2024-11-20,09:59:18,S001,Downtown,P1036,Ice Cream 1L,Frozen,5,5.41,0,27.05,Debit Card,Member,C109
+T8000206,2024-11-20,10:00:44,S003,North Plaza,P1007,Bagels 6pk,Bakery,2,5.06,5,9.61,Debit Card,Member,C109
+T8000207,2024-11-20,10:02:28,S002,Westside Mall,P1015,Shrimp 500g,Seafood,1,11.52,10,10.37,Credit Card,Non-Member,C103
+T8000208,2024-11-20,10:05:07,S004,East Market,P1004,Butter 250g,Dairy,3,4.52,20,10.85,Gift Card,Member,C119
+T8000209,2024-11-20,10:05:25,S004,East Market,P1012,Chicken Breast 1kg,Meat,1,11.21,0,11.21,Debit Card,Member,C119
+T8000210,2024-11-20,10:07:03,S004,East Market,P1016,Orange Juice 1L,Beverages,1,3.66,5,3.48,Mobile Wallet,Non-Member,C113
+T8000211,2024-11-20,10:07:05,S001,Downtown,P1026,Rice 2kg,Pantry,1,6.25,15,5.31,Gift Card,Non-Member,C119
+T8000212,2024-11-20,10:07:07,S002,Westside Mall,P1012,Chicken Breast 1kg,Meat,1,12.50,10,11.25,Mobile Wallet,Member,C101
+T8000213,2024-11-20,10:07:57,S005,Southgate,P1007,Bagels 6pk,Bakery,1,5.03,10,4.53,Debit Card,Member,C103
+T8000214,2024-11-20,10:08:01,S004,East Market,P1016,Orange Juice 1L,Beverages,1,4.23,20,3.38,Cash,Member,C104
+T8000215,2024-11-20,10:08:04,S004,East Market,P1019,Coffee Beans 500g,Beverages,2,13.38,10,24.08,Mobile Wallet,Non-Member,C118
+T8000216,2024-11-20,10:08:06,S001,Downtown,P1017,Cola 2L,Beverages,3,3.03,10,8.18,Mobile Wallet,Member,C108
+T8000217,2024-11-20,10:08:18,S003,North Plaza,P1020,Green Tea 25 bags,Beverages,1,4.09,5,3.89,Cash,Non-Member,C108
+T8000218,2024-11-20,10:08:23,S004,East Market,P1038,Eggs 12pk,Dairy,4,5.16,0,20.64,Credit Card,Non-Member,C118
+T8000219,2024-11-20,10:08:33,S005,Southgate,P1001,Whole Milk 1L,Dairy,1,3.27,0,3.27,Mobile Wallet,Member,C112
+T8000220,2024-11-20,10:08:44,S004,East Market,P1022,Chocolate Bar,Snacks,1,2.26,15,1.92,Credit Card,Non-Member,C101
+T8000221,2024-11-20,10:08:49,S002,Westside Mall,P1024,Cookies 300g,Snacks,6,4.51,5,25.71,Debit Card,Member,C119
+T8000222,2024-11-20,10:09:20,S005,Southgate,P1028,Tomato Sauce 500g,Pantry,3,3.38,15,8.62,Credit Card,Non-Member,C107
+T8000223,2024-11-20,10:09:28,S004,East Market,P1030,Paper Towels 6pk,Household,3,8.50,0,25.50,Mobile Wallet,Member,C105
+T8000224,2024-11-20,10:09:57,S003,North Plaza,P1030,Paper Towels 6pk,Household,1,8.27,5,7.86,Cash,Non-Member,C107
+T8000225,2024-11-20,10:09:59,S001,Downtown,P1032,Toothpaste 100ml,Personal Care,4,3.63,0,14.52,Mobile Wallet,Member,C107
+T8000226,2024-11-20,10:10:04,S004,East Market,P1034,Hand Soap 300ml,Personal Care,1,3.71,0,3.71,Gift Card,Non-Member,C108
+T8000227,2024-11-20,10:12:12,S001,Downtown,P1027,Olive Oil 1L,Pantry,1,12.19,0,12.19,Debit Card,Member,C117
+T8000228,2024-11-20,10:14:36,S005,Southgate,P1001,Whole Milk 1L,Dairy,2,3.68,5,6.99,Mobile Wallet,Member,C101
+T8000229,2024-11-20,10:15:32,S002,Westside Mall,P1008,Bananas 1kg,Produce,1,1.32,0,1.32,Debit Card,Member,C113
+T8000230,2024-11-20,10:16:37,S001,Downtown,P1025,Pasta 500g,Pantry,1,2.36,0,2.36,Cash,Member,C108
+T8000231,2024-11-20,10:16:41,S005,Southgate,P1024,Cookies 300g,Snacks,1,4.84,15,4.11,Cash,Non-Member,C108
+T8000232,2024-11-20,10:16:44,S004,East Market,P1014,Salmon Fillet 500g,Seafood,2,14.99,0,29.98,Debit Card,Member,C111
+T8000233,2024-11-20,10:16:56,S004,East Market,P1019,Coffee Beans 500g,Beverages,2,12.83,0,25.66,Cash,Non-Member,C120
+T8000234,2024-11-20,10:17:14,S001,Downtown,P1008,Bananas 1kg,Produce,3,1.27,0,3.81,Cash,Non-Member,C116
+T8000235,2024-11-20,10:17:39,S001,Downtown,P1018,Mineral Water 1.5L,Beverages,1,1.29,25,0.97,Mobile Wallet,Member,C116
+T8000236,2024-11-20,10:18:07,S003,North Plaza,P1029,Dish Soap 750ml,Household,1,4.08,0,4.08,Mobile Wallet,Non-Member,C105
+T8000237,2024-11-20,10:18:33,S005,Southgate,P1001,Whole Milk 1L,Dairy,4,3.63,5,13.79,Gift Card,Member,C115
+T8000238,2024-11-20,10:18:44,S004,East Market,P1003,Greek Yogurt 500g,Dairy,2,3.87,0,7.74,Mobile Wallet,Non-Member,C111
+T8000239,2024-11-20,10:20:33,S002,Westside Mall,P1014,Salmon Fillet 500g,Seafood,3,15.22,25,34.25,Cash,Non-Member,C109
+T8000240,2024-11-20,10:20:43,S002,Westside Mall,P1015,Shrimp 500g,Seafood,1,11.64,0,11.64,Mobile Wallet,Member,C118
+T8000241,2024-11-20,10:21:08,S001,Downtown,P1025,Pasta 500g,Pantry,5,2.03,0,10.15,Cash,Member,C113
+T8000242,2024-11-20,10:21:32,S005,Southgate,P1036,Ice Cream 1L,Frozen,2,5.49,25,8.24,Gift Card,Member,C102
+T8000243,2024-11-20,10:22:41,S002,Westside Mall,P1038,Eggs 12pk,Dairy,1,4.73,0,4.73,Credit Card,Member,C114
+T8000244,2024-11-20,10:22:51,S004,East Market,P1037,Frozen Veggies 1kg,Frozen,4,4.40,0,17.60,Gift Card,Non-Member,C109
+T8000245,2024-11-20,10:23:00,S004,East Market,P1005,White Bread Loaf,Bakery,5,2.26,5,10.74,Cash,Non-Member,C109
+T8000246,2024-11-20,10:23:28,S005,Southgate,P1039,Cereal 500g,Pantry,2,4.81,15,8.18,Debit Card,Non-Member,C104
+T8000247,2024-11-20,10:24:35,S003,North Plaza,P1021,Potato Chips 150g,Snacks,2,3.46,0,6.92,Cash,Non-Member,C107
+T8000248,2024-11-20,10:24:44,S003,North Plaza,P1010,Tomatoes 1kg,Produce,4,3.44,5,13.07,Credit Card,Non-Member,C108
+T8000249,2024-11-20,10:26:35,S001,Downtown,P1003,Greek Yogurt 500g,Dairy,1,4.64,0,4.64,Gift Card,Member,C116
+T8000250,2024-11-20,10:26:50,S005,Southgate,P1031,Laundry Detergent 2L,Household,1,13.65,0,13.65,Cash,Member,C118
+T8000251,2024-11-20,10:26:57,S005,Southgate,P1040,Honey 500g,Pantry,3,8.86,25,19.94,Credit Card,Non-Member,C106
+T8000252,2024-11-20,10:27:07,S001,Downtown,P1039,Cereal 500g,Pantry,1,5.26,5,5.00,Credit Card,Member,C105
+T8000253,2024-11-20,10:27:20,S004,East Market,P1015,Shrimp 500g,Seafood,2,13.03,5,24.76,Debit Card,Non-Member,C112
+T8000254,2024-11-20,10:27:35,S005,Southgate,P1012,Chicken Breast 1kg,Meat,3,11.10,5,31.64,Debit Card,Non-Member,C107
+T8000255,2024-11-20,10:27:36,S001,Downtown,P1002,Cheddar Cheese 200g,Dairy,3,5.66,0,16.98,Gift Card,Non-Member,C104
+T8000256,2024-11-20,10:28:59,S001,Downtown,P1035,Frozen Pizza,Frozen,4,7.12,0,28.48,Cash,Non-Member,C107
+T8000257,2024-11-20,10:29:04,S002,Westside Mall,P1030,Paper Towels 6pk,Household,1,8.36,0,8.36,Mobile Wallet,Non-Member,C118
+T8000258,2024-11-20,10:29:16,S004,East Market,P1034,Hand Soap 300ml,Personal Care,1,3.34,0,3.34,Credit Card,Member,C110
+T8000259,2024-11-20,10:29:20,S004,East Market,P1016,Orange Juice 1L,Beverages,4,3.96,15,13.46,Gift Card,Member,C113
+T8000260,2024-11-20,10:29:30,S001,Downtown,P1024,Cookies 300g,Snacks,1,4.87,15,4.14,Mobile Wallet,Non-Member,C106
+T8000261,2024-11-20,10:29:48,S003,North Plaza,P1039,Cereal 500g,Pantry,3,4.83,0,14.49,Mobile Wallet,Member,C108
+T8000262,2024-11-20,10:30:03,S003,North Plaza,P1030,Paper Towels 6pk,Household,1,8.63,10,7.77,Mobile Wallet,Member,C117
+T8000263,2024-11-20,10:30:24,S003,North Plaza,P1013,Ground Beef 1kg,Meat,6,9.39,0,56.34,Gift Card,Non-Member,C120
+T8000264,2024-11-20,10:32:20,S001,Downtown,P1008,Bananas 1kg,Produce,3,1.30,10,3.51,Credit Card,Non-Member,C113
+T8000265,2024-11-20,10:32:37,S003,North Plaza,P1009,Apples 1kg,Produce,4,2.92,5,11.10,Mobile Wallet,Non-Member,C101
+T8000266,2024-11-20,10:32:41,S005,Southgate,P1026,Rice 2kg,Pantry,1,6.56,0,6.56,Cash,Member,C112
+T8000267,2024-11-20,10:33:22,S004,East Market,P1035,Frozen Pizza,Frozen,4,6.47,0,25.88,Gift Card,Member,C113
+T8000268,2024-11-20,10:34:26,S005,Southgate,P1038,Eggs 12pk,Dairy,4,5.35,15,18.19,Gift Card,Member,C103
+T8000269,2024-11-20,10:34:45,S003,North Plaza,P1033,Shampoo 400ml,Personal Care,1,7.48,0,7.48,Cash,Member,C115
+T8000270,2024-11-20,10:37:06,S004,East Market,P1012,Chicken Breast 1kg,Meat,5,12.57,5,59.71,Debit Card,Non-Member,C108
+T8000271,2024-11-20,10:37:20,S003,North Plaza,P1025,Pasta 500g,Pantry,1,2.26,0,2.26,Mobile Wallet,Member,C120
+T8000272,2024-11-20,10:38:04,S003,North Plaza,P1020,Green Tea 25 bags,Beverages,2,4.22,0,8.44,Gift Card,Member,C108
+T8000273,2024-11-20,10:39:28,S002,Westside Mall,P1012,Chicken Breast 1kg,Meat,2,12.75,5,24.23,Mobile Wallet,Member,C119
+T8000274,2024-11-20,10:40:11,S005,Southgate,P1034,Hand Soap 300ml,Personal Care,1,3.33,0,3.33,Credit Card,Non-Member,C101
+T8000275,2024-11-20,10:40:32,S001,Downtown,P1006,Croissant Pack,Bakery,1,6.79,10,6.11,Mobile Wallet,Member,C115
+T8000276,2024-11-20,10:40:39,S003,North Plaza,P1030,Paper Towels 6pk,Household,5,8.92,0,44.60,Mobile Wallet,Non-Member,C115
+T8000277,2024-11-20,10:40:55,S004,East Market,P1018,Mineral Water 1.5L,Beverages,5,1.17,5,5.56,Mobile Wallet,Member,C120
+T8000278,2024-11-20,10:41:00,S001,Downtown,P1013,Ground Beef 1kg,Meat,1,10.41,0,10.41,Cash,Member,C111
+T8000279,2024-11-20,10:41:10,S002,Westside Mall,P1040,Honey 500g,Pantry,1,7.64,0,7.64,Mobile Wallet,Non-Member,C119
+T8000280,2024-11-20,10:41:56,S003,North Plaza,P1015,Shrimp 500g,Seafood,1,11.86,0,11.86,Debit Card,Non-Member,C108
+T8000281,2024-11-20,10:42:34,S002,Westside Mall,P1028,Tomato Sauce 500g,Pantry,1,2.92,0,2.92,Gift Card,Member,C115
+T8000282,2024-11-20,10:43:15,S005,Southgate,P1021,Potato Chips 150g,Snacks,3,3.08,25,6.93,Cash,Member,C104
+T8000283,2024-11-20,10:44:45,S005,Southgate,P1036,Ice Cream 1L,Frozen,4,6.05,5,22.99,Mobile Wallet,Member,C117
+T8000284,2024-11-20,10:45:09,S003,North Plaza,P1037,Frozen Veggies 1kg,Frozen,2,4.45,0,8.90,Mobile Wallet,Non-Member,C111
+T8000285,2024-11-20,10:45:24,S003,North Plaza,P1014,Salmon Fillet 500g,Seafood,1,13.94,5,13.24,Gift Card,Non-Member,C104
+T8000286,2024-11-20,10:45:47,S001,Downtown,P1029,Dish Soap 750ml,Household,3,4.69,0,14.07,Mobile Wallet,Member,C108
+T8000287,2024-11-20,10:47:07,S005,Southgate,P1039,Cereal 500g,Pantry,2,4.82,15,8.19,Debit Card,Member,C119
+T8000288,2024-11-20,10:47:25,S001,Downtown,P1003,Greek Yogurt 500g,Dairy,2,4.46,20,7.14,Gift Card,Member,C107
+T8000289,2024-11-20,10:49:00,S003,North Plaza,P1017,Cola 2L,Beverages,2,2.66,0,5.32,Mobile Wallet,Member,C108
+T8000290,2024-11-20,10:49:10,S005,Southgate,P1002,Cheddar Cheese 200g,Dairy,2,6.33,0,12.66,Debit Card,Member,C119
+T8000291,2024-11-20,10:50:10,S004,East Market,P1001,Whole Milk 1L,Dairy,3,3.47,10,9.37,Mobile Wallet,Non-Member,C113
+T8000292,2024-11-20,10:50:21,S004,East Market,P1033,Shampoo 400ml,Personal Care,2,7.68,0,15.36,Debit Card,Member,C102
+T8000293,2024-11-20,10:51:00,S004,East Market,P1036,Ice Cream 1L,Frozen,1,5.95,10,5.36,Debit Card,Non-Member,C116
+T8000294,2024-11-20,10:51:11,S003,North Plaza,P1004,Butter 250g,Dairy,1,4.85,0,4.85,Debit Card,Member,C106
+T8000295,2024-11-20,10:51:49,S003,North Plaza,P1021,Potato Chips 150g,Snacks,2,3.50,20,5.60,Gift Card,Member,C101
+T8000296,2024-11-20,10:52:09,S003,North Plaza,P1002,Cheddar Cheese 200g,Dairy,2,6.54,10,11.77,Gift Card,Non-Member,C108
+T8000297,2024-11-20,10:52:40,S005,Southgate,P1018,Mineral Water 1.5L,Beverages,3,1.30,15,3.32,Debit Card,Non-Member,C115
+T8000298,2024-11-20,10:52:45,S005,Southgate,P1018,Mineral Water 1.5L,Beverages,2,1.33,0,2.66,Credit Card,Non-Member,C108
+T8000299,2024-11-20,10:52:51,S004,East Market,P1020,Green Tea 25 bags,Beverages,3,4.40,0,13.20,Gift Card,Non-Member,C104
+T8000300,2024-11-20,10:54:24,S002,Westside Mall,P1006,Croissant Pack,Bakery,1,7.35,5,6.98,Mobile Wallet,Member,C109
+T8000301,2024-11-20,10:54:57,S004,East Market,P1040,Honey 500g,Pantry,2,9.09,0,18.18,Debit Card,Member,C120
+T8000302,2024-11-20,10:58:19,S005,Southgate,P1007,Bagels 6pk,Bakery,5,5.42,0,27.10,Gift Card,Member,C111
+T8000303,2024-11-20,10:58:25,S003,North Plaza,P1010,Tomatoes 1kg,Produce,2,3.55,25,5.33,Mobile Wallet,Non-Member,C105
+T8000304,2024-11-20,10:59:14,S001,Downtown,P1026,Rice 2kg,Pantry,1,6.88,20,5.50,Gift Card,Non-Member,C109
+T8000305,2024-11-20,10:59:51,S003,North Plaza,P1004,Butter 250g,Dairy,6,4.71,0,28.26,Mobile Wallet,Non-Member,C119
+T8000306,2024-11-20,11:01:18,S004,East Market,P1009,Apples 1kg,Produce,2,3.19,10,5.74,Debit Card,Member,C115
+T8000307,2024-11-20,11:01:48,S004,East Market,P1030,Paper Towels 6pk,Household,4,9.03,0,36.12,Debit Card,Member,C106
+T8000308,2024-11-20,11:02:48,S001,Downtown,P1018,Mineral Water 1.5L,Beverages,3,1.17,10,3.16,Debit Card,Non-Member,C105
+T8000309,2024-11-20,11:03:29,S001,Downtown,P1025,Pasta 500g,Pantry,3,1.99,0,5.97,Debit Card,Member,C104
+T8000310,2024-11-20,11:03:53,S003,North Plaza,P1039,Cereal 500g,Pantry,1,5.58,0,5.58,Debit Card,Member,C109
+T8000311,2024-11-20,11:04:27,S003,North Plaza,P1013,Ground Beef 1kg,Meat,3,9.15,0,27.45,Gift Card,Non-Member,C104
+T8000312,2024-11-20,11:05:00,S005,Southgate,P1014,Salmon Fillet 500g,Seafood,1,14.18,0,14.18,Cash,Non-Member,C108
+T8000313,2024-11-20,11:06:35,S002,Westside Mall,P1024,Cookies 300g,Snacks,2,4.43,0,8.86,Mobile Wallet,Member,C114
+T8000314,2024-11-20,11:06:49,S002,Westside Mall,P1006,Croissant Pack,Bakery,1,6.34,25,4.76,Debit Card,Member,C118
+T8000315,2024-11-20,11:06:50,S002,Westside Mall,P1004,Butter 250g,Dairy,1,4.69,0,4.69,Mobile Wallet,Member,C108
+T8000316,2024-11-20,11:08:13,S005,Southgate,P1025,Pasta 500g,Pantry,2,2.03,25,3.05,Gift Card,Member,C117
+T8000317,2024-11-20,11:09:30,S001,Downtown,P1013,Ground Beef 1kg,Meat,2,9.07,0,18.14,Gift Card,Member,C103
+T8000318,2024-11-20,11:10:36,S002,Westside Mall,P1033,Shampoo 400ml,Personal Care,5,7.68,0,38.40,Debit Card,Non-Member,C116
+T8000319,2024-11-20,11:11:34,S005,Southgate,P1035,Frozen Pizza,Frozen,2,6.54,20,10.46,Gift Card,Non-Member,C109
+T8000320,2024-11-20,11:12:14,S003,North Plaza,P1022,Chocolate Bar,Snacks,6,2.04,0,12.24,Credit Card,Member,C104
+T8000321,2024-11-20,11:13:33,S005,Southgate,P1038,Eggs 12pk,Dairy,5,4.56,0,22.80,Debit Card,Member,C108
+T8000322,2024-11-20,11:14:29,S004,East Market,P1034,Hand Soap 300ml,Personal Care,2,3.57,0,7.14,Mobile Wallet,Member,C118
+T8000323,2024-11-20,11:14:37,S003,North Plaza,P1001,Whole Milk 1L,Dairy,2,3.20,0,6.40,Gift Card,Non-Member,C106
+T8000324,2024-11-20,11:14:41,S001,Downtown,P1030,Paper Towels 6pk,Household,3,9.29,0,27.87,Gift Card,Member,C115
+T8000325,2024-11-20,11:15:01,S002,Westside Mall,P1038,Eggs 12pk,Dairy,2,4.89,15,8.31,Cash,Member,C114
+T8000326,2024-11-20,11:15:15,S003,North Plaza,P1035,Frozen Pizza,Frozen,1,7.03,0,7.03,Debit Card,Non-Member,C101
+T8000327,2024-11-20,11:15:28,S005,Southgate,P1008,Bananas 1kg,Produce,1,1.28,10,1.15,Mobile Wallet,Member,C116
+T8000328,2024-11-20,11:15:49,S001,Downtown,P1034,Hand Soap 300ml,Personal Care,1,3.67,5,3.49,Gift Card,Non-Member,C103
+T8000329,2024-11-20,11:15:52,S004,East Market,P1022,Chocolate Bar,Snacks,6,1.95,25,8.78,Credit Card,Member,C111
+T8000330,2024-11-20,11:16:13,S003,North Plaza,P1001,Whole Milk 1L,Dairy,4,3.21,0,12.84,Credit Card,Non-Member,C113
+T8000331,2024-11-20,11:16:52,S004,East Market,P1020,Green Tea 25 bags,Beverages,3,4.35,0,13.05,Mobile Wallet,Member,C116
+T8000332,2024-11-20,11:17:06,S004,East Market,P1026,Rice 2kg,Pantry,1,5.92,0,5.92,Mobile Wallet,Member,C114
+T8000333,2024-11-20,11:18:31,S004,East Market,P1035,Frozen Pizza,Frozen,2,6.39,0,12.78,Gift Card,Member,C109
+T8000334,2024-11-20,11:20:43,S004,East Market,P1035,Frozen Pizza,Frozen,1,6.70,0,6.70,Debit Card,Member,C120
+T8000335,2024-11-20,11:22:31,S002,Westside Mall,P1018,Mineral Water 1.5L,Beverages,2,1.18,15,2.01,Gift Card,Member,C112
+T8000336,2024-11-20,11:22:53,S002,Westside Mall,P1006,Croissant Pack,Bakery,2,7.43,0,14.86,Gift Card,Non-Member,C110
+T8000337,2024-11-20,11:24:18,S002,Westside Mall,P1010,Tomatoes 1kg,Produce,2,3.52,5,6.69,Mobile Wallet,Member,C113
+T8000338,2024-11-20,11:25:07,S003,North Plaza,P1029,Dish Soap 750ml,Household,1,4.14,0,4.14,Cash,Member,C107
+T8000339,2024-11-20,11:25:30,S003,North Plaza,P1040,Honey 500g,Pantry,1,9.05,10,8.15,Mobile Wallet,Non-Member,C104
+T8000340,2024-11-20,11:25:57,S005,Southgate,P1039,Cereal 500g,Pantry,1,5.79,0,5.79,Gift Card,Non-Member,C102
+T8000341,2024-11-20,11:26:23,S005,Southgate,P1013,Ground Beef 1kg,Meat,4,9.65,0,38.60,Cash,Member,C108
+T8000342,2024-11-20,11:26:44,S003,North Plaza,P1036,Ice Cream 1L,Frozen,1,5.51,0,5.51,Debit Card,Member,C111
+T8000343,2024-11-20,11:26:57,S003,North Plaza,P1004,Butter 250g,Dairy,3,4.53,15,11.55,Credit Card,Member,C116
+T8000344,2024-11-20,11:27:27,S004,East Market,P1030,Paper Towels 6pk,Household,3,9.26,5,26.39,Debit Card,Member,C109
+T8000345,2024-11-20,11:27:52,S004,East Market,P1040,Honey 500g,Pantry,1,8.53,15,7.25,Debit Card,Non-Member,C104
+T8000346,2024-11-20,11:27:53,S004,East Market,P1011,Spinach 250g,Produce,4,2.18,0,8.72,Cash,Member,C114
+T8000347,2024-11-20,11:29:44,S003,North Plaza,P1012,Chicken Breast 1kg,Meat,3,10.90,25,24.53,Credit Card,Member,C102
+T8000348,2024-11-20,11:31:04,S003,North Plaza,P1007,Bagels 6pk,Bakery,1,4.83,5,4.59,Gift Card,Non-Member,C114
+T8000349,2024-11-20,11:31:14,S004,East Market,P1009,Apples 1kg,Produce,4,3.21,10,11.56,Gift Card,Member,C109
+T8000350,2024-11-20,11:32:20,S004,East Market,P1015,Shrimp 500g,Seafood,1,13.50,0,13.50,Cash,Member,C120
+T8000351,2024-11-20,11:35:27,S003,North Plaza,P1012,Chicken Breast 1kg,Meat,6,11.98,20,57.50,Debit Card,Member,C103
+T8000352,2024-11-20,11:35:41,S004,East Market,P1023,Mixed Nuts 250g,Snacks,4,7.68,0,30.72,Mobile Wallet,Non-Member,C101
+T8000353,2024-11-20,11:35:45,S005,Southgate,P1007,Bagels 6pk,Bakery,1,4.88,5,4.64,Debit Card,Member,C103
+T8000354,2024-11-20,11:38:15,S003,North Plaza,P1036,Ice Cream 1L,Frozen,1,5.87,0,5.87,Gift Card,Member,C113
+T8000355,2024-11-20,11:39:31,S004,East Market,P1027,Olive Oil 1L,Pantry,2,12.31,0,24.62,Credit Card,Member,C103
+T8000356,2024-11-20,11:39:35,S005,Southgate,P1013,Ground Beef 1kg,Meat,3,8.77,0,26.31,Gift Card,Member,C117
+T8000357,2024-11-20,11:39:48,S004,East Market,P1021,Potato Chips 150g,Snacks,3,3.19,0,9.57,Credit Card,Non-Member,C113
+T8000358,2024-11-20,11:40:26,S004,East Market,P1033,Shampoo 400ml,Personal Care,3,7.29,0,21.87,Debit Card,Member,C112
+T8000359,2024-11-20,11:41:36,S001,Downtown,P1030,Paper Towels 6pk,Household,2,8.16,15,13.87,Debit Card,Non-Member,C115
+T8000360,2024-11-20,11:41:57,S002,Westside Mall,P1011,Spinach 250g,Produce,2,2.42,10,4.36,Credit Card,Member,C103
+T8000361,2024-11-20,11:42:01,S004,East Market,P1037,Frozen Veggies 1kg,Frozen,1,4.39,0,4.39,Mobile Wallet,Member,C106
+T8000362,2024-11-20,11:42:14,S001,Downtown,P1016,Orange Juice 1L,Beverages,4,3.82,10,13.75,Gift Card,Member,C101
+T8000363,2024-11-20,11:42:54,S005,Southgate,P1033,Shampoo 400ml,Personal Care,3,6.98,25,15.71,Cash,Member,C104
+T8000364,2024-11-20,11:43:33,S003,North Plaza,P1019,Coffee Beans 500g,Beverages,1,12.89,20,10.31,Gift Card,Member,C111
+T8000365,2024-11-20,11:44:16,S003,North Plaza,P1034,Hand Soap 300ml,Personal Care,2,3.60,0,7.20,Cash,Non-Member,C101
+T8000366,2024-11-20,11:45:22,S002,Westside Mall,P1028,Tomato Sauce 500g,Pantry,1,3.22,0,3.22,Mobile Wallet,Member,C120
+T8000367,2024-11-20,11:45:28,S001,Downtown,P1011,Spinach 250g,Produce,2,2.46,0,4.92,Gift Card,Non-Member,C104
+T8000368,2024-11-20,11:45:37,S003,North Plaza,P1005,White Bread Loaf,Bakery,3,2.38,0,7.14,Credit Card,Non-Member,C108
+T8000369,2024-11-20,11:46:03,S005,Southgate,P1026,Rice 2kg,Pantry,1,6.77,10,6.09,Cash,Member,C118
+T8000370,2024-11-20,11:46:07,S002,Westside Mall,P1012,Chicken Breast 1kg,Meat,3,12.26,25,27.59,Debit Card,Non-Member,C120
+T8000371,2024-11-20,11:46:09,S005,Southgate,P1035,Frozen Pizza,Frozen,3,7.21,0,21.63,Credit Card,Non-Member,C117
+T8000372,2024-11-20,11:46:43,S005,Southgate,P1019,Coffee Beans 500g,Beverages,1,12.53,15,10.65,Mobile Wallet,Non-Member,C103
+T8000373,2024-11-20,11:47:54,S003,North Plaza,P1034,Hand Soap 300ml,Personal Care,3,3.74,10,10.10,Cash,Member,C106
+T8000374,2024-11-20,11:48:40,S003,North Plaza,P1030,Paper Towels 6pk,Household,1,9.72,0,9.72,Debit Card,Non-Member,C102
+T8000375,2024-11-20,11:49:44,S004,East Market,P1009,Apples 1kg,Produce,2,2.80,0,5.60,Cash,Non-Member,C113
+T8000376,2024-11-20,11:49:48,S003,North Plaza,P1011,Spinach 250g,Produce,1,2.30,0,2.30,Credit Card,Member,C114
+T8000377,2024-11-20,11:50:34,S004,East Market,P1009,Apples 1kg,Produce,4,3.04,20,9.73,Credit Card,Member,C110
+T8000378,2024-11-20,11:50:48,S002,Westside Mall,P1034,Hand Soap 300ml,Personal Care,2,3.12,5,5.93,Cash,Member,C102
+T8000379,2024-11-20,11:53:07,S002,Westside Mall,P1017,Cola 2L,Beverages,1,2.53,10,2.28,Credit Card,Non-Member,C104
+T8000380,2024-11-20,11:53:39,S004,East Market,P1039,Cereal 500g,Pantry,1,5.52,0,5.52,Cash,Member,C108
+T8000381,2024-11-20,11:56:12,S005,Southgate,P1002,Cheddar Cheese 200g,Dairy,2,5.63,5,10.70,Mobile Wallet,Non-Member,C108
+T8000382,2024-11-20,11:56:29,S003,North Plaza,P1015,Shrimp 500g,Seafood,1,12.31,5,11.69,Gift Card,Non-Member,C103
+T8000383,2024-11-20,11:56:35,S004,East Market,P1035,Frozen Pizza,Frozen,3,7.67,0,23.01,Cash,Non-Member,C114
+T8000384,2024-11-20,11:57:14,S005,Southgate,P1029,Dish Soap 750ml,Household,3,4.10,0,12.30,Gift Card,Non-Member,C103
+T8000385,2024-11-20,11:57:28,S004,East Market,P1009,Apples 1kg,Produce,2,2.76,5,5.24,Cash,Member,C120
+T8000386,2024-11-20,11:57:38,S004,East Market,P1039,Cereal 500g,Pantry,2,5.67,15,9.64,Gift Card,Member,C110
+T8000387,2024-11-20,11:57:53,S005,Southgate,P1027,Olive Oil 1L,Pantry,1,10.52,5,9.99,Credit Card,Member,C109
+T8000388,2024-11-20,11:57:59,S003,North Plaza,P1016,Orange Juice 1L,Beverages,3,4.17,0,12.51,Gift Card,Member,C111
+T8000389,2024-11-20,11:58:04,S005,Southgate,P1014,Salmon Fillet 500g,Seafood,1,13.52,0,13.52,Mobile Wallet,Non-Member,C119
+T8000390,2024-11-20,11:58:06,S004,East Market,P1023,Mixed Nuts 250g,Snacks,2,7.36,20,11.78,Debit Card,Member,C119
+T8000391,2024-11-20,11:58:39,S002,Westside Mall,P1024,Cookies 300g,Snacks,2,4.35,0,8.70,Mobile Wallet,Non-Member,C119
+T8000392,2024-11-20,11:59:54,S005,Southgate,P1002,Cheddar Cheese 200g,Dairy,3,6.04,20,14.50,Credit Card,Non-Member,C117
+T8000393,2024-11-20,11:59:56,S005,Southgate,P1028,Tomato Sauce 500g,Pantry,3,3.04,15,7.75,Gift Card,Member,C113
+T8000394,2024-11-20,12:00:08,S001,Downtown,P1010,Tomatoes 1kg,Produce,1,3.37,0,3.37,Debit Card,Non-Member,C117
+T8000395,2024-11-20,12:01:37,S004,East Market,P1031,Laundry Detergent 2L,Household,6,14.73,0,88.38,Gift Card,Member,C106
+T8000396,2024-11-20,12:02:20,S004,East Market,P1012,Chicken Breast 1kg,Meat,4,12.48,0,49.92,Gift Card,Member,C106
+T8000397,2024-11-20,12:04:09,S003,North Plaza,P1011,Spinach 250g,Produce,2,2.33,0,4.66,Credit Card,Non-Member,C119
+T8000398,2024-11-20,12:04:40,S002,Westside Mall,P1028,Tomato Sauce 500g,Pantry,2,2.94,0,5.88,Mobile Wallet,Non-Member,C110
+T8000399,2024-11-20,12:04:41,S003,North Plaza,P1020,Green Tea 25 bags,Beverages,2,4.20,0,8.40,Cash,Non-Member,C110
+T8000400,2024-11-20,12:04:59,S005,Southgate,P1003,Greek Yogurt 500g,Dairy,3,3.99,0,11.97,Cash,Non-Member,C101
+T8000401,2024-11-20,12:06:07,S001,Downtown,P1011,Spinach 250g,Produce,6,2.20,20,10.56,Gift Card,Non-Member,C110
+T8000402,2024-11-20,12:06:23,S003,North Plaza,P1039,Cereal 500g,Pantry,2,5.76,5,10.94,Cash,Non-Member,C104
+T8000403,2024-11-20,12:07:16,S001,Downtown,P1019,Coffee Beans 500g,Beverages,1,12.65,0,12.65,Mobile Wallet,Member,C104
+T8000404,2024-11-20,12:07:54,S002,Westside Mall,P1007,Bagels 6pk,Bakery,3,5.06,5,14.42,Mobile Wallet,Member,C119
+T8000405,2024-11-20,12:07:58,S001,Downtown,P1018,Mineral Water 1.5L,Beverages,4,1.13,0,4.52,Mobile Wallet,Non-Member,C115
+T8000406,2024-11-20,12:08:44,S005,Southgate,P1017,Cola 2L,Beverages,3,2.86,20,6.86,Gift Card,Non-Member,C108
+T8000407,2024-11-20,12:09:51,S003,North Plaza,P1038,Eggs 12pk,Dairy,1,4.77,20,3.82,Gift Card,Member,C108
+T8000408,2024-11-20,12:09:54,S002,Westside Mall,P1017,Cola 2L,Beverages,4,2.80,5,10.64,Mobile Wallet,Member,C114
+T8000409,2024-11-20,12:10:27,S002,Westside Mall,P1016,Orange Juice 1L,Beverages,2,3.85,15,6.55,Cash,Member,C103
+T8000410,2024-11-20,12:10:49,S003,North Plaza,P1017,Cola 2L,Beverages,1,2.68,0,2.68,Cash,Member,C113
+T8000411,2024-11-20,12:10:54,S004,East Market,P1038,Eggs 12pk,Dairy,4,4.80,10,17.28,Credit Card,Non-Member,C120
+T8000412,2024-11-20,12:11:25,S004,East Market,P1005,White Bread Loaf,Bakery,2,2.28,25,3.42,Debit Card,Member,C104
+T8000413,2024-11-20,12:12:12,S002,Westside Mall,P1004,Butter 250g,Dairy,6,4.49,0,26.94,Credit Card,Member,C108
+T8000414,2024-11-20,12:12:45,S002,Westside Mall,P1010,Tomatoes 1kg,Produce,2,3.31,10,5.96,Gift Card,Non-Member,C104
+T8000415,2024-11-20,12:13:27,S005,Southgate,P1033,Shampoo 400ml,Personal Care,2,6.77,0,13.54,Debit Card,Member,C104
+T8000416,2024-11-20,12:14:33,S001,Downtown,P1034,Hand Soap 300ml,Personal Care,3,3.51,0,10.53,Cash,Member,C104
+T8000417,2024-11-20,12:15:32,S004,East Market,P1004,Butter 250g,Dairy,5,4.79,15,20.36,Mobile Wallet,Member,C112
+T8000418,2024-11-20,12:15:40,S002,Westside Mall,P1004,Butter 250g,Dairy,3,4.74,0,14.22,Credit Card,Non-Member,C103
+T8000419,2024-11-20,12:15:58,S004,East Market,P1018,Mineral Water 1.5L,Beverages,1,1.29,0,1.29,Gift Card,Member,C107
+T8000420,2024-11-20,12:17:31,S004,East Market,P1007,Bagels 6pk,Bakery,2,4.57,0,9.14,Credit Card,Member,C105
+T8000421,2024-11-20,12:18:45,S001,Downtown,P1022,Chocolate Bar,Snacks,1,2.01,0,2.01,Cash,Member,C105
+T8000422,2024-11-20,12:19:29,S004,East Market,P1036,Ice Cream 1L,Frozen,4,5.54,25,16.62,Gift Card,Non-Member,C107
+T8000423,2024-11-20,12:19:37,S005,Southgate,P1011,Spinach 250g,Produce,1,2.42,10,2.18,Gift Card,Non-Member,C116
+T8000424,2024-11-20,12:20:29,S001,Downtown,P1007,Bagels 6pk,Bakery,1,4.59,0,4.59,Gift Card,Non-Member,C115
+T8000425,2024-11-20,12:21:39,S002,Westside Mall,P1005,White Bread Loaf,Bakery,4,2.25,5,8.55,Credit Card,Non-Member,C112
+T8000426,2024-11-20,12:21:41,S002,Westside Mall,P1003,Greek Yogurt 500g,Dairy,6,3.91,10,21.11,Debit Card,Member,C103
+T8000427,2024-11-20,12:21:55,S002,Westside Mall,P1023,Mixed Nuts 250g,Snacks,3,7.58,20,18.19,Gift Card,Non-Member,C105
+T8000428,2024-11-20,12:23:14,S004,East Market,P1034,Hand Soap 300ml,Personal Care,5,3.37,0,16.85,Mobile Wallet,Member,C101
+T8000429,2024-11-20,12:24:18,S003,North Plaza,P1009,Apples 1kg,Produce,1,3.23,10,2.91,Debit Card,Member,C105
+T8000430,2024-11-20,12:25:01,S001,Downtown,P1027,Olive Oil 1L,Pantry,1,11.99,5,11.39,Mobile Wallet,Member,C111
+T8000431,2024-11-20,12:25:29,S005,Southgate,P1011,Spinach 250g,Produce,1,2.42,0,2.42,Mobile Wallet,Non-Member,C117
+T8000432,2024-11-20,12:26:14,S002,Westside Mall,P1040,Honey 500g,Pantry,3,9.15,5,26.08,Mobile Wallet,Non-Member,C101
+T8000433,2024-11-20,12:27:23,S003,North Plaza,P1009,Apples 1kg,Produce,1,3.08,5,2.93,Credit Card,Member,C110
+T8000434,2024-11-20,12:27:37,S001,Downtown,P1006,Croissant Pack,Bakery,3,6.78,0,20.34,Credit Card,Non-Member,C108
+T8000435,2024-11-20,12:27:47,S001,Downtown,P1027,Olive Oil 1L,Pantry,1,12.21,15,10.38,Mobile Wallet,Member,C110
+T8000436,2024-11-20,12:28:01,S001,Downtown,P1021,Potato Chips 150g,Snacks,6,2.98,0,17.88,Cash,Non-Member,C102
+T8000437,2024-11-20,12:28:08,S001,Downtown,P1012,Chicken Breast 1kg,Meat,2,11.46,25,17.19,Gift Card,Member,C108
+T8000438,2024-11-20,12:28:29,S002,Westside Mall,P1040,Honey 500g,Pantry,1,8.60,0,8.60,Mobile Wallet,Member,C116
+T8000439,2024-11-20,12:28:59,S005,Southgate,P1035,Frozen Pizza,Frozen,6,7.50,0,45.00,Credit Card,Non-Member,C114
+T8000440,2024-11-20,12:30:00,S005,Southgate,P1002,Cheddar Cheese 200g,Dairy,1,5.43,25,4.07,Credit Card,Non-Member,C113
+T8000441,2024-11-20,12:32:01,S003,North Plaza,P1006,Croissant Pack,Bakery,3,7.40,5,21.09,Cash,Non-Member,C115
+T8000442,2024-11-20,12:32:30,S005,Southgate,P1025,Pasta 500g,Pantry,1,2.04,10,1.84,Mobile Wallet,Non-Member,C119
+T8000443,2024-11-20,12:32:34,S001,Downtown,P1035,Frozen Pizza,Frozen,1,6.52,10,5.87,Debit Card,Non-Member,C120
+T8000444,2024-11-20,12:34:02,S004,East Market,P1005,White Bread Loaf,Bakery,2,2.65,15,4.51,Mobile Wallet,Member,C111
+T8000445,2024-11-20,12:34:05,S003,North Plaza,P1012,Chicken Breast 1kg,Meat,6,12.20,10,65.88,Gift Card,Member,C103
+T8000446,2024-11-20,12:34:07,S004,East Market,P1022,Chocolate Bar,Snacks,1,2.15,0,2.15,Mobile Wallet,Non-Member,C106
+T8000447,2024-11-20,12:35:14,S005,Southgate,P1037,Frozen Veggies 1kg,Frozen,2,4.99,10,8.98,Gift Card,Member,C108
+T8000448,2024-11-20,12:35:58,S005,Southgate,P1017,Cola 2L,Beverages,1,2.84,0,2.84,Credit Card,Member,C113
+T8000449,2024-11-20,12:36:32,S005,Southgate,P1030,Paper Towels 6pk,Household,6,8.48,0,50.88,Debit Card,Member,C120
+T8000450,2024-11-20,12:36:48,S002,Westside Mall,P1039,Cereal 500g,Pantry,3,5.48,0,16.44,Debit Card,Member,C117
+T8000451,2024-11-20,12:37:04,S001,Downtown,P1040,Honey 500g,Pantry,3,8.53,0,25.59,Cash,Member,C112
+T8000452,2024-11-20,12:37:50,S003,North Plaza,P1031,Laundry Detergent 2L,Household,1,12.86,0,12.86,Gift Card,Non-Member,C113
+T8000453,2024-11-20,12:37:59,S003,North Plaza,P1031,Laundry Detergent 2L,Household,3,13.81,10,37.29,Credit Card,Member,C107
+T8000454,2024-11-20,12:38:34,S004,East Market,P1009,Apples 1kg,Produce,3,2.72,5,7.75,Debit Card,Member,C113
+T8000455,2024-11-20,12:39:09,S003,North Plaza,P1003,Greek Yogurt 500g,Dairy,2,4.57,0,9.14,Gift Card,Non-Member,C108
+T8000456,2024-11-20,12:40:28,S004,East Market,P1028,Tomato Sauce 500g,Pantry,1,3.04,5,2.89,Debit Card,Non-Member,C106
+T8000457,2024-11-20,12:40:40,S002,Westside Mall,P1012,Chicken Breast 1kg,Meat,2,11.57,0,23.14,Debit Card,Member,C119
+T8000458,2024-11-20,12:40:51,S003,North Plaza,P1040,Honey 500g,Pantry,2,8.90,0,17.80,Mobile Wallet,Member,C108
+T8000459,2024-11-20,12:41:03,S001,Downtown,P1007,Bagels 6pk,Bakery,4,4.56,10,16.42,Gift Card,Member,C107
+T8000460,2024-11-20,12:42:38,S005,Southgate,P1030,Paper Towels 6pk,Household,3,9.35,0,28.05,Cash,Member,C116
+T8000461,2024-11-20,12:42:50,S002,Westside Mall,P1020,Green Tea 25 bags,Beverages,2,4.23,0,8.46,Credit Card,Member,C104
+T8000462,2024-11-20,12:43:02,S002,Westside Mall,P1030,Paper Towels 6pk,Household,3,8.92,20,21.41,Credit Card,Member,C115
+T8000463,2024-11-20,12:43:48,S005,Southgate,P1031,Laundry Detergent 2L,Household,2,12.94,5,24.59,Credit Card,Member,C116
+T8000464,2024-11-20,12:43:50,S001,Downtown,P1022,Chocolate Bar,Snacks,5,2.13,0,10.65,Debit Card,Member,C111
+T8000465,2024-11-20,12:44:22,S003,North Plaza,P1033,Shampoo 400ml,Personal Care,4,6.69,0,26.76,Mobile Wallet,Member,C119
+T8000466,2024-11-20,12:44:25,S003,North Plaza,P1040,Honey 500g,Pantry,2,7.73,0,15.46,Credit Card,Non-Member,C110
+T8000467,2024-11-20,12:45:17,S001,Downtown,P1003,Greek Yogurt 500g,Dairy,1,4.51,0,4.51,Credit Card,Member,C118
+T8000468,2024-11-20,12:46:48,S005,Southgate,P1026,Rice 2kg,Pantry,5,6.89,5,32.73,Cash,Non-Member,C115
+T8000469,2024-11-20,12:47:06,S002,Westside Mall,P1011,Spinach 250g,Produce,5,2.47,10,11.12,Debit Card,Member,C106
+T8000470,2024-11-20,12:48:17,S003,North Plaza,P1028,Tomato Sauce 500g,Pantry,5,3.28,0,16.40,Debit Card,Member,C110
+T8000471,2024-11-20,12:52:14,S004,East Market,P1029,Dish Soap 750ml,Household,2,4.40,20,7.04,Mobile Wallet,Non-Member,C117
+T8000472,2024-11-20,12:52:53,S004,East Market,P1040,Honey 500g,Pantry,2,7.92,5,15.05,Credit Card,Member,C120
+T8000473,2024-11-20,12:53:26,S001,Downtown,P1005,White Bread Loaf,Bakery,1,2.69,15,2.29,Mobile Wallet,Member,C107
+T8000474,2024-11-20,12:53:39,S002,Westside Mall,P1005,White Bread Loaf,Bakery,4,2.58,0,10.32,Gift Card,Non-Member,C106
+T8000475,2024-11-20,12:57:15,S004,East Market,P1027,Olive Oil 1L,Pantry,1,11.05,0,11.05,Gift Card,Non-Member,C102
+T8000476,2024-11-20,12:58:11,S005,Southgate,P1022,Chocolate Bar,Snacks,4,1.97,0,7.88,Credit Card,Non-Member,C114
+T8000477,2024-11-20,12:58:28,S005,Southgate,P1018,Mineral Water 1.5L,Beverages,1,1.23,0,1.23,Mobile Wallet,Member,C110
+T8000478,2024-11-20,12:59:03,S005,Southgate,P1014,Salmon Fillet 500g,Seafood,2,13.91,0,27.82,Gift Card,Non-Member,C105
+T8000479,2024-11-20,12:59:16,S001,Downtown,P1006,Croissant Pack,Bakery,1,6.19,0,6.19,Cash,Non-Member,C114
+T8000480,2024-11-20,12:59:35,S002,Westside Mall,P1034,Hand Soap 300ml,Personal Care,3,3.60,0,10.80,Credit Card,Member,C119
+T8000481,2024-11-20,12:59:57,S004,East Market,P1015,Shrimp 500g,Seafood,1,12.15,5,11.54,Gift Card,Non-Member,C107
+T8000482,2024-11-20,12:59:58,S003,North Plaza,P1019,Coffee Beans 500g,Beverages,1,13.58,0,13.58,Gift Card,Member,C104
+T8000483,2024-11-20,13:00:01,S003,North Plaza,P1028,Tomato Sauce 500g,Pantry,3,2.91,0,8.73,Mobile Wallet,Non-Member,C114
+T8000484,2024-11-20,13:00:25,S004,East Market,P1001,Whole Milk 1L,Dairy,3,3.37,5,9.60,Credit Card,Member,C116
+T8000485,2024-11-20,13:00:39,S005,Southgate,P1040,Honey 500g,Pantry,5,8.18,0,40.90,Credit Card,Member,C115
+T8000486,2024-11-20,13:01:14,S001,Downtown,P1013,Ground Beef 1kg,Meat,3,8.67,5,24.71,Cash,Non-Member,C111
+T8000487,2024-11-20,13:01:42,S005,Southgate,P1016,Orange Juice 1L,Beverages,4,4.06,0,16.24,Cash,Non-Member,C109
+T8000488,2024-11-20,13:01:49,S002,Westside Mall,P1039,Cereal 500g,Pantry,4,4.95,0,19.80,Gift Card,Member,C103
+T8000489,2024-11-20,13:02:10,S004,East Market,P1033,Shampoo 400ml,Personal Care,1,6.72,15,5.71,Debit Card,Non-Member,C110
+T8000490,2024-11-20,13:03:13,S001,Downtown,P1017,Cola 2L,Beverages,2,2.88,10,5.18,Debit Card,Member,C112
+T8000491,2024-11-20,13:03:38,S005,Southgate,P1011,Spinach 250g,Produce,1,2.21,0,2.21,Credit Card,Member,C118
+T8000492,2024-11-20,13:03:49,S003,North Plaza,P1011,Spinach 250g,Produce,4,2.36,10,8.50,Credit Card,Non-Member,C116
+T8000493,2024-11-20,13:04:08,S004,East Market,P1013,Ground Beef 1kg,Meat,2,9.25,0,18.50,Cash,Non-Member,C108
+T8000494,2024-11-20,13:05:10,S003,North Plaza,P1005,White Bread Loaf,Bakery,5,2.41,10,10.85,Debit Card,Non-Member,C115
+T8000495,2024-11-20,13:05:50,S002,Westside Mall,P1039,Cereal 500g,Pantry,2,4.89,25,7.34,Gift Card,Member,C104
+T8000496,2024-11-20,13:06:03,S002,Westside Mall,P1022,Chocolate Bar,Snacks,1,2.06,0,2.06,Gift Card,Non-Member,C104
+T8000497,2024-11-20,13:06:42,S005,Southgate,P1006,Croissant Pack,Bakery,1,6.94,15,5.90,Gift Card,Non-Member,C119
+T8000498,2024-11-20,13:07:50,S005,Southgate,P1025,Pasta 500g,Pantry,4,2.02,5,7.68,Gift Card,Member,C110
+T8000499,2024-11-20,13:08:35,S005,Southgate,P1025,Pasta 500g,Pantry,1,2.25,0,2.25,Debit Card,Non-Member,C109
+T8000500,2024-11-20,13:09:03,S001,Downtown,P1035,Frozen Pizza,Frozen,2,6.61,0,13.22,Gift Card,Non-Member,C112
+T8000501,2024-11-20,13:09:05,S003,North Plaza,P1021,Potato Chips 150g,Snacks,4,3.55,0,14.20,Cash,Member,C115
+T8000502,2024-11-20,13:09:35,S004,East Market,P1030,Paper Towels 6pk,Household,4,8.59,5,32.64,Cash,Non-Member,C117
+T8000503,2024-11-20,13:09:37,S003,North Plaza,P1028,Tomato Sauce 500g,Pantry,1,3.02,0,3.02,Gift Card,Non-Member,C108
+T8000504,2024-11-20,13:10:24,S001,Downtown,P1005,White Bread Loaf,Bakery,4,2.41,0,9.64,Debit Card,Member,C113
+T8000505,2024-11-20,13:10:37,S005,Southgate,P1007,Bagels 6pk,Bakery,1,5.47,5,5.20,Credit Card,Non-Member,C102
+T8000506,2024-11-20,13:11:18,S003,North Plaza,P1001,Whole Milk 1L,Dairy,1,3.54,25,2.66,Mobile Wallet,Member,C103
+T8000507,2024-11-20,13:11:26,S003,North Plaza,P1023,Mixed Nuts 250g,Snacks,1,8.66,15,7.36,Mobile Wallet,Member,C111
+T8000508,2024-11-20,13:11:39,S001,Downtown,P1033,Shampoo 400ml,Personal Care,4,7.30,0,29.20,Credit Card,Member,C101
+T8000509,2024-11-20,13:12:09,S002,Westside Mall,P1009,Apples 1kg,Produce,3,3.19,5,9.09,Mobile Wallet,Member,C104
+T8000510,2024-11-20,13:12:56,S002,Westside Mall,P1007,Bagels 6pk,Bakery,2,5.22,10,9.40,Mobile Wallet,Non-Member,C108
+T8000511,2024-11-20,13:13:11,S001,Downtown,P1022,Chocolate Bar,Snacks,6,2.06,25,9.27,Mobile Wallet,Non-Member,C109
+T8000512,2024-11-20,13:13:25,S001,Downtown,P1010,Tomatoes 1kg,Produce,1,3.75,5,3.56,Mobile Wallet,Member,C101
+T8000513,2024-11-20,13:13:27,S002,Westside Mall,P1004,Butter 250g,Dairy,3,4.35,0,13.05,Debit Card,Member,C108
+T8000514,2024-11-20,13:15:03,S001,Downtown,P1029,Dish Soap 750ml,Household,2,4.10,0,8.20,Mobile Wallet,Member,C116
+T8000515,2024-11-20,13:15:05,S001,Downtown,P1020,Green Tea 25 bags,Beverages,1,4.58,20,3.66,Mobile Wallet,Member,C101
+T8000516,2024-11-20,13:15:34,S001,Downtown,P1007,Bagels 6pk,Bakery,4,5.03,20,16.10,Gift Card,Member,C102
+T8000517,2024-11-20,13:16:20,S005,Southgate,P1022,Chocolate Bar,Snacks,4,2.20,0,8.80,Cash,Member,C101
+T8000518,2024-11-20,13:16:58,S001,Downtown,P1036,Ice Cream 1L,Frozen,1,5.69,5,5.41,Gift Card,Non-Member,C111
+T8000519,2024-11-20,13:17:25,S001,Downtown,P1014,Salmon Fillet 500g,Seafood,6,16.12,5,91.88,Credit Card,Member,C116
+T8000520,2024-11-20,13:18:14,S003,North Plaza,P1010,Tomatoes 1kg,Produce,1,3.60,0,3.60,Credit Card,Non-Member,C111
+T8000521,2024-11-20,13:19:17,S001,Downtown,P1006,Croissant Pack,Bakery,3,7.21,15,18.39,Gift Card,Non-Member,C104
+T8000522,2024-11-20,13:19:47,S005,Southgate,P1016,Orange Juice 1L,Beverages,6,3.76,15,19.18,Mobile Wallet,Member,C106
+T8000523,2024-11-20,13:19:57,S002,Westside Mall,P1039,Cereal 500g,Pantry,4,5.41,0,21.64,Mobile Wallet,Non-Member,C107
+T8000524,2024-11-20,13:20:33,S003,North Plaza,P1027,Olive Oil 1L,Pantry,1,10.30,0,10.30,Mobile Wallet,Member,C118
+T8000525,2024-11-20,13:21:08,S004,East Market,P1003,Greek Yogurt 500g,Dairy,6,4.56,0,27.36,Mobile Wallet,Non-Member,C103
+T8000526,2024-11-20,13:22:16,S004,East Market,P1029,Dish Soap 750ml,Household,2,4.62,0,9.24,Gift Card,Non-Member,C105
+T8000527,2024-11-20,13:23:13,S003,North Plaza,P1023,Mixed Nuts 250g,Snacks,4,8.07,0,32.28,Debit Card,Non-Member,C117
+T8000528,2024-11-20,13:23:19,S003,North Plaza,P1020,Green Tea 25 bags,Beverages,3,4.28,0,12.84,Gift Card,Member,C114
+T8000529,2024-11-20,13:23:50,S003,North Plaza,P1039,Cereal 500g,Pantry,1,5.56,5,5.28,Debit Card,Member,C114
+T8000530,2024-11-20,13:23:51,S001,Downtown,P1005,White Bread Loaf,Bakery,1,2.51,0,2.51,Debit Card,Member,C119
+T8000531,2024-11-20,13:25:14,S001,Downtown,P1025,Pasta 500g,Pantry,1,2.09,0,2.09,Gift Card,Non-Member,C107
+T8000532,2024-11-20,13:25:16,S001,Downtown,P1001,Whole Milk 1L,Dairy,1,3.32,0,3.32,Gift Card,Member,C112
+T8000533,2024-11-20,13:25:44,S003,North Plaza,P1001,Whole Milk 1L,Dairy,3,3.64,5,10.37,Gift Card,Non-Member,C110
+T8000534,2024-11-20,13:25:50,S005,Southgate,P1038,Eggs 12pk,Dairy,3,4.69,15,11.96,Debit Card,Non-Member,C111
+T8000535,2024-11-20,13:26:04,S003,North Plaza,P1011,Spinach 250g,Produce,1,2.48,10,2.23,Cash,Member,C104
+T8000536,2024-11-20,13:26:38,S001,Downtown,P1033,Shampoo 400ml,Personal Care,1,6.51,5,6.18,Mobile Wallet,Member,C114
+T8000537,2024-11-20,13:26:46,S005,Southgate,P1003,Greek Yogurt 500g,Dairy,2,4.38,0,8.76,Mobile Wallet,Member,C119
+T8000538,2024-11-20,13:27:44,S004,East Market,P1005,White Bread Loaf,Bakery,2,2.62,0,5.24,Credit Card,Non-Member,C117
+T8000539,2024-11-20,13:28:29,S003,North Plaza,P1021,Potato Chips 150g,Snacks,1,2.95,0,2.95,Cash,Non-Member,C109
+T8000540,2024-11-20,13:28:46,S005,Southgate,P1003,Greek Yogurt 500g,Dairy,2,4.68,0,9.36,Debit Card,Member,C115
+T8000541,2024-11-20,13:29:13,S005,Southgate,P1039,Cereal 500g,Pantry,4,5.73,0,22.92,Gift Card,Member,C108
+T8000542,2024-11-20,13:30:21,S004,East Market,P1034,Hand Soap 300ml,Personal Care,5,3.25,25,12.19,Mobile Wallet,Non-Member,C112
+T8000543,2024-11-20,13:31:24,S002,Westside Mall,P1032,Toothpaste 100ml,Personal Care,3,3.88,20,9.31,Mobile Wallet,Non-Member,C101
+T8000544,2024-11-20,13:31:59,S003,North Plaza,P1002,Cheddar Cheese 200g,Dairy,1,6.02,0,6.02,Debit Card,Non-Member,C102
+T8000545,2024-11-20,13:32:17,S002,Westside Mall,P1008,Bananas 1kg,Produce,4,1.37,5,5.21,Credit Card,Member,C119
+T8000546,2024-11-20,13:33:12,S005,Southgate,P1038,Eggs 12pk,Dairy,4,5.06,0,20.24,Gift Card,Member,C115
+T8000547,2024-11-20,13:33:32,S005,Southgate,P1024,Cookies 300g,Snacks,3,4.65,0,13.95,Debit Card,Member,C102
+T8000548,2024-11-20,13:33:37,S005,Southgate,P1022,Chocolate Bar,Snacks,4,1.96,0,7.84,Credit Card,Member,C110
+T8000549,2024-11-20,13:34:51,S005,Southgate,P1031,Laundry Detergent 2L,Household,3,13.23,0,39.69,Credit Card,Member,C106
+T8000550,2024-11-20,13:35:22,S001,Downtown,P1006,Croissant Pack,Bakery,1,7.01,5,6.66,Gift Card,Non-Member,C115
+T8000551,2024-11-20,13:35:38,S001,Downtown,P1012,Chicken Breast 1kg,Meat,1,11.86,20,9.49,Gift Card,Non-Member,C112
+T8000552,2024-11-20,13:36:24,S005,Southgate,P1005,White Bread Loaf,Bakery,4,2.46,0,9.84,Mobile Wallet,Member,C101
+T8000553,2024-11-20,13:36:40,S004,East Market,P1020,Green Tea 25 bags,Beverages,2,4.66,25,6.99,Debit Card,Non-Member,C102
+T8000554,2024-11-20,13:37:14,S005,Southgate,P1038,Eggs 12pk,Dairy,2,5.33,0,10.66,Debit Card,Member,C119
+T8000555,2024-11-20,13:38:55,S005,Southgate,P1025,Pasta 500g,Pantry,6,2.30,5,13.11,Debit Card,Member,C101
+T8000556,2024-11-20,13:39:06,S001,Downtown,P1026,Rice 2kg,Pantry,1,5.95,0,5.95,Debit Card,Non-Member,C115
+T8000557,2024-11-20,13:39:14,S001,Downtown,P1035,Frozen Pizza,Frozen,3,7.47,0,22.41,Gift Card,Member,C114
+T8000558,2024-11-20,13:39:22,S001,Downtown,P1002,Cheddar Cheese 200g,Dairy,3,6.05,0,18.15,Credit Card,Member,C119
+T8000559,2024-11-20,13:40:00,S004,East Market,P1012,Chicken Breast 1kg,Meat,4,12.19,0,48.76,Debit Card,Member,C109
+T8000560,2024-11-20,13:40:53,S003,North Plaza,P1003,Greek Yogurt 500g,Dairy,1,4.03,15,3.43,Gift Card,Non-Member,C114
+T8000561,2024-11-20,13:41:19,S002,Westside Mall,P1017,Cola 2L,Beverages,2,2.98,15,5.07,Cash,Member,C113
+T8000562,2024-11-20,13:42:10,S004,East Market,P1027,Olive Oil 1L,Pantry,2,11.61,5,22.06,Mobile Wallet,Non-Member,C118
+T8000563,2024-11-20,13:42:50,S004,East Market,P1010,Tomatoes 1kg,Produce,1,3.20,5,3.04,Debit Card,Member,C103
+T8000564,2024-11-20,13:43:08,S003,North Plaza,P1010,Tomatoes 1kg,Produce,2,3.73,0,7.46,Gift Card,Member,C109
+T8000565,2024-11-20,13:43:53,S003,North Plaza,P1033,Shampoo 400ml,Personal Care,5,6.96,20,27.84,Gift Card,Member,C117
+T8000566,2024-11-20,13:44:25,S005,Southgate,P1003,Greek Yogurt 500g,Dairy,3,4.19,15,10.68,Gift Card,Member,C103
+T8000567,2024-11-20,13:44:43,S005,Southgate,P1034,Hand Soap 300ml,Personal Care,1,3.67,0,3.67,Debit Card,Member,C119
+T8000568,2024-11-20,13:45:42,S001,Downtown,P1002,Cheddar Cheese 200g,Dairy,4,5.41,10,19.48,Cash,Non-Member,C114
+T8000569,2024-11-20,13:46:08,S004,East Market,P1037,Frozen Veggies 1kg,Frozen,3,4.97,10,13.42,Cash,Member,C118
+T8000570,2024-11-20,13:46:22,S002,Westside Mall,P1002,Cheddar Cheese 200g,Dairy,1,5.56,25,4.17,Debit Card,Member,C120
+T8000571,2024-11-20,13:47:11,S001,Downtown,P1002,Cheddar Cheese 200g,Dairy,2,6.44,0,12.88,Mobile Wallet,Non-Member,C113
+T8000572,2024-11-20,13:47:54,S002,Westside Mall,P1001,Whole Milk 1L,Dairy,1,3.81,15,3.24,Cash,Non-Member,C116
+T8000573,2024-11-20,13:48:02,S001,Downtown,P1013,Ground Beef 1kg,Meat,3,9.52,0,28.56,Cash,Non-Member,C103
+T8000574,2024-11-20,13:48:19,S003,North Plaza,P1001,Whole Milk 1L,Dairy,1,3.64,5,3.46,Cash,Member,C117
+T8000575,2024-11-20,13:48:35,S002,Westside Mall,P1020,Green Tea 25 bags,Beverages,3,4.62,20,11.09,Mobile Wallet,Member,C104
+T8000576,2024-11-20,13:49:13,S001,Downtown,P1038,Eggs 12pk,Dairy,1,5.21,10,4.69,Gift Card,Member,C109
+T8000577,2024-11-20,13:51:28,S003,North Plaza,P1018,Mineral Water 1.5L,Beverages,1,1.33,15,1.13,Mobile Wallet,Member,C112
+T8000578,2024-11-20,13:54:32,S003,North Plaza,P1037,Frozen Veggies 1kg,Frozen,1,4.69,0,4.69,Mobile Wallet,Non-Member,C104
+T8000579,2024-11-20,13:55:36,S002,Westside Mall,P1002,Cheddar Cheese 200g,Dairy,6,5.71,0,34.26,Cash,Member,C105
+T8000580,2024-11-20,13:57:29,S004,East Market,P1009,Apples 1kg,Produce,1,2.97,0,2.97,Debit Card,Non-Member,C107
+T8000581,2024-11-20,13:57:32,S004,East Market,P1008,Bananas 1kg,Produce,3,1.41,15,3.60,Mobile Wallet,Member,C115
+T8000582,2024-11-20,13:57:38,S004,East Market,P1028,Tomato Sauce 500g,Pantry,1,3.34,0,3.34,Mobile Wallet,Member,C120
+T8000583,2024-11-20,13:57:56,S004,East Market,P1005,White Bread Loaf,Bakery,3,2.67,10,7.21,Gift Card,Non-Member,C116
+T8000584,2024-11-20,13:58:03,S001,Downtown,P1004,Butter 250g,Dairy,4,4.42,0,17.68,Credit Card,Non-Member,C119
+T8000585,2024-11-20,13:58:49,S002,Westside Mall,P1030,Paper Towels 6pk,Household,3,9.64,10,26.03,Credit Card,Member,C104
+T8000586,2024-11-20,13:59:04,S001,Downtown,P1001,Whole Milk 1L,Dairy,2,3.37,10,6.07,Mobile Wallet,Member,C118
+T8000587,2024-11-20,13:59:56,S004,East Market,P1024,Cookies 300g,Snacks,3,4.88,0,14.64,Mobile Wallet,Member,C111
+T8000588,2024-11-20,14:00:37,S002,Westside Mall,P1008,Bananas 1kg,Produce,1,1.41,5,1.34,Credit Card,Member,C117
+T8000589,2024-11-20,14:02:18,S004,East Market,P1009,Apples 1kg,Produce,1,3.08,0,3.08,Gift Card,Non-Member,C115
+T8000590,2024-11-20,14:02:48,S005,Southgate,P1033,Shampoo 400ml,Personal Care,4,7.15,0,28.60,Gift Card,Non-Member,C102
+T8000591,2024-11-20,14:03:04,S002,Westside Mall,P1039,Cereal 500g,Pantry,5,5.55,10,24.98,Mobile Wallet,Member,C119
+T8000592,2024-11-20,14:03:29,S005,Southgate,P1018,Mineral Water 1.5L,Beverages,5,1.14,0,5.70,Cash,Member,C112
+T8000593,2024-11-20,14:04:18,S004,East Market,P1032,Toothpaste 100ml,Personal Care,1,3.77,15,3.20,Credit Card,Member,C106
+T8000594,2024-11-20,14:04:34,S001,Downtown,P1004,Butter 250g,Dairy,4,4.90,5,18.62,Debit Card,Member,C119
+T8000595,2024-11-20,14:05:50,S002,Westside Mall,P1022,Chocolate Bar,Snacks,2,2.02,10,3.64,Debit Card,Non-Member,C113
+T8000596,2024-11-20,14:06:09,S003,North Plaza,P1028,Tomato Sauce 500g,Pantry,1,3.41,15,2.90,Mobile Wallet,Non-Member,C106
+T8000597,2024-11-20,14:06:31,S004,East Market,P1007,Bagels 6pk,Bakery,1,5.14,0,5.14,Debit Card,Non-Member,C116
+T8000598,2024-11-20,14:06:50,S005,Southgate,P1010,Tomatoes 1kg,Produce,1,3.62,20,2.90,Debit Card,Non-Member,C101
+T8000599,2024-11-20,14:06:52,S004,East Market,P1008,Bananas 1kg,Produce,2,1.16,0,2.32,Mobile Wallet,Member,C116
+T8000600,2024-11-20,14:07:42,S003,North Plaza,P1014,Salmon Fillet 500g,Seafood,1,13.55,0,13.55,Credit Card,Member,C116
+T8000601,2024-11-20,14:08:33,S005,Southgate,P1038,Eggs 12pk,Dairy,2,4.69,0,9.38,Cash,Non-Member,C120
+T8000602,2024-11-20,14:10:28,S003,North Plaza,P1029,Dish Soap 750ml,Household,6,4.46,0,26.76,Credit Card,Non-Member,C112
+T8000603,2024-11-20,14:10:35,S005,Southgate,P1031,Laundry Detergent 2L,Household,2,13.75,5,26.13,Gift Card,Member,C111
+T8000604,2024-11-20,14:11:02,S005,Southgate,P1004,Butter 250g,Dairy,1,4.77,5,4.53,Debit Card,Member,C118
+T8000605,2024-11-20,14:11:42,S001,Downtown,P1004,Butter 250g,Dairy,4,4.81,5,18.28,Debit Card,Member,C106
+T8000606,2024-11-20,14:12:15,S002,Westside Mall,P1039,Cereal 500g,Pantry,2,5.24,25,7.86,Gift Card,Non-Member,C114
+T8000607,2024-11-20,14:12:25,S001,Downtown,P1026,Rice 2kg,Pantry,1,6.23,5,5.92,Credit Card,Non-Member,C102
+T8000608,2024-11-20,14:14:43,S002,Westside Mall,P1012,Chicken Breast 1kg,Meat,4,12.96,5,49.25,Cash,Member,C102
+T8000609,2024-11-20,14:16:35,S001,Downtown,P1023,Mixed Nuts 250g,Snacks,4,8.70,0,34.80,Debit Card,Member,C117
+T8000610,2024-11-20,14:18:04,S004,East Market,P1037,Frozen Veggies 1kg,Frozen,3,4.78,0,14.34,Debit Card,Member,C107
+T8000611,2024-11-20,14:20:12,S004,East Market,P1025,Pasta 500g,Pantry,3,2.24,5,6.38,Debit Card,Non-Member,C105
+T8000612,2024-11-20,14:20:19,S004,East Market,P1021,Potato Chips 150g,Snacks,2,2.98,10,5.36,Debit Card,Member,C117
+T8000613,2024-11-20,14:20:47,S004,East Market,P1018,Mineral Water 1.5L,Beverages,1,1.23,0,1.23,Mobile Wallet,Member,C102
+T8000614,2024-11-20,14:20:52,S001,Downtown,P1018,Mineral Water 1.5L,Beverages,3,1.15,10,3.11,Gift Card,Member,C105
+T8000615,2024-11-20,14:21:34,S001,Downtown,P1022,Chocolate Bar,Snacks,1,2.26,5,2.15,Debit Card,Member,C109
+T8000616,2024-11-20,14:22:11,S002,Westside Mall,P1021,Potato Chips 150g,Snacks,3,2.94,0,8.82,Gift Card,Non-Member,C104
+T8000617,2024-11-20,14:23:21,S001,Downtown,P1002,Cheddar Cheese 200g,Dairy,1,5.40,15,4.59,Credit Card,Non-Member,C101
+T8000618,2024-11-20,14:24:28,S002,Westside Mall,P1006,Croissant Pack,Bakery,2,7.33,0,14.66,Credit Card,Member,C111
+T8000619,2024-11-20,14:25:02,S002,Westside Mall,P1027,Olive Oil 1L,Pantry,3,10.27,20,24.65,Credit Card,Non-Member,C107
+T8000620,2024-11-20,14:25:43,S003,North Plaza,P1036,Ice Cream 1L,Frozen,1,5.82,15,4.95,Debit Card,Non-Member,C103
+T8000621,2024-11-20,14:25:53,S005,Southgate,P1039,Cereal 500g,Pantry,3,5.38,5,15.33,Mobile Wallet,Member,C120
+T8000622,2024-11-20,14:26:08,S005,Southgate,P1009,Apples 1kg,Produce,1,2.71,10,2.44,Credit Card,Non-Member,C101
+T8000623,2024-11-20,14:26:57,S001,Downtown,P1010,Tomatoes 1kg,Produce,3,3.41,0,10.23,Gift Card,Member,C112
+T8000624,2024-11-20,14:27:04,S005,Southgate,P1016,Orange Juice 1L,Beverages,1,3.65,0,3.65,Gift Card,Non-Member,C113
+T8000625,2024-11-20,14:31:13,S002,Westside Mall,P1037,Frozen Veggies 1kg,Frozen,5,4.94,20,19.76,Credit Card,Non-Member,C110
+T8000626,2024-11-20,14:31:20,S004,East Market,P1020,Green Tea 25 bags,Beverages,2,4.09,0,8.18,Cash,Member,C112
+T8000627,2024-11-20,14:32:54,S005,Southgate,P1001,Whole Milk 1L,Dairy,3,3.62,5,10.32,Credit Card,Non-Member,C115
+T8000628,2024-11-20,14:33:05,S002,Westside Mall,P1030,Paper Towels 6pk,Household,2,9.60,25,14.40,Credit Card,Member,C107
+T8000629,2024-11-20,14:34:54,S005,Southgate,P1021,Potato Chips 150g,Snacks,2,3.31,5,6.29,Gift Card,Member,C118
+T8000630,2024-11-20,14:36:57,S001,Downtown,P1001,Whole Milk 1L,Dairy,2,3.49,0,6.98,Cash,Non-Member,C115
+T8000631,2024-11-20,14:37:04,S005,Southgate,P1036,Ice Cream 1L,Frozen,4,5.43,0,21.72,Mobile Wallet,Non-Member,C101
+T8000632,2024-11-20,14:37:37,S004,East Market,P1027,Olive Oil 1L,Pantry,1,12.02,0,12.02,Debit Card,Non-Member,C119
+T8000633,2024-11-20,14:38:07,S004,East Market,P1036,Ice Cream 1L,Frozen,2,5.83,0,11.66,Mobile Wallet,Member,C109
+T8000634,2024-11-20,14:38:37,S002,Westside Mall,P1001,Whole Milk 1L,Dairy,1,3.74,15,3.18,Gift Card,Non-Member,C105
+T8000635,2024-11-20,14:40:15,S005,Southgate,P1002,Cheddar Cheese 200g,Dairy,1,6.25,15,5.31,Debit Card,Non-Member,C108
+T8000636,2024-11-20,14:41:15,S004,East Market,P1021,Potato Chips 150g,Snacks,2,3.25,0,6.50,Mobile Wallet,Non-Member,C103
+T8000637,2024-11-20,14:41:27,S005,Southgate,P1021,Potato Chips 150g,Snacks,1,2.95,0,2.95,Cash,Member,C104
+T8000638,2024-11-20,14:44:07,S005,Southgate,P1013,Ground Beef 1kg,Meat,4,9.61,10,34.60,Gift Card,Member,C114
+T8000639,2024-11-20,14:44:38,S001,Downtown,P1019,Coffee Beans 500g,Beverages,1,12.22,0,12.22,Debit Card,Member,C113
+T8000640,2024-11-20,14:44:39,S001,Downtown,P1010,Tomatoes 1kg,Produce,1,3.19,0,3.19,Credit Card,Member,C116
+T8000641,2024-11-20,14:46:07,S002,Westside Mall,P1038,Eggs 12pk,Dairy,2,5.09,0,10.18,Gift Card,Non-Member,C120
+T8000642,2024-11-20,14:46:25,S002,Westside Mall,P1037,Frozen Veggies 1kg,Frozen,2,4.62,15,7.85,Gift Card,Member,C119
+T8000643,2024-11-20,14:46:48,S002,Westside Mall,P1029,Dish Soap 750ml,Household,1,4.21,0,4.21,Gift Card,Member,C107
+T8000644,2024-11-20,14:47:40,S004,East Market,P1031,Laundry Detergent 2L,Household,1,13.53,10,12.18,Gift Card,Member,C119
+T8000645,2024-11-20,14:48:44,S003,North Plaza,P1007,Bagels 6pk,Bakery,3,4.88,0,14.64,Credit Card,Non-Member,C114
+T8000646,2024-11-20,14:49:48,S001,Downtown,P1021,Potato Chips 150g,Snacks,1,3.20,0,3.20,Mobile Wallet,Member,C103
+T8000647,2024-11-20,14:50:38,S004,East Market,P1034,Hand Soap 300ml,Personal Care,3,3.70,5,10.55,Debit Card,Member,C118
+T8000648,2024-11-20,14:52:32,S003,North Plaza,P1018,Mineral Water 1.5L,Beverages,3,1.25,10,3.38,Mobile Wallet,Member,C107
+T8000649,2024-11-20,14:53:21,S003,North Plaza,P1021,Potato Chips 150g,Snacks,1,3.38,0,3.38,Cash,Member,C104
+T8000650,2024-11-20,14:54:46,S004,East Market,P1021,Potato Chips 150g,Snacks,6,3.20,0,19.20,Mobile Wallet,Member,C101
+T8000651,2024-11-20,14:55:15,S004,East Market,P1023,Mixed Nuts 250g,Snacks,3,7.20,0,21.60,Cash,Non-Member,C103
+T8000652,2024-11-20,14:56:28,S001,Downtown,P1037,Frozen Veggies 1kg,Frozen,1,4.32,0,4.32,Gift Card,Member,C107
+T8000653,2024-11-20,14:59:11,S001,Downtown,P1018,Mineral Water 1.5L,Beverages,1,1.26,0,1.26,Cash,Member,C103
+T8000654,2024-11-20,14:59:39,S003,North Plaza,P1037,Frozen Veggies 1kg,Frozen,2,4.33,5,8.23,Debit Card,Member,C118
+T8000655,2024-11-20,15:02:16,S001,Downtown,P1040,Honey 500g,Pantry,1,8.51,0,8.51,Debit Card,Member,C103
+T8000656,2024-11-20,15:03:12,S004,East Market,P1010,Tomatoes 1kg,Produce,5,3.58,5,17.01,Cash,Member,C104
+T8000657,2024-11-20,15:03:48,S004,East Market,P1039,Cereal 500g,Pantry,3,5.18,10,13.99,Cash,Member,C116
+T8000658,2024-11-20,15:03:50,S002,Westside Mall,P1020,Green Tea 25 bags,Beverages,3,4.86,0,14.58,Cash,Member,C106
+T8000659,2024-11-20,15:03:57,S004,East Market,P1003,Greek Yogurt 500g,Dairy,2,4.53,0,9.06,Credit Card,Member,C106
+T8000660,2024-11-20,15:05:04,S005,Southgate,P1007,Bagels 6pk,Bakery,1,4.72,0,4.72,Cash,Non-Member,C118
+T8000661,2024-11-20,15:05:23,S004,East Market,P1034,Hand Soap 300ml,Personal Care,1,3.12,10,2.81,Cash,Member,C107
+T8000662,2024-11-20,15:05:43,S004,East Market,P1007,Bagels 6pk,Bakery,2,4.91,0,9.82,Cash,Non-Member,C102
+T8000663,2024-11-20,15:06:34,S002,Westside Mall,P1003,Greek Yogurt 500g,Dairy,2,4.43,10,7.97,Debit Card,Member,C111
+T8000664,2024-11-20,15:06:47,S005,Southgate,P1004,Butter 250g,Dairy,2,4.73,15,8.04,Mobile Wallet,Non-Member,C109
+T8000665,2024-11-20,15:07:15,S001,Downtown,P1019,Coffee Beans 500g,Beverages,1,13.43,0,13.43,Gift Card,Non-Member,C110
+T8000666,2024-11-20,15:07:31,S002,Westside Mall,P1020,Green Tea 25 bags,Beverages,2,4.56,10,8.21,Mobile Wallet,Member,C102
+T8000667,2024-11-20,15:09:22,S003,North Plaza,P1010,Tomatoes 1kg,Produce,2,3.64,0,7.28,Debit Card,Non-Member,C113
+T8000668,2024-11-20,15:10:12,S005,Southgate,P1005,White Bread Loaf,Bakery,2,2.54,0,5.08,Credit Card,Member,C113
+T8000669,2024-11-20,15:10:24,S002,Westside Mall,P1005,White Bread Loaf,Bakery,1,2.39,10,2.15,Gift Card,Member,C105
+T8000670,2024-11-20,15:10:25,S002,Westside Mall,P1026,Rice 2kg,Pantry,3,6.90,0,20.70,Cash,Member,C106
+T8000671,2024-11-20,15:10:36,S004,East Market,P1012,Chicken Breast 1kg,Meat,1,12.25,10,11.03,Credit Card,Member,C105
+T8000672,2024-11-20,15:10:46,S002,Westside Mall,P1036,Ice Cream 1L,Frozen,2,5.49,10,9.88,Gift Card,Member,C118
+T8000673,2024-11-20,15:12:25,S005,Southgate,P1027,Olive Oil 1L,Pantry,3,10.55,0,31.65,Mobile Wallet,Non-Member,C117
+T8000674,2024-11-20,15:12:29,S001,Downtown,P1020,Green Tea 25 bags,Beverages,1,4.23,5,4.02,Credit Card,Member,C106
+T8000675,2024-11-20,15:12:44,S005,Southgate,P1025,Pasta 500g,Pantry,1,2.04,10,1.84,Mobile Wallet,Non-Member,C113
+T8000676,2024-11-20,15:12:55,S003,North Plaza,P1016,Orange Juice 1L,Beverages,1,3.84,5,3.65,Credit Card,Member,C108
+T8000677,2024-11-20,15:13:58,S003,North Plaza,P1030,Paper Towels 6pk,Household,3,8.83,5,25.17,Mobile Wallet,Member,C119
+T8000678,2024-11-20,15:15:53,S002,Westside Mall,P1040,Honey 500g,Pantry,1,8.21,0,8.21,Mobile Wallet,Member,C113
+T8000679,2024-11-20,15:16:23,S005,Southgate,P1034,Hand Soap 300ml,Personal Care,2,3.12,0,6.24,Cash,Member,C120
+T8000680,2024-11-20,15:17:12,S004,East Market,P1009,Apples 1kg,Produce,2,2.77,0,5.54,Mobile Wallet,Non-Member,C115
+T8000681,2024-11-20,15:17:59,S001,Downtown,P1008,Bananas 1kg,Produce,5,1.20,0,6.00,Debit Card,Non-Member,C112
+T8000682,2024-11-20,15:18:09,S002,Westside Mall,P1019,Coffee Beans 500g,Beverages,2,12.78,0,25.56,Credit Card,Non-Member,C114
+T8000683,2024-11-20,15:19:11,S001,Downtown,P1004,Butter 250g,Dairy,1,4.96,0,4.96,Mobile Wallet,Non-Member,C108
+T8000684,2024-11-20,15:19:20,S003,North Plaza,P1031,Laundry Detergent 2L,Household,1,12.76,0,12.76,Gift Card,Member,C102
+T8000685,2024-11-20,15:19:52,S004,East Market,P1023,Mixed Nuts 250g,Snacks,1,8.61,0,8.61,Cash,Non-Member,C116
+T8000686,2024-11-20,15:22:17,S005,Southgate,P1026,Rice 2kg,Pantry,2,5.94,0,11.88,Debit Card,Non-Member,C105
+T8000687,2024-11-20,15:22:26,S002,Westside Mall,P1021,Potato Chips 150g,Snacks,2,3.13,10,5.63,Cash,Non-Member,C107
+T8000688,2024-11-20,15:23:12,S003,North Plaza,P1033,Shampoo 400ml,Personal Care,1,7.37,0,7.37,Mobile Wallet,Member,C110
+T8000689,2024-11-20,15:23:33,S001,Downtown,P1004,Butter 250g,Dairy,1,5.08,20,4.06,Cash,Member,C108
+T8000690,2024-11-20,15:24:16,S001,Downtown,P1004,Butter 250g,Dairy,2,4.58,10,8.24,Cash,Member,C119
+T8000691,2024-11-20,15:25:00,S001,Downtown,P1020,Green Tea 25 bags,Beverages,1,4.69,0,4.69,Debit Card,Non-Member,C117
+T8000692,2024-11-20,15:26:04,S004,East Market,P1001,Whole Milk 1L,Dairy,5,3.23,0,16.15,Gift Card,Non-Member,C114
+T8000693,2024-11-20,15:26:34,S001,Downtown,P1003,Greek Yogurt 500g,Dairy,1,4.06,0,4.06,Mobile Wallet,Non-Member,C107
+T8000694,2024-11-20,15:29:29,S001,Downtown,P1001,Whole Milk 1L,Dairy,3,3.62,0,10.86,Gift Card,Member,C108
+T8000695,2024-11-20,15:29:59,S002,Westside Mall,P1040,Honey 500g,Pantry,4,7.69,0,30.76,Credit Card,Member,C102
+T8000696,2024-11-20,15:34:31,S002,Westside Mall,P1033,Shampoo 400ml,Personal Care,5,7.04,10,31.68,Gift Card,Member,C111
+T8000697,2024-11-20,15:34:46,S002,Westside Mall,P1007,Bagels 6pk,Bakery,1,4.90,0,4.90,Debit Card,Member,C116
+T8000698,2024-11-20,15:35:42,S005,Southgate,P1001,Whole Milk 1L,Dairy,1,3.59,5,3.41,Debit Card,Non-Member,C116
+T8000699,2024-11-20,15:36:11,S004,East Market,P1021,Potato Chips 150g,Snacks,1,3.43,0,3.43,Gift Card,Member,C111
+T8000700,2024-11-20,15:37:31,S002,Westside Mall,P1001,Whole Milk 1L,Dairy,1,3.46,0,3.46,Cash,Member,C101
+T8000701,2024-11-20,15:37:38,S004,East Market,P1013,Ground Beef 1kg,Meat,1,9.47,0,9.47,Credit Card,Non-Member,C101
+T8000702,2024-11-20,15:37:51,S005,Southgate,P1017,Cola 2L,Beverages,3,2.78,10,7.51,Mobile Wallet,Non-Member,C103
+T8000703,2024-11-20,15:39:35,S003,North Plaza,P1003,Greek Yogurt 500g,Dairy,6,3.93,10,21.22,Cash,Member,C110
+T8000704,2024-11-20,15:39:55,S003,North Plaza,P1039,Cereal 500g,Pantry,1,5.01,5,4.76,Gift Card,Non-Member,C119
+T8000705,2024-11-20,15:39:58,S002,Westside Mall,P1038,Eggs 12pk,Dairy,1,5.01,0,5.01,Gift Card,Non-Member,C118
+T8000706,2024-11-20,15:42:27,S001,Downtown,P1008,Bananas 1kg,Produce,1,1.39,25,1.04,Credit Card,Non-Member,C111
+T8000707,2024-11-20,15:43:50,S003,North Plaza,P1034,Hand Soap 300ml,Personal Care,1,3.41,0,3.41,Debit Card,Non-Member,C120
+T8000708,2024-11-20,15:44:57,S004,East Market,P1020,Green Tea 25 bags,Beverages,1,4.06,15,3.45,Mobile Wallet,Member,C107
+T8000709,2024-11-20,15:45:27,S004,East Market,P1014,Salmon Fillet 500g,Seafood,4,15.16,10,54.58,Credit Card,Member,C101
+T8000710,2024-11-20,15:46:28,S001,Downtown,P1011,Spinach 250g,Produce,1,2.50,0,2.50,Debit Card,Non-Member,C103
+T8000711,2024-11-20,15:46:48,S003,North Plaza,P1015,Shrimp 500g,Seafood,3,11.95,15,30.47,Gift Card,Member,C114
+T8000712,2024-11-20,15:47:11,S005,Southgate,P1018,Mineral Water 1.5L,Beverages,4,1.19,15,4.05,Cash,Non-Member,C104
+T8000713,2024-11-20,15:47:38,S003,North Plaza,P1034,Hand Soap 300ml,Personal Care,1,3.60,10,3.24,Gift Card,Member,C110
+T8000714,2024-11-20,15:48:05,S003,North Plaza,P1037,Frozen Veggies 1kg,Frozen,1,4.52,20,3.62,Mobile Wallet,Member,C120
+T8000715,2024-11-20,15:48:35,S001,Downtown,P1027,Olive Oil 1L,Pantry,3,11.83,5,33.72,Cash,Member,C117
+T8000716,2024-11-20,15:49:15,S003,North Plaza,P1020,Green Tea 25 bags,Beverages,4,4.87,0,19.48,Credit Card,Non-Member,C110
+T8000717,2024-11-20,15:49:38,S002,Westside Mall,P1038,Eggs 12pk,Dairy,2,5.12,5,9.73,Debit Card,Non-Member,C118
+T8000718,2024-11-20,15:50:04,S002,Westside Mall,P1001,Whole Milk 1L,Dairy,1,3.21,10,2.89,Debit Card,Member,C103
+T8000719,2024-11-20,15:51:05,S003,North Plaza,P1009,Apples 1kg,Produce,1,2.92,10,2.63,Credit Card,Non-Member,C109
+T8000720,2024-11-20,15:51:31,S005,Southgate,P1027,Olive Oil 1L,Pantry,3,10.65,0,31.95,Gift Card,Member,C115
+T8000721,2024-11-20,15:51:43,S004,East Market,P1034,Hand Soap 300ml,Personal Care,2,3.60,0,7.20,Mobile Wallet,Member,C120
+T8000722,2024-11-20,15:52:32,S001,Downtown,P1001,Whole Milk 1L,Dairy,2,3.82,0,7.64,Mobile Wallet,Member,C113
+T8000723,2024-11-20,15:52:50,S002,Westside Mall,P1014,Salmon Fillet 500g,Seafood,1,13.57,0,13.57,Cash,Member,C104
+T8000724,2024-11-20,15:55:33,S004,East Market,P1018,Mineral Water 1.5L,Beverages,3,1.16,0,3.48,Gift Card,Member,C118
+T8000725,2024-11-20,15:55:55,S001,Downtown,P1040,Honey 500g,Pantry,3,8.16,5,23.26,Cash,Non-Member,C109
+T8000726,2024-11-20,15:56:42,S003,North Plaza,P1023,Mixed Nuts 250g,Snacks,3,7.58,5,21.60,Gift Card,Non-Member,C119
+T8000727,2024-11-20,15:58:39,S002,Westside Mall,P1024,Cookies 300g,Snacks,3,4.80,5,13.68,Debit Card,Member,C102
+T8000728,2024-11-20,15:59:12,S001,Downtown,P1036,Ice Cream 1L,Frozen,2,5.84,5,11.10,Debit Card,Non-Member,C120
+T8000729,2024-11-20,15:59:17,S005,Southgate,P1014,Salmon Fillet 500g,Seafood,2,13.62,0,27.24,Cash,Member,C109
+T8000730,2024-11-20,16:01:35,S005,Southgate,P1040,Honey 500g,Pantry,1,8.41,15,7.15,Cash,Member,C113
+T8000731,2024-11-20,16:01:50,S002,Westside Mall,P1031,Laundry Detergent 2L,Household,2,14.31,25,21.47,Debit Card,Non-Member,C116
+T8000732,2024-11-20,16:02:05,S001,Downtown,P1011,Spinach 250g,Produce,1,2.35,20,1.88,Debit Card,Member,C112
+T8000733,2024-11-20,16:02:42,S001,Downtown,P1030,Paper Towels 6pk,Household,2,9.17,0,18.34,Credit Card,Non-Member,C120
+T8000734,2024-11-20,16:03:38,S001,Downtown,P1031,Laundry Detergent 2L,Household,1,12.31,0,12.31,Debit Card,Member,C107
+T8000735,2024-11-20,16:03:39,S003,North Plaza,P1040,Honey 500g,Pantry,1,8.64,20,6.91,Credit Card,Member,C118
+T8000736,2024-11-20,16:03:54,S002,Westside Mall,P1024,Cookies 300g,Snacks,1,4.86,0,4.86,Gift Card,Non-Member,C102
+T8000737,2024-11-20,16:03:57,S005,Southgate,P1019,Coffee Beans 500g,Beverages,3,12.81,0,38.43,Credit Card,Member,C104
+T8000738,2024-11-20,16:05:27,S004,East Market,P1040,Honey 500g,Pantry,4,7.63,0,30.52,Gift Card,Non-Member,C104
+T8000739,2024-11-20,16:06:12,S004,East Market,P1014,Salmon Fillet 500g,Seafood,4,15.41,0,61.64,Cash,Member,C112
+T8000740,2024-11-20,16:06:24,S003,North Plaza,P1023,Mixed Nuts 250g,Snacks,3,7.78,5,22.17,Mobile Wallet,Member,C105
+T8000741,2024-11-20,16:06:44,S005,Southgate,P1020,Green Tea 25 bags,Beverages,1,4.91,5,4.66,Gift Card,Member,C110
+T8000742,2024-11-20,16:06:54,S005,Southgate,P1006,Croissant Pack,Bakery,1,7.05,5,6.70,Cash,Member,C115
+T8000743,2024-11-20,16:07:11,S005,Southgate,P1029,Dish Soap 750ml,Household,5,4.21,0,21.05,Cash,Non-Member,C114
+T8000744,2024-11-20,16:08:40,S002,Westside Mall,P1008,Bananas 1kg,Produce,5,1.25,0,6.25,Gift Card,Non-Member,C117
+T8000745,2024-11-20,16:09:16,S005,Southgate,P1009,Apples 1kg,Produce,4,3.20,0,12.80,Cash,Member,C104
+T8000746,2024-11-20,16:09:54,S003,North Plaza,P1037,Frozen Veggies 1kg,Frozen,2,4.77,0,9.54,Credit Card,Member,C101
+T8000747,2024-11-20,16:10:23,S001,Downtown,P1029,Dish Soap 750ml,Household,2,4.33,5,8.23,Mobile Wallet,Member,C102
+T8000748,2024-11-20,16:10:51,S001,Downtown,P1023,Mixed Nuts 250g,Snacks,3,8.39,0,25.17,Debit Card,Member,C108
+T8000749,2024-11-20,16:11:25,S005,Southgate,P1033,Shampoo 400ml,Personal Care,5,7.36,0,36.80,Mobile Wallet,Non-Member,C108
+T8000750,2024-11-20,16:12:03,S004,East Market,P1029,Dish Soap 750ml,Household,1,4.26,5,4.05,Debit Card,Member,C101
+T8000751,2024-11-20,16:12:09,S003,North Plaza,P1040,Honey 500g,Pantry,2,7.84,5,14.90,Gift Card,Member,C107
+T8000752,2024-11-20,16:12:57,S003,North Plaza,P1032,Toothpaste 100ml,Personal Care,2,4.08,20,6.53,Gift Card,Non-Member,C117
+T8000753,2024-11-20,16:13:29,S005,Southgate,P1037,Frozen Veggies 1kg,Frozen,2,4.99,15,8.48,Gift Card,Member,C113
+T8000754,2024-11-20,16:15:13,S004,East Market,P1006,Croissant Pack,Bakery,3,7.31,0,21.93,Debit Card,Member,C106
+T8000755,2024-11-20,16:15:38,S003,North Plaza,P1040,Honey 500g,Pantry,3,8.41,10,22.71,Mobile Wallet,Member,C103
+T8000756,2024-11-20,16:17:13,S002,Westside Mall,P1030,Paper Towels 6pk,Household,1,9.68,0,9.68,Mobile Wallet,Non-Member,C101
+T8000757,2024-11-20,16:17:18,S002,Westside Mall,P1014,Salmon Fillet 500g,Seafood,6,15.98,0,95.88,Mobile Wallet,Non-Member,C101
+T8000758,2024-11-20,16:17:37,S001,Downtown,P1007,Bagels 6pk,Bakery,1,5.47,5,5.20,Debit Card,Member,C108
+T8000759,2024-11-20,16:18:09,S005,Southgate,P1008,Bananas 1kg,Produce,1,1.40,5,1.33,Cash,Non-Member,C106
+T8000760,2024-11-20,16:18:20,S001,Downtown,P1036,Ice Cream 1L,Frozen,1,5.01,5,4.76,Debit Card,Member,C116
+T8000761,2024-11-20,16:19:36,S004,East Market,P1014,Salmon Fillet 500g,Seafood,6,14.53,15,74.10,Gift Card,Member,C109
+T8000762,2024-11-20,16:20:23,S002,Westside Mall,P1037,Frozen Veggies 1kg,Frozen,6,4.94,15,25.19,Debit Card,Non-Member,C108
+T8000763,2024-11-20,16:20:51,S002,Westside Mall,P1018,Mineral Water 1.5L,Beverages,2,1.16,0,2.32,Cash,Member,C106
+T8000764,2024-11-20,16:21:13,S002,Westside Mall,P1032,Toothpaste 100ml,Personal Care,1,3.58,5,3.40,Mobile Wallet,Member,C115
+T8000765,2024-11-20,16:21:54,S004,East Market,P1006,Croissant Pack,Bakery,2,6.30,10,11.34,Mobile Wallet,Non-Member,C109
+T8000766,2024-11-20,16:22:06,S003,North Plaza,P1038,Eggs 12pk,Dairy,2,5.36,0,10.72,Debit Card,Non-Member,C105
+T8000767,2024-11-20,16:24:25,S004,East Market,P1032,Toothpaste 100ml,Personal Care,1,3.95,0,3.95,Credit Card,Member,C114
+T8000768,2024-11-20,16:24:49,S003,North Plaza,P1004,Butter 250g,Dairy,1,5.14,25,3.86,Credit Card,Member,C117
+T8000769,2024-11-20,16:24:50,S002,Westside Mall,P1038,Eggs 12pk,Dairy,1,5.21,5,4.95,Gift Card,Member,C109
+T8000770,2024-11-20,16:24:56,S001,Downtown,P1001,Whole Milk 1L,Dairy,3,3.80,0,11.40,Cash,Member,C112
+T8000771,2024-11-20,16:25:11,S003,North Plaza,P1024,Cookies 300g,Snacks,5,4.44,0,22.20,Mobile Wallet,Member,C119
+T8000772,2024-11-20,16:27:10,S004,East Market,P1037,Frozen Veggies 1kg,Frozen,1,4.31,0,4.31,Mobile Wallet,Member,C119
+T8000773,2024-11-20,16:28:01,S004,East Market,P1038,Eggs 12pk,Dairy,1,5.30,0,5.30,Credit Card,Member,C101
+T8000774,2024-11-20,16:29:15,S005,Southgate,P1036,Ice Cream 1L,Frozen,3,5.93,10,16.01,Gift Card,Non-Member,C104
+T8000775,2024-11-20,16:29:24,S002,Westside Mall,P1014,Salmon Fillet 500g,Seafood,2,14.04,10,25.27,Mobile Wallet,Member,C106
+T8000776,2024-11-20,16:30:52,S004,East Market,P1036,Ice Cream 1L,Frozen,1,5.93,10,5.34,Gift Card,Member,C117
+T8000777,2024-11-20,16:30:57,S004,East Market,P1037,Frozen Veggies 1kg,Frozen,1,4.64,0,4.64,Credit Card,Member,C106
+T8000778,2024-11-20,16:31:11,S004,East Market,P1009,Apples 1kg,Produce,3,2.74,0,8.22,Debit Card,Non-Member,C103
+T8000779,2024-11-20,16:31:57,S004,East Market,P1003,Greek Yogurt 500g,Dairy,1,4.38,0,4.38,Gift Card,Member,C106
+T8000780,2024-11-20,16:32:35,S003,North Plaza,P1036,Ice Cream 1L,Frozen,2,5.96,15,10.13,Debit Card,Member,C103
+T8000781,2024-11-20,16:32:39,S005,Southgate,P1020,Green Tea 25 bags,Beverages,2,4.80,5,9.12,Gift Card,Member,C114
+T8000782,2024-11-20,16:33:22,S004,East Market,P1015,Shrimp 500g,Seafood,1,12.99,10,11.69,Debit Card,Non-Member,C120
+T8000783,2024-11-20,16:33:26,S004,East Market,P1025,Pasta 500g,Pantry,2,2.42,0,4.84,Credit Card,Non-Member,C116
+T8000784,2024-11-20,16:34:19,S002,Westside Mall,P1025,Pasta 500g,Pantry,2,2.11,5,4.01,Gift Card,Non-Member,C106
+T8000785,2024-11-20,16:34:21,S003,North Plaza,P1037,Frozen Veggies 1kg,Frozen,1,4.64,0,4.64,Gift Card,Non-Member,C108
+T8000786,2024-11-20,16:35:00,S004,East Market,P1025,Pasta 500g,Pantry,5,2.42,15,10.29,Credit Card,Member,C110
+T8000787,2024-11-20,16:36:08,S002,Westside Mall,P1001,Whole Milk 1L,Dairy,3,3.52,0,10.56,Cash,Non-Member,C114
+T8000788,2024-11-20,16:36:31,S004,East Market,P1031,Laundry Detergent 2L,Household,2,12.35,5,23.47,Gift Card,Member,C116
+T8000789,2024-11-20,16:37:00,S001,Downtown,P1036,Ice Cream 1L,Frozen,1,5.96,5,5.66,Credit Card,Member,C112
+T8000790,2024-11-20,16:37:18,S001,Downtown,P1024,Cookies 300g,Snacks,4,4.42,0,17.68,Gift Card,Non-Member,C112
+T8000791,2024-11-20,16:38:10,S002,Westside Mall,P1037,Frozen Veggies 1kg,Frozen,1,4.42,20,3.54,Cash,Member,C103
+T8000792,2024-11-20,16:38:17,S004,East Market,P1015,Shrimp 500g,Seafood,2,11.51,0,23.02,Cash,Member,C106
+T8000793,2024-11-20,16:38:49,S002,Westside Mall,P1039,Cereal 500g,Pantry,1,5.52,5,5.24,Gift Card,Member,C101
+T8000794,2024-11-20,16:39:28,S001,Downtown,P1007,Bagels 6pk,Bakery,1,5.44,5,5.17,Cash,Non-Member,C108
+T8000795,2024-11-20,16:39:44,S001,Downtown,P1010,Tomatoes 1kg,Produce,3,3.21,5,9.15,Debit Card,Non-Member,C114
+T8000796,2024-11-20,16:39:52,S001,Downtown,P1017,Cola 2L,Beverages,3,2.94,0,8.82,Mobile Wallet,Member,C102
+T8000797,2024-11-20,16:41:00,S002,Westside Mall,P1036,Ice Cream 1L,Frozen,3,5.65,5,16.10,Cash,Member,C112
+T8000798,2024-11-20,16:41:02,S003,North Plaza,P1008,Bananas 1kg,Produce,3,1.40,10,3.78,Gift Card,Member,C118
+T8000799,2024-11-20,16:41:19,S001,Downtown,P1018,Mineral Water 1.5L,Beverages,3,1.15,5,3.28,Gift Card,Member,C120
+T8000800,2024-11-20,16:46:42,S001,Downtown,P1031,Laundry Detergent 2L,Household,6,13.23,0,79.38,Debit Card,Non-Member,C108
+T8000801,2024-11-20,16:46:52,S001,Downtown,P1031,Laundry Detergent 2L,Household,3,12.82,15,32.69,Credit Card,Non-Member,C120
+T8000802,2024-11-20,16:47:29,S001,Downtown,P1034,Hand Soap 300ml,Personal Care,4,3.13,0,12.52,Mobile Wallet,Member,C104
+T8000803,2024-11-20,16:48:16,S001,Downtown,P1022,Chocolate Bar,Snacks,1,2.09,0,2.09,Mobile Wallet,Member,C115
+T8000804,2024-11-20,16:49:03,S005,Southgate,P1001,Whole Milk 1L,Dairy,4,3.23,0,12.92,Credit Card,Member,C104
+T8000805,2024-11-20,16:49:09,S002,Westside Mall,P1020,Green Tea 25 bags,Beverages,5,4.71,0,23.55,Debit Card,Non-Member,C117
+T8000806,2024-11-20,16:50:54,S003,North Plaza,P1030,Paper Towels 6pk,Household,2,9.34,0,18.68,Gift Card,Member,C103
+T8000807,2024-11-20,16:51:45,S004,East Market,P1006,Croissant Pack,Bakery,1,6.13,0,6.13,Gift Card,Non-Member,C115
+T8000808,2024-11-20,16:52:20,S001,Downtown,P1024,Cookies 300g,Snacks,3,4.51,0,13.53,Credit Card,Non-Member,C116
+T8000809,2024-11-20,16:53:11,S003,North Plaza,P1022,Chocolate Bar,Snacks,6,1.91,0,11.46,Credit Card,Non-Member,C108
+T8000810,2024-11-20,16:53:41,S001,Downtown,P1026,Rice 2kg,Pantry,1,6.87,5,6.53,Mobile Wallet,Member,C117
+T8000811,2024-11-20,16:56:44,S005,Southgate,P1017,Cola 2L,Beverages,3,2.96,0,8.88,Credit Card,Member,C107
+T8000812,2024-11-20,16:57:24,S002,Westside Mall,P1026,Rice 2kg,Pantry,5,5.96,10,26.82,Credit Card,Member,C116
+T8000813,2024-11-20,16:57:31,S001,Downtown,P1028,Tomato Sauce 500g,Pantry,3,2.85,0,8.55,Gift Card,Member,C111
+T8000814,2024-11-20,16:58:00,S002,Westside Mall,P1027,Olive Oil 1L,Pantry,2,11.77,0,23.54,Mobile Wallet,Non-Member,C119
+T8000815,2024-11-20,16:58:52,S003,North Plaza,P1020,Green Tea 25 bags,Beverages,1,4.67,10,4.20,Mobile Wallet,Member,C120
+T8000816,2024-11-20,16:58:56,S001,Downtown,P1010,Tomatoes 1kg,Produce,1,3.32,0,3.32,Cash,Member,C119
+T8000817,2024-11-20,17:00:12,S002,Westside Mall,P1030,Paper Towels 6pk,Household,2,8.17,0,16.34,Gift Card,Non-Member,C102
+T8000818,2024-11-20,17:00:58,S003,North Plaza,P1014,Salmon Fillet 500g,Seafood,6,15.13,0,90.78,Gift Card,Member,C117
+T8000819,2024-11-20,17:02:13,S005,Southgate,P1015,Shrimp 500g,Seafood,1,13.43,20,10.74,Gift Card,Non-Member,C112
+T8000820,2024-11-20,17:03:54,S005,Southgate,P1016,Orange Juice 1L,Beverages,2,3.79,0,7.58,Gift Card,Member,C113
+T8000821,2024-11-20,17:04:48,S004,East Market,P1004,Butter 250g,Dairy,2,4.84,0,9.68,Mobile Wallet,Member,C103
+T8000822,2024-11-20,17:05:47,S005,Southgate,P1017,Cola 2L,Beverages,4,3.02,10,10.87,Gift Card,Member,C113
+T8000823,2024-11-20,17:06:14,S003,North Plaza,P1018,Mineral Water 1.5L,Beverages,1,1.30,0,1.30,Mobile Wallet,Non-Member,C102
+T8000824,2024-11-20,17:06:30,S002,Westside Mall,P1038,Eggs 12pk,Dairy,1,5.17,15,4.39,Credit Card,Non-Member,C111
+T8000825,2024-11-20,17:08:30,S001,Downtown,P1007,Bagels 6pk,Bakery,2,4.97,5,9.44,Mobile Wallet,Non-Member,C102
+T8000826,2024-11-20,17:08:40,S001,Downtown,P1033,Shampoo 400ml,Personal Care,3,7.11,15,18.13,Debit Card,Non-Member,C105
+T8000827,2024-11-20,17:09:01,S005,Southgate,P1037,Frozen Veggies 1kg,Frozen,1,4.96,0,4.96,Debit Card,Member,C102
+T8000828,2024-11-20,17:09:27,S002,Westside Mall,P1033,Shampoo 400ml,Personal Care,1,6.54,0,6.54,Debit Card,Member,C113
+T8000829,2024-11-20,17:10:13,S003,North Plaza,P1040,Honey 500g,Pantry,2,9.16,10,16.49,Cash,Member,C104
+T8000830,2024-11-20,17:10:31,S003,North Plaza,P1034,Hand Soap 300ml,Personal Care,5,3.50,20,14.00,Mobile Wallet,Non-Member,C114
+T8000831,2024-11-20,17:10:42,S001,Downtown,P1004,Butter 250g,Dairy,1,4.96,5,4.71,Debit Card,Member,C103
+T8000832,2024-11-20,17:10:51,S005,Southgate,P1015,Shrimp 500g,Seafood,4,11.53,0,46.12,Debit Card,Member,C114
+T8000833,2024-11-20,17:12:05,S002,Westside Mall,P1037,Frozen Veggies 1kg,Frozen,5,4.82,5,22.90,Gift Card,Member,C119
+T8000834,2024-11-20,17:12:35,S002,Westside Mall,P1023,Mixed Nuts 250g,Snacks,1,7.84,15,6.66,Debit Card,Member,C116
+T8000835,2024-11-20,17:13:21,S003,North Plaza,P1021,Potato Chips 150g,Snacks,2,3.40,0,6.80,Mobile Wallet,Member,C110
+T8000836,2024-11-20,17:13:22,S004,East Market,P1005,White Bread Loaf,Bakery,3,2.50,0,7.50,Cash,Member,C114
+T8000837,2024-11-20,17:13:23,S005,Southgate,P1032,Toothpaste 100ml,Personal Care,1,3.65,15,3.10,Gift Card,Member,C119
+T8000838,2024-11-20,17:13:53,S001,Downtown,P1010,Tomatoes 1kg,Produce,1,3.60,5,3.42,Credit Card,Member,C108
+T8000839,2024-11-20,17:14:30,S003,North Plaza,P1013,Ground Beef 1kg,Meat,3,9.62,5,27.42,Debit Card,Member,C113
+T8000840,2024-11-20,17:14:44,S003,North Plaza,P1008,Bananas 1kg,Produce,1,1.23,0,1.23,Cash,Member,C119
+T8000841,2024-11-20,17:15:21,S004,East Market,P1039,Cereal 500g,Pantry,2,5.58,10,10.04,Gift Card,Member,C118
+T8000842,2024-11-20,17:15:50,S003,North Plaza,P1025,Pasta 500g,Pantry,3,2.19,0,6.57,Debit Card,Non-Member,C119
+T8000843,2024-11-20,17:16:24,S003,North Plaza,P1004,Butter 250g,Dairy,1,5.28,20,4.22,Credit Card,Non-Member,C113
+T8000844,2024-11-20,17:16:31,S003,North Plaza,P1016,Orange Juice 1L,Beverages,4,3.85,0,15.40,Credit Card,Member,C107
+T8000845,2024-11-20,17:17:19,S003,North Plaza,P1025,Pasta 500g,Pantry,4,2.39,5,9.08,Mobile Wallet,Non-Member,C118
+T8000846,2024-11-20,17:17:25,S003,North Plaza,P1024,Cookies 300g,Snacks,1,4.65,15,3.95,Mobile Wallet,Member,C113
+T8000847,2024-11-20,17:18:02,S003,North Plaza,P1019,Coffee Beans 500g,Beverages,1,14.01,0,14.01,Debit Card,Non-Member,C107
+T8000848,2024-11-20,17:18:41,S005,Southgate,P1010,Tomatoes 1kg,Produce,1,3.30,10,2.97,Mobile Wallet,Non-Member,C117
+T8000849,2024-11-20,17:19:05,S004,East Market,P1030,Paper Towels 6pk,Household,3,9.66,0,28.98,Mobile Wallet,Member,C116
+T8000850,2024-11-20,17:19:54,S005,Southgate,P1031,Laundry Detergent 2L,Household,2,14.26,0,28.52,Credit Card,Member,C109
+T8000851,2024-11-20,17:20:28,S005,Southgate,P1001,Whole Milk 1L,Dairy,1,3.59,0,3.59,Debit Card,Non-Member,C118
+T8000852,2024-11-20,17:22:40,S004,East Market,P1008,Bananas 1kg,Produce,4,1.24,0,4.96,Cash,Member,C108
+T8000853,2024-11-20,17:23:32,S005,Southgate,P1034,Hand Soap 300ml,Personal Care,2,3.58,0,7.16,Mobile Wallet,Member,C114
+T8000854,2024-11-20,17:23:39,S004,East Market,P1002,Cheddar Cheese 200g,Dairy,2,6.46,10,11.63,Debit Card,Non-Member,C106
+T8000855,2024-11-20,17:23:40,S001,Downtown,P1005,White Bread Loaf,Bakery,4,2.29,0,9.16,Gift Card,Non-Member,C109
+T8000856,2024-11-20,17:24:01,S005,Southgate,P1004,Butter 250g,Dairy,1,5.28,0,5.28,Mobile Wallet,Member,C117
+T8000857,2024-11-20,17:24:37,S004,East Market,P1007,Bagels 6pk,Bakery,6,5.00,15,25.50,Cash,Member,C119
+T8000858,2024-11-20,17:25:37,S005,Southgate,P1014,Salmon Fillet 500g,Seafood,2,15.98,0,31.96,Credit Card,Member,C119
+T8000859,2024-11-20,17:26:18,S005,Southgate,P1030,Paper Towels 6pk,Household,6,9.64,5,54.95,Credit Card,Non-Member,C113
+T8000860,2024-11-20,17:26:26,S004,East Market,P1020,Green Tea 25 bags,Beverages,1,4.41,20,3.53,Credit Card,Member,C103
+T8000861,2024-11-20,17:26:59,S005,Southgate,P1032,Toothpaste 100ml,Personal Care,2,3.41,5,6.48,Gift Card,Non-Member,C120
+T8000862,2024-11-20,17:27:24,S002,Westside Mall,P1029,Dish Soap 750ml,Household,1,4.55,5,4.32,Mobile Wallet,Member,C116
+T8000863,2024-11-20,17:27:25,S003,North Plaza,P1011,Spinach 250g,Produce,3,2.28,10,6.16,Gift Card,Member,C118
+T8000864,2024-11-20,17:29:57,S003,North Plaza,P1031,Laundry Detergent 2L,Household,1,12.26,15,10.42,Debit Card,Member,C105
+T8000865,2024-11-20,17:30:34,S003,North Plaza,P1014,Salmon Fillet 500g,Seafood,2,15.35,0,30.70,Gift Card,Non-Member,C110
+T8000866,2024-11-20,17:30:51,S002,Westside Mall,P1021,Potato Chips 150g,Snacks,2,3.51,0,7.02,Credit Card,Member,C112
+T8000867,2024-11-20,17:31:58,S003,North Plaza,P1040,Honey 500g,Pantry,4,8.11,10,29.20,Credit Card,Non-Member,C118
+T8000868,2024-11-20,17:32:43,S003,North Plaza,P1028,Tomato Sauce 500g,Pantry,1,3.31,0,3.31,Debit Card,Member,C118
+T8000869,2024-11-20,17:34:34,S002,Westside Mall,P1032,Toothpaste 100ml,Personal Care,2,3.60,0,7.20,Debit Card,Member,C106
+T8000870,2024-11-20,17:34:59,S003,North Plaza,P1038,Eggs 12pk,Dairy,3,4.68,0,14.04,Gift Card,Non-Member,C103
+T8000871,2024-11-20,17:35:02,S004,East Market,P1035,Frozen Pizza,Frozen,3,7.10,0,21.30,Cash,Member,C112
+T8000872,2024-11-20,17:35:13,S004,East Market,P1013,Ground Beef 1kg,Meat,2,8.76,15,14.89,Gift Card,Member,C117
+T8000873,2024-11-20,17:35:14,S003,North Plaza,P1025,Pasta 500g,Pantry,1,2.22,0,2.22,Credit Card,Member,C108
+T8000874,2024-11-20,17:35:57,S002,Westside Mall,P1029,Dish Soap 750ml,Household,3,4.06,0,12.18,Mobile Wallet,Member,C114
+T8000875,2024-11-20,17:37:53,S005,Southgate,P1005,White Bread Loaf,Bakery,3,2.44,0,7.32,Mobile Wallet,Member,C106
+T8000876,2024-11-20,17:38:06,S005,Southgate,P1011,Spinach 250g,Produce,1,2.36,5,2.24,Credit Card,Member,C111
+T8000877,2024-11-20,17:39:10,S003,North Plaza,P1033,Shampoo 400ml,Personal Care,3,7.88,20,18.91,Credit Card,Member,C118
+T8000878,2024-11-20,17:39:16,S003,North Plaza,P1028,Tomato Sauce 500g,Pantry,1,3.46,5,3.29,Gift Card,Member,C105
+T8000879,2024-11-20,17:39:17,S002,Westside Mall,P1013,Ground Beef 1kg,Meat,2,8.59,5,16.32,Cash,Member,C103
+T8000880,2024-11-20,17:42:09,S001,Downtown,P1033,Shampoo 400ml,Personal Care,2,7.09,0,14.18,Cash,Member,C107
+T8000881,2024-11-20,17:42:24,S003,North Plaza,P1037,Frozen Veggies 1kg,Frozen,2,4.97,0,9.94,Credit Card,Non-Member,C112
+T8000882,2024-11-20,17:42:29,S001,Downtown,P1008,Bananas 1kg,Produce,2,1.29,0,2.58,Credit Card,Non-Member,C116
+T8000883,2024-11-20,17:44:02,S003,North Plaza,P1018,Mineral Water 1.5L,Beverages,1,1.18,0,1.18,Mobile Wallet,Non-Member,C113
+T8000884,2024-11-20,17:45:16,S005,Southgate,P1023,Mixed Nuts 250g,Snacks,1,8.31,10,7.48,Credit Card,Member,C114
+T8000885,2024-11-20,17:45:31,S001,Downtown,P1007,Bagels 6pk,Bakery,2,4.66,0,9.32,Gift Card,Non-Member,C112
+T8000886,2024-11-20,17:46:19,S001,Downtown,P1012,Chicken Breast 1kg,Meat,1,12.46,0,12.46,Debit Card,Non-Member,C120
+T8000887,2024-11-20,17:48:37,S004,East Market,P1038,Eggs 12pk,Dairy,3,4.52,0,13.56,Credit Card,Member,C111
+T8000888,2024-11-20,17:49:48,S003,North Plaza,P1037,Frozen Veggies 1kg,Frozen,4,5.05,0,20.20,Debit Card,Non-Member,C116
+T8000889,2024-11-20,17:49:58,S001,Downtown,P1032,Toothpaste 100ml,Personal Care,1,4.02,0,4.02,Cash,Non-Member,C107
+T8000890,2024-11-20,17:49:59,S004,East Market,P1015,Shrimp 500g,Seafood,1,11.26,0,11.26,Mobile Wallet,Member,C111
+T8000891,2024-11-20,17:50:07,S003,North Plaza,P1017,Cola 2L,Beverages,1,2.54,0,2.54,Debit Card,Member,C120
+T8000892,2024-11-20,17:50:10,S004,East Market,P1005,White Bread Loaf,Bakery,4,2.55,0,10.20,Cash,Member,C102
+T8000893,2024-11-20,17:51:34,S004,East Market,P1039,Cereal 500g,Pantry,1,5.31,15,4.51,Cash,Member,C103
+T8000894,2024-11-20,17:51:50,S005,Southgate,P1006,Croissant Pack,Bakery,2,6.59,20,10.54,Gift Card,Member,C116
+T8000895,2024-11-20,17:51:56,S004,East Market,P1010,Tomatoes 1kg,Produce,1,3.21,0,3.21,Mobile Wallet,Non-Member,C118
+T8000896,2024-11-20,17:53:39,S001,Downtown,P1027,Olive Oil 1L,Pantry,2,11.90,5,22.61,Mobile Wallet,Non-Member,C103
+T8000897,2024-11-20,17:54:33,S004,East Market,P1016,Orange Juice 1L,Beverages,1,3.66,0,3.66,Credit Card,Member,C118
+T8000898,2024-11-20,17:56:56,S002,Westside Mall,P1040,Honey 500g,Pantry,1,9.07,5,8.62,Credit Card,Member,C110
+T8000899,2024-11-20,17:57:32,S002,Westside Mall,P1030,Paper Towels 6pk,Household,3,8.36,10,22.57,Credit Card,Member,C118
+T8000900,2024-11-20,17:58:36,S002,Westside Mall,P1007,Bagels 6pk,Bakery,6,4.78,0,28.68,Mobile Wallet,Member,C103
+T8000901,2024-11-20,17:59:29,S003,North Plaza,P1039,Cereal 500g,Pantry,1,4.98,0,4.98,Debit Card,Member,C111
+T8000902,2024-11-20,17:59:49,S003,North Plaza,P1037,Frozen Veggies 1kg,Frozen,2,4.77,5,9.06,Debit Card,Member,C105
+T8000903,2024-11-20,18:00:38,S002,Westside Mall,P1028,Tomato Sauce 500g,Pantry,5,3.38,5,16.06,Cash,Member,C102
+T8000904,2024-11-20,18:01:31,S003,North Plaza,P1033,Shampoo 400ml,Personal Care,2,7.77,0,15.54,Mobile Wallet,Member,C115
+T8000905,2024-11-20,18:02:23,S001,Downtown,P1030,Paper Towels 6pk,Household,3,8.93,0,26.79,Gift Card,Member,C103
+T8000906,2024-11-20,18:02:51,S001,Downtown,P1004,Butter 250g,Dairy,6,5.14,0,30.84,Debit Card,Member,C101
+T8000907,2024-11-20,18:04:14,S002,Westside Mall,P1005,White Bread Loaf,Bakery,4,2.54,20,8.13,Debit Card,Member,C115
+T8000908,2024-11-20,18:05:26,S001,Downtown,P1006,Croissant Pack,Bakery,2,6.49,5,12.33,Debit Card,Member,C106
+T8000909,2024-11-20,18:06:13,S002,Westside Mall,P1012,Chicken Breast 1kg,Meat,2,12.90,5,24.51,Debit Card,Non-Member,C102
+T8000910,2024-11-20,18:06:40,S004,East Market,P1039,Cereal 500g,Pantry,3,5.17,0,15.51,Mobile Wallet,Member,C106
+T8000911,2024-11-20,18:06:51,S002,Westside Mall,P1036,Ice Cream 1L,Frozen,1,6.04,0,6.04,Gift Card,Member,C102
+T8000912,2024-11-20,18:06:57,S001,Downtown,P1008,Bananas 1kg,Produce,2,1.22,0,2.44,Debit Card,Member,C104
+T8000913,2024-11-20,18:07:14,S004,East Market,P1012,Chicken Breast 1kg,Meat,2,11.71,0,23.42,Cash,Member,C101
+T8000914,2024-11-20,18:08:26,S004,East Market,P1006,Croissant Pack,Bakery,2,6.38,0,12.76,Debit Card,Non-Member,C108
+T8000915,2024-11-20,18:08:41,S003,North Plaza,P1026,Rice 2kg,Pantry,1,6.03,0,6.03,Gift Card,Member,C114
+T8000916,2024-11-20,18:10:01,S004,East Market,P1026,Rice 2kg,Pantry,4,6.99,0,27.96,Debit Card,Member,C110
+T8000917,2024-11-20,18:11:09,S004,East Market,P1017,Cola 2L,Beverages,1,2.90,25,2.18,Debit Card,Member,C118
+T8000918,2024-11-20,18:12:14,S002,Westside Mall,P1033,Shampoo 400ml,Personal Care,1,7.51,0,7.51,Mobile Wallet,Member,C106
+T8000919,2024-11-20,18:12:16,S002,Westside Mall,P1024,Cookies 300g,Snacks,3,4.33,5,12.34,Gift Card,Non-Member,C110
+T8000920,2024-11-20,18:12:50,S004,East Market,P1011,Spinach 250g,Produce,1,2.17,0,2.17,Mobile Wallet,Non-Member,C120
+T8000921,2024-11-20,18:12:52,S003,North Plaza,P1025,Pasta 500g,Pantry,3,2.03,0,6.09,Mobile Wallet,Member,C106
+T8000922,2024-11-20,18:13:02,S003,North Plaza,P1005,White Bread Loaf,Bakery,1,2.61,20,2.09,Mobile Wallet,Member,C113
+T8000923,2024-11-20,18:13:38,S001,Downtown,P1027,Olive Oil 1L,Pantry,3,12.14,0,36.42,Debit Card,Member,C113
+T8000924,2024-11-20,18:14:05,S005,Southgate,P1040,Honey 500g,Pantry,1,7.75,0,7.75,Mobile Wallet,Member,C113
+T8000925,2024-11-20,18:14:22,S002,Westside Mall,P1034,Hand Soap 300ml,Personal Care,2,3.24,15,5.51,Gift Card,Non-Member,C110
+T8000926,2024-11-20,18:14:28,S005,Southgate,P1039,Cereal 500g,Pantry,2,4.79,10,8.62,Credit Card,Non-Member,C118
+T8000927,2024-11-20,18:14:43,S004,East Market,P1022,Chocolate Bar,Snacks,2,2.22,0,4.44,Debit Card,Member,C109
+T8000928,2024-11-20,18:15:11,S002,Westside Mall,P1010,Tomatoes 1kg,Produce,1,3.72,0,3.72,Debit Card,Member,C103
+T8000929,2024-11-20,18:15:47,S001,Downtown,P1001,Whole Milk 1L,Dairy,5,3.18,10,14.31,Mobile Wallet,Member,C117
+T8000930,2024-11-20,18:15:52,S003,North Plaza,P1016,Orange Juice 1L,Beverages,1,4.02,0,4.02,Debit Card,Member,C110
+T8000931,2024-11-20,18:16:07,S003,North Plaza,P1025,Pasta 500g,Pantry,5,2.36,0,11.80,Cash,Member,C103
+T8000932,2024-11-20,18:18:40,S001,Downtown,P1010,Tomatoes 1kg,Produce,3,3.51,25,7.90,Gift Card,Member,C103
+T8000933,2024-11-20,18:19:05,S001,Downtown,P1036,Ice Cream 1L,Frozen,3,5.17,0,15.51,Debit Card,Non-Member,C102
+T8000934,2024-11-20,18:19:53,S005,Southgate,P1010,Tomatoes 1kg,Produce,2,3.57,0,7.14,Cash,Member,C114
+T8000935,2024-11-20,18:22:20,S001,Downtown,P1016,Orange Juice 1L,Beverages,2,4.26,5,8.09,Gift Card,Member,C107
+T8000936,2024-11-20,18:23:15,S005,Southgate,P1005,White Bread Loaf,Bakery,2,2.74,10,4.93,Mobile Wallet,Member,C103
+T8000937,2024-11-20,18:23:37,S004,East Market,P1008,Bananas 1kg,Produce,1,1.35,0,1.35,Mobile Wallet,Member,C104
+T8000938,2024-11-20,18:24:49,S005,Southgate,P1014,Salmon Fillet 500g,Seafood,6,15.01,0,90.06,Mobile Wallet,Non-Member,C101
+T8000939,2024-11-20,18:25:33,S002,Westside Mall,P1008,Bananas 1kg,Produce,3,1.24,25,2.79,Mobile Wallet,Member,C101
+T8000940,2024-11-20,18:25:48,S005,Southgate,P1036,Ice Cream 1L,Frozen,2,5.00,0,10.00,Gift Card,Member,C116
+T8000941,2024-11-20,18:26:05,S004,East Market,P1023,Mixed Nuts 250g,Snacks,2,8.18,5,15.54,Debit Card,Member,C101
+T8000942,2024-11-20,18:26:46,S003,North Plaza,P1004,Butter 250g,Dairy,1,4.49,0,4.49,Credit Card,Member,C113
+T8000943,2024-11-20,18:26:53,S003,North Plaza,P1013,Ground Beef 1kg,Meat,2,9.81,0,19.62,Cash,Member,C115
+T8000944,2024-11-20,18:27:45,S002,Westside Mall,P1024,Cookies 300g,Snacks,2,5.04,0,10.08,Gift Card,Member,C102
+T8000945,2024-11-20,18:28:14,S005,Southgate,P1027,Olive Oil 1L,Pantry,2,11.92,25,17.88,Cash,Member,C103
+T8000946,2024-11-20,18:29:28,S005,Southgate,P1015,Shrimp 500g,Seafood,2,13.49,0,26.98,Debit Card,Member,C103
+T8000947,2024-11-20,18:29:50,S001,Downtown,P1010,Tomatoes 1kg,Produce,5,3.14,0,15.70,Mobile Wallet,Non-Member,C109
+T8000948,2024-11-20,18:30:56,S004,East Market,P1030,Paper Towels 6pk,Household,1,9.18,0,9.18,Cash,Member,C115
+T8000949,2024-11-20,18:31:11,S005,Southgate,P1032,Toothpaste 100ml,Personal Care,4,3.70,25,11.10,Gift Card,Member,C102
+T8000950,2024-11-20,18:32:17,S005,Southgate,P1007,Bagels 6pk,Bakery,2,5.08,0,10.16,Gift Card,Member,C112
+T8000951,2024-11-20,18:33:20,S002,Westside Mall,P1013,Ground Beef 1kg,Meat,4,8.82,5,33.52,Cash,Member,C101
+T8000952,2024-11-20,18:33:54,S001,Downtown,P1024,Cookies 300g,Snacks,2,4.34,5,8.25,Debit Card,Member,C106
+T8000953,2024-11-20,18:33:58,S005,Southgate,P1007,Bagels 6pk,Bakery,2,5.40,0,10.80,Mobile Wallet,Member,C112
+T8000954,2024-11-20,18:34:14,S002,Westside Mall,P1032,Toothpaste 100ml,Personal Care,3,3.90,5,11.12,Mobile Wallet,Member,C111
+T8000955,2024-11-20,18:35:39,S002,Westside Mall,P1040,Honey 500g,Pantry,1,8.83,5,8.39,Gift Card,Member,C115
+T8000956,2024-11-20,18:35:44,S003,North Plaza,P1032,Toothpaste 100ml,Personal Care,2,4.05,15,6.89,Gift Card,Member,C106
+T8000957,2024-11-20,18:35:46,S002,Westside Mall,P1020,Green Tea 25 bags,Beverages,2,4.45,0,8.90,Debit Card,Member,C110
+T8000958,2024-11-20,18:35:59,S001,Downtown,P1018,Mineral Water 1.5L,Beverages,1,1.19,10,1.07,Cash,Member,C117
+T8000959,2024-11-20,18:36:21,S001,Downtown,P1040,Honey 500g,Pantry,4,9.16,0,36.64,Mobile Wallet,Member,C106
+T8000960,2024-11-20,18:36:30,S003,North Plaza,P1027,Olive Oil 1L,Pantry,2,12.07,0,24.14,Gift Card,Non-Member,C105
+T8000961,2024-11-20,18:36:46,S003,North Plaza,P1010,Tomatoes 1kg,Produce,1,3.81,0,3.81,Debit Card,Non-Member,C101
+T8000962,2024-11-20,18:37:32,S001,Downtown,P1005,White Bread Loaf,Bakery,1,2.73,0,2.73,Mobile Wallet,Member,C115
+T8000963,2024-11-20,18:41:01,S003,North Plaza,P1018,Mineral Water 1.5L,Beverages,1,1.24,10,1.12,Mobile Wallet,Member,C113
+T8000964,2024-11-20,18:42:28,S002,Westside Mall,P1013,Ground Beef 1kg,Meat,2,10.42,5,19.80,Gift Card,Non-Member,C111
+T8000965,2024-11-20,18:44:25,S001,Downtown,P1022,Chocolate Bar,Snacks,1,2.14,0,2.14,Mobile Wallet,Member,C118
+T8000966,2024-11-20,18:44:42,S004,East Market,P1017,Cola 2L,Beverages,4,2.52,0,10.08,Credit Card,Non-Member,C102
+T8000967,2024-11-20,18:46:56,S005,Southgate,P1028,Tomato Sauce 500g,Pantry,1,2.92,0,2.92,Credit Card,Non-Member,C109
+T8000968,2024-11-20,18:47:53,S003,North Plaza,P1026,Rice 2kg,Pantry,1,6.97,0,6.97,Gift Card,Member,C105
+T8000969,2024-11-20,18:49:17,S001,Downtown,P1013,Ground Beef 1kg,Meat,1,9.88,20,7.90,Gift Card,Member,C107
+T8000970,2024-11-20,18:49:48,S004,East Market,P1006,Croissant Pack,Bakery,3,6.79,20,16.30,Gift Card,Non-Member,C110
+T8000971,2024-11-20,18:50:43,S002,Westside Mall,P1034,Hand Soap 300ml,Personal Care,2,3.68,25,5.52,Gift Card,Member,C118
+T8000972,2024-11-20,18:51:19,S003,North Plaza,P1009,Apples 1kg,Produce,1,3.23,0,3.23,Debit Card,Member,C117
+T8000973,2024-11-20,18:51:54,S003,North Plaza,P1011,Spinach 250g,Produce,2,2.11,0,4.22,Gift Card,Non-Member,C115
+T8000974,2024-11-20,18:53:37,S002,Westside Mall,P1012,Chicken Breast 1kg,Meat,1,12.16,5,11.55,Gift Card,Non-Member,C106
+T8000975,2024-11-20,18:54:54,S005,Southgate,P1027,Olive Oil 1L,Pantry,2,12.19,0,24.38,Mobile Wallet,Non-Member,C110
+T8000976,2024-11-20,18:55:04,S002,Westside Mall,P1023,Mixed Nuts 250g,Snacks,1,7.97,5,7.57,Gift Card,Member,C114
+T8000977,2024-11-20,18:56:07,S002,Westside Mall,P1039,Cereal 500g,Pantry,4,5.70,0,22.80,Cash,Non-Member,C119
+T8000978,2024-11-20,18:56:43,S002,Westside Mall,P1001,Whole Milk 1L,Dairy,5,3.62,15,15.39,Mobile Wallet,Member,C112
+T8000979,2024-11-20,18:57:15,S004,East Market,P1015,Shrimp 500g,Seafood,1,12.09,0,12.09,Debit Card,Member,C119
+T8000980,2024-11-20,18:58:35,S005,Southgate,P1014,Salmon Fillet 500g,Seafood,3,15.98,0,47.94,Mobile Wallet,Member,C116
+T8000981,2024-11-20,18:59:12,S005,Southgate,P1020,Green Tea 25 bags,Beverages,1,4.14,15,3.52,Mobile Wallet,Member,C103
+T8000982,2024-11-20,18:59:25,S004,East Market,P1008,Bananas 1kg,Produce,3,1.31,20,3.14,Gift Card,Member,C106
+T8000983,2024-11-20,18:59:41,S004,East Market,P1020,Green Tea 25 bags,Beverages,3,4.78,0,14.34,Debit Card,Member,C116
+T8000984,2024-11-20,19:00:21,S003,North Plaza,P1009,Apples 1kg,Produce,3,2.82,0,8.46,Cash,Non-Member,C118
+T8000985,2024-11-20,19:00:58,S004,East Market,P1027,Olive Oil 1L,Pantry,2,11.22,20,17.95,Gift Card,Member,C115
+T8000986,2024-11-20,19:02:36,S005,Southgate,P1024,Cookies 300g,Snacks,1,4.91,0,4.91,Gift Card,Member,C104
+T8000987,2024-11-20,19:03:45,S002,Westside Mall,P1006,Croissant Pack,Bakery,2,7.21,0,14.42,Debit Card,Member,C109
+T8000988,2024-11-20,19:05:16,S001,Downtown,P1030,Paper Towels 6pk,Household,4,8.84,0,35.36,Credit Card,Non-Member,C116
+T8000989,2024-11-20,19:05:19,S001,Downtown,P1019,Coffee Beans 500g,Beverages,1,12.37,0,12.37,Cash,Non-Member,C119
+T8000990,2024-11-20,19:05:23,S002,Westside Mall,P1003,Greek Yogurt 500g,Dairy,5,3.94,5,18.72,Gift Card,Non-Member,C107
+T8000991,2024-11-20,19:06:23,S005,Southgate,P1026,Rice 2kg,Pantry,2,5.88,20,9.41,Debit Card,Member,C117
+T8000992,2024-11-20,19:06:51,S004,East Market,P1033,Shampoo 400ml,Personal Care,5,7.41,0,37.05,Cash,Non-Member,C116
+T8000993,2024-11-20,19:09:30,S004,East Market,P1038,Eggs 12pk,Dairy,3,4.98,5,14.19,Cash,Member,C107
+T8000994,2024-11-20,19:10:45,S002,Westside Mall,P1030,Paper Towels 6pk,Household,3,9.31,25,20.95,Mobile Wallet,Non-Member,C101
+T8000995,2024-11-20,19:13:21,S002,Westside Mall,P1032,Toothpaste 100ml,Personal Care,4,4.02,5,15.28,Credit Card,Member,C115
+T8000996,2024-11-20,19:14:16,S003,North Plaza,P1039,Cereal 500g,Pantry,2,4.96,15,8.43,Credit Card,Non-Member,C116
+T8000997,2024-11-20,19:14:39,S002,Westside Mall,P1025,Pasta 500g,Pantry,3,2.38,25,5.36,Mobile Wallet,Member,C115
+T8000998,2024-11-20,19:15:18,S001,Downtown,P1036,Ice Cream 1L,Frozen,1,5.06,10,4.55,Mobile Wallet,Member,C114
+T8000999,2024-11-20,19:16:31,S002,Westside Mall,P1012,Chicken Breast 1kg,Meat,3,12.28,25,27.63,Debit Card,Non-Member,C111
+T8001000,2024-11-20,19:17:55,S005,Southgate,P1027,Olive Oil 1L,Pantry,3,12.27,25,27.61,Debit Card,Non-Member,C110
+T8001001,2024-11-20,19:18:05,S004,East Market,P1016,Orange Juice 1L,Beverages,3,4.36,0,13.08,Mobile Wallet,Member,C111
+T8001002,2024-11-20,19:18:34,S005,Southgate,P1013,Ground Beef 1kg,Meat,6,10.26,0,61.56,Gift Card,Member,C108
+T8001003,2024-11-20,19:18:38,S002,Westside Mall,P1020,Green Tea 25 bags,Beverages,3,4.62,5,13.17,Cash,Member,C119
+T8001004,2024-11-20,19:19:12,S001,Downtown,P1002,Cheddar Cheese 200g,Dairy,4,6.18,0,24.72,Debit Card,Member,C103
+T8001005,2024-11-20,19:19:27,S002,Westside Mall,P1035,Frozen Pizza,Frozen,2,7.35,0,14.70,Mobile Wallet,Non-Member,C116
+T8001006,2024-11-20,19:19:30,S001,Downtown,P1023,Mixed Nuts 250g,Snacks,1,7.24,0,7.24,Mobile Wallet,Member,C103
+T8001007,2024-11-20,19:19:54,S005,Southgate,P1008,Bananas 1kg,Produce,2,1.19,10,2.14,Mobile Wallet,Member,C104
+T8001008,2024-11-20,19:20:05,S004,East Market,P1027,Olive Oil 1L,Pantry,1,12.08,5,11.48,Mobile Wallet,Non-Member,C105
+T8001009,2024-11-20,19:20:13,S001,Downtown,P1037,Frozen Veggies 1kg,Frozen,3,4.70,0,14.10,Gift Card,Member,C110
+T8001010,2024-11-20,19:20:22,S003,North Plaza,P1033,Shampoo 400ml,Personal Care,1,6.65,10,5.99,Credit Card,Member,C101
+T8001011,2024-11-20,19:20:46,S004,East Market,P1028,Tomato Sauce 500g,Pantry,1,3.00,15,2.55,Mobile Wallet,Non-Member,C120
+T8001012,2024-11-20,19:20:55,S004,East Market,P1027,Olive Oil 1L,Pantry,1,11.87,5,11.28,Gift Card,Member,C120
+T8001013,2024-11-20,19:20:56,S005,Southgate,P1018,Mineral Water 1.5L,Beverages,3,1.18,15,3.01,Credit Card,Member,C113
+T8001014,2024-11-20,19:21:05,S001,Downtown,P1002,Cheddar Cheese 200g,Dairy,4,6.00,15,20.40,Debit Card,Non-Member,C111
+T8001015,2024-11-20,19:21:31,S004,East Market,P1033,Shampoo 400ml,Personal Care,2,6.56,0,13.12,Credit Card,Member,C108
+T8001016,2024-11-20,19:21:45,S004,East Market,P1002,Cheddar Cheese 200g,Dairy,2,5.79,10,10.42,Credit Card,Non-Member,C111
+T8001017,2024-11-20,19:23:04,S005,Southgate,P1030,Paper Towels 6pk,Household,1,9.37,5,8.90,Gift Card,Non-Member,C108
+T8001018,2024-11-20,19:23:06,S004,East Market,P1031,Laundry Detergent 2L,Household,4,13.33,5,50.65,Mobile Wallet,Non-Member,C107
+T8001019,2024-11-20,19:24:53,S001,Downtown,P1014,Salmon Fillet 500g,Seafood,1,16.03,10,14.43,Credit Card,Non-Member,C114
+T8001020,2024-11-20,19:25:16,S001,Downtown,P1027,Olive Oil 1L,Pantry,1,10.69,0,10.69,Mobile Wallet,Member,C115
+T8001021,2024-11-20,19:25:35,S004,East Market,P1039,Cereal 500g,Pantry,3,5.11,0,15.33,Cash,Member,C116
+T8001022,2024-11-20,19:26:10,S002,Westside Mall,P1006,Croissant Pack,Bakery,2,7.21,5,13.70,Credit Card,Non-Member,C120
+T8001023,2024-11-20,19:26:31,S001,Downtown,P1021,Potato Chips 150g,Snacks,4,3.34,0,13.36,Debit Card,Member,C113
+T8001024,2024-11-20,19:28:00,S001,Downtown,P1016,Orange Juice 1L,Beverages,1,3.67,0,3.67,Credit Card,Member,C114
+T8001025,2024-11-20,19:28:22,S004,East Market,P1004,Butter 250g,Dairy,5,4.94,10,22.23,Debit Card,Member,C106
+T8001026,2024-11-20,19:29:53,S002,Westside Mall,P1004,Butter 250g,Dairy,3,4.85,10,13.10,Cash,Member,C111
+T8001027,2024-11-20,19:30:04,S005,Southgate,P1027,Olive Oil 1L,Pantry,2,11.47,25,17.21,Credit Card,Non-Member,C113
+T8001028,2024-11-20,19:30:15,S005,Southgate,P1003,Greek Yogurt 500g,Dairy,1,4.14,0,4.14,Mobile Wallet,Non-Member,C112
+T8001029,2024-11-20,19:30:55,S003,North Plaza,P1017,Cola 2L,Beverages,2,2.50,10,4.50,Gift Card,Non-Member,C114
+T8001030,2024-11-20,19:32:05,S004,East Market,P1013,Ground Beef 1kg,Meat,1,9.97,10,8.97,Gift Card,Member,C114
+T8001031,2024-11-20,19:32:11,S004,East Market,P1005,White Bread Loaf,Bakery,1,2.34,0,2.34,Gift Card,Non-Member,C112
+T8001032,2024-11-20,19:32:43,S002,Westside Mall,P1023,Mixed Nuts 250g,Snacks,1,7.43,25,5.57,Mobile Wallet,Member,C105
+T8001033,2024-11-20,19:33:46,S005,Southgate,P1011,Spinach 250g,Produce,4,2.28,0,9.12,Credit Card,Non-Member,C116
+T8001034,2024-11-20,19:33:53,S001,Downtown,P1004,Butter 250g,Dairy,3,5.09,0,15.27,Gift Card,Non-Member,C110
+T8001035,2024-11-20,19:34:00,S001,Downtown,P1017,Cola 2L,Beverages,2,2.64,5,5.02,Cash,Non-Member,C102
+T8001036,2024-11-20,19:34:14,S005,Southgate,P1027,Olive Oil 1L,Pantry,3,10.32,0,30.96,Debit Card,Non-Member,C117
+T8001037,2024-11-20,19:34:22,S001,Downtown,P1023,Mixed Nuts 250g,Snacks,5,7.78,0,38.90,Debit Card,Non-Member,C106
+T8001038,2024-11-20,19:35:07,S004,East Market,P1010,Tomatoes 1kg,Produce,1,3.26,10,2.93,Mobile Wallet,Member,C108
+T8001039,2024-11-20,19:37:35,S001,Downtown,P1006,Croissant Pack,Bakery,1,7.26,25,5.45,Gift Card,Non-Member,C113
+T8001040,2024-11-20,19:37:42,S002,Westside Mall,P1029,Dish Soap 750ml,Household,1,4.24,0,4.24,Credit Card,Non-Member,C109
+T8001041,2024-11-20,19:38:00,S001,Downtown,P1024,Cookies 300g,Snacks,1,4.80,0,4.80,Cash,Non-Member,C113
+T8001042,2024-11-20,19:38:04,S002,Westside Mall,P1021,Potato Chips 150g,Snacks,6,3.22,0,19.32,Gift Card,Member,C105
+T8001043,2024-11-20,19:38:37,S004,East Market,P1027,Olive Oil 1L,Pantry,3,10.97,0,32.91,Gift Card,Non-Member,C118
+T8001044,2024-11-20,19:40:25,S004,East Market,P1015,Shrimp 500g,Seafood,2,11.63,5,22.10,Mobile Wallet,Non-Member,C102
+T8001045,2024-11-20,19:40:44,S001,Downtown,P1030,Paper Towels 6pk,Household,2,8.12,0,16.24,Mobile Wallet,Non-Member,C103
+T8001046,2024-11-20,19:41:11,S005,Southgate,P1023,Mixed Nuts 250g,Snacks,1,7.18,0,7.18,Cash,Member,C120
+T8001047,2024-11-20,19:41:59,S004,East Market,P1010,Tomatoes 1kg,Produce,4,3.60,10,12.96,Mobile Wallet,Member,C119
+T8001048,2024-11-20,19:42:11,S003,North Plaza,P1010,Tomatoes 1kg,Produce,1,3.72,15,3.16,Cash,Member,C119
+T8001049,2024-11-20,19:43:06,S001,Downtown,P1035,Frozen Pizza,Frozen,2,6.49,0,12.98,Gift Card,Member,C117
+T8001050,2024-11-20,19:44:21,S001,Downtown,P1036,Ice Cream 1L,Frozen,1,5.49,0,5.49,Cash,Non-Member,C108
+T8001051,2024-11-20,19:44:53,S003,North Plaza,P1015,Shrimp 500g,Seafood,4,11.50,25,34.50,Credit Card,Non-Member,C102
+T8001052,2024-11-20,19:45:08,S005,Southgate,P1006,Croissant Pack,Bakery,4,7.46,0,29.84,Mobile Wallet,Member,C114
+T8001053,2024-11-20,19:46:33,S004,East Market,P1013,Ground Beef 1kg,Meat,1,8.94,0,8.94,Mobile Wallet,Non-Member,C118
+T8001054,2024-11-20,19:47:45,S001,Downtown,P1033,Shampoo 400ml,Personal Care,1,7.63,0,7.63,Mobile Wallet,Member,C108
+T8001055,2024-11-20,19:48:52,S003,North Plaza,P1013,Ground Beef 1kg,Meat,1,10.03,0,10.03,Cash,Member,C106
+T8001056,2024-11-20,19:49:00,S005,Southgate,P1017,Cola 2L,Beverages,2,2.85,5,5.42,Credit Card,Non-Member,C101
+T8001057,2024-11-20,19:51:34,S004,East Market,P1016,Orange Juice 1L,Beverages,1,4.25,0,4.25,Credit Card,Non-Member,C112
+T8001058,2024-11-20,19:52:55,S002,Westside Mall,P1032,Toothpaste 100ml,Personal Care,4,3.43,25,10.29,Credit Card,Member,C111
+T8001059,2024-11-20,19:52:58,S004,East Market,P1038,Eggs 12pk,Dairy,1,4.62,0,4.62,Debit Card,Member,C106
+T8001060,2024-11-20,19:53:08,S002,Westside Mall,P1030,Paper Towels 6pk,Household,1,9.11,15,7.74,Debit Card,Non-Member,C118
+T8001061,2024-11-20,19:54:12,S004,East Market,P1002,Cheddar Cheese 200g,Dairy,2,6.56,15,11.15,Mobile Wallet,Member,C107
+T8001062,2024-11-20,19:54:35,S005,Southgate,P1031,Laundry Detergent 2L,Household,3,13.06,5,37.22,Gift Card,Non-Member,C112
+T8001063,2024-11-20,19:55:28,S001,Downtown,P1013,Ground Beef 1kg,Meat,6,10.46,0,62.76,Mobile Wallet,Non-Member,C118
+T8001064,2024-11-20,19:55:58,S004,East Market,P1017,Cola 2L,Beverages,5,2.71,0,13.55,Credit Card,Member,C101
+T8001065,2024-11-20,19:56:36,S005,Southgate,P1004,Butter 250g,Dairy,2,5.03,20,8.05,Cash,Non-Member,C104
+T8001066,2024-11-20,19:59:13,S002,Westside Mall,P1037,Frozen Veggies 1kg,Frozen,2,5.21,10,9.38,Credit Card,Non-Member,C102
+T8001067,2024-11-20,19:59:39,S005,Southgate,P1006,Croissant Pack,Bakery,1,7.12,0,7.12,Debit Card,Non-Member,C116
+T8001068,2024-11-20,20:00:00,S002,Westside Mall,P1008,Bananas 1kg,Produce,3,1.27,0,3.81,Debit Card,Non-Member,C110
+T8001069,2024-11-20,20:00:12,S004,East Market,P1008,Bananas 1kg,Produce,3,1.27,20,3.05,Cash,Member,C118
+T8001070,2024-11-20,20:01:14,S003,North Plaza,P1012,Chicken Breast 1kg,Meat,2,12.66,25,18.99,Mobile Wallet,Member,C111
+T8001071,2024-11-20,20:01:25,S003,North Plaza,P1003,Greek Yogurt 500g,Dairy,3,3.92,5,11.17,Mobile Wallet,Member,C103
+T8001072,2024-11-20,20:01:56,S003,North Plaza,P1028,Tomato Sauce 500g,Pantry,1,3.27,0,3.27,Cash,Member,C101
+T8001073,2024-11-20,20:02:23,S005,Southgate,P1032,Toothpaste 100ml,Personal Care,2,3.95,0,7.90,Cash,Non-Member,C103
+T8001074,2024-11-20,20:02:34,S005,Southgate,P1004,Butter 250g,Dairy,2,4.40,0,8.80,Cash,Non-Member,C104
+T8001075,2024-11-20,20:03:08,S001,Downtown,P1016,Orange Juice 1L,Beverages,2,3.79,0,7.58,Cash,Member,C118
+T8001076,2024-11-20,20:03:23,S002,Westside Mall,P1035,Frozen Pizza,Frozen,4,7.29,10,26.24,Gift Card,Member,C120
+T8001077,2024-11-20,20:04:12,S004,East Market,P1035,Frozen Pizza,Frozen,2,7.02,10,12.64,Debit Card,Non-Member,C105
+T8001078,2024-11-20,20:04:45,S001,Downtown,P1024,Cookies 300g,Snacks,4,4.49,10,16.16,Gift Card,Member,C119
+T8001079,2024-11-20,20:04:52,S002,Westside Mall,P1023,Mixed Nuts 250g,Snacks,2,8.04,5,15.28,Credit Card,Member,C101
+T8001080,2024-11-20,20:06:05,S002,Westside Mall,P1039,Cereal 500g,Pantry,3,5.11,0,15.33,Mobile Wallet,Non-Member,C106
+T8001081,2024-11-20,20:08:04,S001,Downtown,P1020,Green Tea 25 bags,Beverages,3,4.54,0,13.62,Gift Card,Non-Member,C104
+T8001082,2024-11-20,20:08:55,S004,East Market,P1029,Dish Soap 750ml,Household,3,4.30,20,10.32,Gift Card,Member,C110
+T8001083,2024-11-20,20:09:42,S003,North Plaza,P1035,Frozen Pizza,Frozen,1,7.47,0,7.47,Cash,Non-Member,C110
+T8001084,2024-11-20,20:10:53,S002,Westside Mall,P1020,Green Tea 25 bags,Beverages,6,4.51,0,27.06,Debit Card,Member,C114
+T8001085,2024-11-20,20:11:10,S004,East Market,P1007,Bagels 6pk,Bakery,1,4.58,25,3.44,Debit Card,Member,C119
+T8001086,2024-11-20,20:11:20,S002,Westside Mall,P1010,Tomatoes 1kg,Produce,1,3.64,10,3.28,Gift Card,Non-Member,C111
+T8001087,2024-11-20,20:12:28,S003,North Plaza,P1030,Paper Towels 6pk,Household,3,8.09,0,24.27,Gift Card,Non-Member,C103
+T8001088,2024-11-20,20:12:34,S001,Downtown,P1007,Bagels 6pk,Bakery,2,4.64,0,9.28,Cash,Non-Member,C109
+T8001089,2024-11-20,20:12:41,S001,Downtown,P1007,Bagels 6pk,Bakery,1,4.52,0,4.52,Debit Card,Member,C120
+T8001090,2024-11-20,20:12:52,S003,North Plaza,P1001,Whole Milk 1L,Dairy,2,3.32,25,4.98,Gift Card,Non-Member,C118
+T8001091,2024-11-20,20:14:17,S005,Southgate,P1010,Tomatoes 1kg,Produce,1,3.70,0,3.70,Gift Card,Member,C120
+T8001092,2024-11-20,20:15:11,S003,North Plaza,P1012,Chicken Breast 1kg,Meat,2,12.68,0,25.36,Debit Card,Non-Member,C109
+T8001093,2024-11-20,20:15:58,S003,North Plaza,P1030,Paper Towels 6pk,Household,4,9.13,20,29.22,Gift Card,Non-Member,C118
+T8001094,2024-11-20,20:16:11,S003,North Plaza,P1034,Hand Soap 300ml,Personal Care,1,3.13,0,3.13,Gift Card,Member,C102
+T8001095,2024-11-20,20:18:33,S005,Southgate,P1022,Chocolate Bar,Snacks,6,2.27,10,12.26,Cash,Non-Member,C119
+T8001096,2024-11-20,20:18:41,S005,Southgate,P1010,Tomatoes 1kg,Produce,1,3.39,0,3.39,Mobile Wallet,Member,C102
+T8001097,2024-11-20,20:18:47,S001,Downtown,P1014,Salmon Fillet 500g,Seafood,4,13.68,15,46.51,Debit Card,Member,C111
+T8001098,2024-11-20,20:18:52,S003,North Plaza,P1008,Bananas 1kg,Produce,3,1.38,0,4.14,Debit Card,Member,C112
+T8001099,2024-11-20,20:19:18,S001,Downtown,P1023,Mixed Nuts 250g,Snacks,4,7.97,0,31.88,Mobile Wallet,Non-Member,C106
+T8001100,2024-11-20,20:19:45,S003,North Plaza,P1005,White Bread Loaf,Bakery,2,2.36,20,3.78,Gift Card,Member,C119
+T8001101,2024-11-20,20:21:42,S002,Westside Mall,P1019,Coffee Beans 500g,Beverages,2,13.26,5,25.19,Mobile Wallet,Member,C110
+T8001102,2024-11-20,20:22:14,S003,North Plaza,P1021,Potato Chips 150g,Snacks,2,2.97,0,5.94,Debit Card,Member,C101
+T8001103,2024-11-20,20:22:54,S002,Westside Mall,P1010,Tomatoes 1kg,Produce,1,3.31,0,3.31,Debit Card,Non-Member,C111
+T8001104,2024-11-20,20:23:27,S001,Downtown,P1015,Shrimp 500g,Seafood,1,12.29,10,11.06,Debit Card,Member,C119
+T8001105,2024-11-20,20:24:10,S001,Downtown,P1033,Shampoo 400ml,Personal Care,1,6.84,0,6.84,Credit Card,Member,C107
+T8001106,2024-11-20,20:24:13,S005,Southgate,P1010,Tomatoes 1kg,Produce,3,3.59,0,10.77,Cash,Non-Member,C102
+T8001107,2024-11-20,20:25:20,S002,Westside Mall,P1039,Cereal 500g,Pantry,1,5.41,10,4.87,Cash,Non-Member,C113
+T8001108,2024-11-20,20:25:27,S001,Downtown,P1004,Butter 250g,Dairy,3,5.25,25,11.81,Credit Card,Member,C120
+T8001109,2024-11-20,20:26:08,S003,North Plaza,P1033,Shampoo 400ml,Personal Care,2,7.08,10,12.74,Gift Card,Member,C119
+T8001110,2024-11-20,20:26:28,S001,Downtown,P1019,Coffee Beans 500g,Beverages,4,12.98,0,51.92,Mobile Wallet,Member,C103
+T8001111,2024-11-20,20:26:40,S003,North Plaza,P1033,Shampoo 400ml,Personal Care,2,7.23,15,12.29,Cash,Non-Member,C110
+T8001112,2024-11-20,20:26:54,S001,Downtown,P1018,Mineral Water 1.5L,Beverages,2,1.30,0,2.60,Debit Card,Non-Member,C105
+T8001113,2024-11-20,20:27:01,S002,Westside Mall,P1008,Bananas 1kg,Produce,4,1.31,0,5.24,Mobile Wallet,Member,C106
+T8001114,2024-11-20,20:28:08,S001,Downtown,P1015,Shrimp 500g,Seafood,1,12.45,20,9.96,Gift Card,Member,C108
+T8001115,2024-11-20,20:28:43,S003,North Plaza,P1024,Cookies 300g,Snacks,1,4.39,15,3.73,Cash,Member,C116
+T8001116,2024-11-20,20:28:55,S005,Southgate,P1038,Eggs 12pk,Dairy,1,4.77,10,4.29,Mobile Wallet,Member,C112
+T8001117,2024-11-20,20:29:09,S001,Downtown,P1031,Laundry Detergent 2L,Household,3,13.65,20,32.76,Debit Card,Member,C102
+T8001118,2024-11-20,20:29:23,S002,Westside Mall,P1028,Tomato Sauce 500g,Pantry,3,3.05,0,9.15,Credit Card,Member,C113
+T8001119,2024-11-20,20:29:34,S004,East Market,P1012,Chicken Breast 1kg,Meat,4,12.48,15,42.43,Gift Card,Non-Member,C116
+T8001120,2024-11-20,20:29:52,S002,Westside Mall,P1018,Mineral Water 1.5L,Beverages,3,1.32,0,3.96,Cash,Member,C115
+T8001121,2024-11-20,20:30:06,S004,East Market,P1030,Paper Towels 6pk,Household,1,9.87,0,9.87,Debit Card,Member,C102
+T8001122,2024-11-20,20:31:01,S001,Downtown,P1022,Chocolate Bar,Snacks,2,1.96,0,3.92,Mobile Wallet,Non-Member,C113
+T8001123,2024-11-20,20:31:47,S001,Downtown,P1039,Cereal 500g,Pantry,1,5.56,0,5.56,Credit Card,Member,C120
+T8001124,2024-11-20,20:32:07,S005,Southgate,P1017,Cola 2L,Beverages,5,2.62,10,11.79,Gift Card,Non-Member,C120
+T8001125,2024-11-20,20:33:06,S001,Downtown,P1019,Coffee Beans 500g,Beverages,6,11.76,0,70.56,Debit Card,Member,C102
+T8001126,2024-11-20,20:33:26,S001,Downtown,P1002,Cheddar Cheese 200g,Dairy,1,5.47,0,5.47,Cash,Member,C110
+T8001127,2024-11-20,20:33:48,S004,East Market,P1008,Bananas 1kg,Produce,2,1.18,0,2.36,Gift Card,Non-Member,C111
+T8001128,2024-11-20,20:33:56,S005,Southgate,P1027,Olive Oil 1L,Pantry,4,10.58,0,42.32,Mobile Wallet,Member,C120
+T8001129,2024-11-20,20:34:02,S001,Downtown,P1034,Hand Soap 300ml,Personal Care,2,3.64,15,6.19,Debit Card,Non-Member,C107
+T8001130,2024-11-20,20:34:18,S004,East Market,P1034,Hand Soap 300ml,Personal Care,4,3.34,20,10.69,Mobile Wallet,Member,C114
+T8001131,2024-11-20,20:35:39,S004,East Market,P1032,Toothpaste 100ml,Personal Care,6,3.45,0,20.70,Debit Card,Member,C120
+T8001132,2024-11-20,20:35:50,S004,East Market,P1037,Frozen Veggies 1kg,Frozen,6,5.05,0,30.30,Cash,Member,C101
+T8001133,2024-11-20,20:35:52,S005,Southgate,P1007,Bagels 6pk,Bakery,1,5.25,10,4.73,Credit Card,Member,C111
+T8001134,2024-11-20,20:37:25,S003,North Plaza,P1022,Chocolate Bar,Snacks,1,2.01,0,2.01,Cash,Non-Member,C106
+T8001135,2024-11-20,20:37:38,S005,Southgate,P1006,Croissant Pack,Bakery,1,7.19,0,7.19,Mobile Wallet,Member,C104
+T8001136,2024-11-20,20:38:53,S001,Downtown,P1017,Cola 2L,Beverages,2,2.63,20,4.21,Credit Card,Member,C116
+T8001137,2024-11-20,20:41:45,S003,North Plaza,P1024,Cookies 300g,Snacks,2,5.01,0,10.02,Gift Card,Member,C118
+T8001138,2024-11-20,20:41:57,S003,North Plaza,P1009,Apples 1kg,Produce,5,2.74,0,13.70,Credit Card,Member,C106
+T8001139,2024-11-20,20:43:53,S001,Downtown,P1016,Orange Juice 1L,Beverages,1,3.85,5,3.66,Gift Card,Member,C109
+T8001140,2024-11-20,20:44:37,S004,East Market,P1027,Olive Oil 1L,Pantry,1,11.41,5,10.84,Cash,Non-Member,C111
+T8001141,2024-11-20,20:45:26,S001,Downtown,P1007,Bagels 6pk,Bakery,4,4.92,10,17.71,Mobile Wallet,Member,C103
+T8001142,2024-11-20,20:45:34,S005,Southgate,P1026,Rice 2kg,Pantry,3,6.82,0,20.46,Gift Card,Member,C119
+T8001143,2024-11-20,20:46:58,S003,North Plaza,P1037,Frozen Veggies 1kg,Frozen,1,5.14,5,4.88,Gift Card,Member,C110
+T8001144,2024-11-20,20:47:50,S002,Westside Mall,P1023,Mixed Nuts 250g,Snacks,3,8.71,20,20.90,Debit Card,Non-Member,C101
+T8001145,2024-11-20,20:47:59,S005,Southgate,P1031,Laundry Detergent 2L,Household,4,14.77,10,53.17,Credit Card,Member,C120
+T8001146,2024-11-20,20:49:10,S003,North Plaza,P1003,Greek Yogurt 500g,Dairy,2,4.00,0,8.00,Credit Card,Member,C104
+T8001147,2024-11-20,20:49:37,S005,Southgate,P1009,Apples 1kg,Produce,1,3.11,0,3.11,Debit Card,Non-Member,C103
+T8001148,2024-11-20,20:49:55,S004,East Market,P1024,Cookies 300g,Snacks,3,4.26,10,11.50,Cash,Member,C119
+T8001149,2024-11-20,20:50:54,S003,North Plaza,P1014,Salmon Fillet 500g,Seafood,4,15.77,10,56.77,Mobile Wallet,Member,C111
+T8001150,2024-11-20,20:51:09,S001,Downtown,P1002,Cheddar Cheese 200g,Dairy,2,6.02,25,9.03,Debit Card,Member,C115
+T8001151,2024-11-20,20:51:44,S005,Southgate,P1010,Tomatoes 1kg,Produce,2,3.36,0,6.72,Mobile Wallet,Non-Member,C101
+T8001152,2024-11-20,20:51:56,S003,North Plaza,P1003,Greek Yogurt 500g,Dairy,2,4.37,0,8.74,Gift Card,Member,C107
+T8001153,2024-11-20,20:51:58,S001,Downtown,P1017,Cola 2L,Beverages,4,3.02,0,12.08,Credit Card,Member,C102
+T8001154,2024-11-20,20:52:14,S003,North Plaza,P1020,Green Tea 25 bags,Beverages,1,4.94,0,4.94,Debit Card,Non-Member,C107
+T8001155,2024-11-20,20:52:54,S004,East Market,P1012,Chicken Breast 1kg,Meat,1,10.97,5,10.42,Debit Card,Non-Member,C115
+T8001156,2024-11-20,20:53:40,S001,Downtown,P1031,Laundry Detergent 2L,Household,5,12.92,5,61.37,Debit Card,Member,C103
+T8001157,2024-11-20,20:55:45,S003,North Plaza,P1018,Mineral Water 1.5L,Beverages,2,1.21,15,2.06,Credit Card,Member,C114
+T8001158,2024-11-20,20:56:06,S001,Downtown,P1013,Ground Beef 1kg,Meat,1,9.04,25,6.78,Gift Card,Member,C114
+T8001159,2024-11-20,20:56:12,S002,Westside Mall,P1015,Shrimp 500g,Seafood,3,13.62,0,40.86,Credit Card,Member,C102
+T8001160,2024-11-20,20:58:23,S003,North Plaza,P1001,Whole Milk 1L,Dairy,3,3.37,0,10.11,Gift Card,Member,C107
+T8001161,2024-11-20,20:58:32,S001,Downtown,P1021,Potato Chips 150g,Snacks,3,3.08,0,9.24,Credit Card,Member,C105
+T8001162,2024-11-20,20:59:51,S001,Downtown,P1017,Cola 2L,Beverages,5,2.85,10,12.83,Mobile Wallet,Member,C119
+T8001163,2024-11-20,21:00:12,S002,Westside Mall,P1034,Hand Soap 300ml,Personal Care,3,3.64,0,10.92,Mobile Wallet,Non-Member,C116
+T8001164,2024-11-20,21:00:47,S001,Downtown,P1035,Frozen Pizza,Frozen,3,7.32,0,21.96,Mobile Wallet,Non-Member,C110
+T8001165,2024-11-20,21:00:52,S004,East Market,P1005,White Bread Loaf,Bakery,1,2.32,20,1.86,Debit Card,Member,C101
+T8001166,2024-11-20,21:01:14,S004,East Market,P1007,Bagels 6pk,Bakery,1,5.00,5,4.75,Mobile Wallet,Member,C107
+T8001167,2024-11-20,21:01:43,S003,North Plaza,P1005,White Bread Loaf,Bakery,6,2.51,10,13.55,Mobile Wallet,Member,C119
+T8001168,2024-11-20,21:02:23,S002,Westside Mall,P1033,Shampoo 400ml,Personal Care,2,7.62,0,15.24,Mobile Wallet,Non-Member,C102
+T8001169,2024-11-20,21:02:35,S003,North Plaza,P1007,Bagels 6pk,Bakery,4,5.30,0,21.20,Gift Card,Member,C114
+T8001170,2024-11-20,21:03:07,S003,North Plaza,P1020,Green Tea 25 bags,Beverages,1,4.27,0,4.27,Cash,Member,C113
+T8001171,2024-11-20,21:03:52,S004,East Market,P1014,Salmon Fillet 500g,Seafood,3,16.25,5,46.31,Gift Card,Member,C111
+T8001172,2024-11-20,21:04:25,S003,North Plaza,P1024,Cookies 300g,Snacks,2,4.55,0,9.10,Mobile Wallet,Non-Member,C106
+T8001173,2024-11-20,21:04:27,S005,Southgate,P1019,Coffee Beans 500g,Beverages,3,14.06,0,42.18,Gift Card,Non-Member,C114
+T8001174,2024-11-20,21:05:28,S001,Downtown,P1004,Butter 250g,Dairy,4,4.90,0,19.60,Mobile Wallet,Non-Member,C102
+T8001175,2024-11-20,21:05:35,S002,Westside Mall,P1019,Coffee Beans 500g,Beverages,1,11.76,5,11.17,Gift Card,Member,C108
+T8001176,2024-11-20,21:05:56,S002,Westside Mall,P1026,Rice 2kg,Pantry,2,6.46,5,12.27,Credit Card,Member,C101
+T8001177,2024-11-20,21:07:04,S001,Downtown,P1001,Whole Milk 1L,Dairy,4,3.62,5,13.76,Gift Card,Non-Member,C116
+T8001178,2024-11-20,21:07:29,S005,Southgate,P1022,Chocolate Bar,Snacks,3,1.99,15,5.07,Gift Card,Member,C113
+T8001179,2024-11-20,21:07:50,S001,Downtown,P1007,Bagels 6pk,Bakery,1,4.94,0,4.94,Debit Card,Member,C107
+T8001180,2024-11-20,21:08:26,S002,Westside Mall,P1013,Ground Beef 1kg,Meat,2,9.66,0,19.32,Gift Card,Member,C117
+T8001181,2024-11-20,21:08:39,S004,East Market,P1015,Shrimp 500g,Seafood,1,11.41,20,9.13,Gift Card,Member,C118
+T8001182,2024-11-20,21:09:29,S003,North Plaza,P1005,White Bread Loaf,Bakery,1,2.32,0,2.32,Debit Card,Member,C106
+T8001183,2024-11-20,21:09:34,S003,North Plaza,P1039,Cereal 500g,Pantry,2,5.65,15,9.61,Debit Card,Non-Member,C119
+T8001184,2024-11-20,21:10:06,S005,Southgate,P1034,Hand Soap 300ml,Personal Care,1,3.21,15,2.73,Credit Card,Non-Member,C108
+T8001185,2024-11-20,21:12:24,S003,North Plaza,P1040,Honey 500g,Pantry,1,8.39,15,7.13,Debit Card,Member,C115
+T8001186,2024-11-20,21:12:31,S003,North Plaza,P1039,Cereal 500g,Pantry,5,4.80,0,24.00,Mobile Wallet,Non-Member,C112
+T8001187,2024-11-20,21:13:18,S001,Downtown,P1005,White Bread Loaf,Bakery,3,2.56,0,7.68,Debit Card,Member,C109
+T8001188,2024-11-20,21:13:19,S001,Downtown,P1029,Dish Soap 750ml,Household,2,3.88,5,7.37,Gift Card,Member,C108
+T8001189,2024-11-20,21:13:27,S001,Downtown,P1017,Cola 2L,Beverages,2,2.56,0,5.12,Credit Card,Member,C103
+T8001190,2024-11-20,21:14:39,S004,East Market,P1039,Cereal 500g,Pantry,2,5.67,0,11.34,Gift Card,Member,C115
+T8001191,2024-11-20,21:15:34,S003,North Plaza,P1015,Shrimp 500g,Seafood,1,12.43,0,12.43,Mobile Wallet,Non-Member,C102
+T8001192,2024-11-20,21:17:07,S004,East Market,P1029,Dish Soap 750ml,Household,1,4.70,10,4.23,Cash,Member,C116
+T8001193,2024-11-20,21:17:46,S004,East Market,P1008,Bananas 1kg,Produce,1,1.18,0,1.18,Credit Card,Member,C119
+T8001194,2024-11-20,21:18:28,S004,East Market,P1017,Cola 2L,Beverages,1,2.51,0,2.51,Credit Card,Non-Member,C116
+T8001195,2024-11-20,21:18:56,S003,North Plaza,P1020,Green Tea 25 bags,Beverages,1,4.22,0,4.22,Gift Card,Member,C101
+T8001196,2024-11-20,21:19:06,S003,North Plaza,P1027,Olive Oil 1L,Pantry,5,11.29,10,50.81,Mobile Wallet,Non-Member,C109
+T8001197,2024-11-20,21:20:58,S001,Downtown,P1019,Coffee Beans 500g,Beverages,3,11.77,0,35.31,Credit Card,Member,C118
+T8001198,2024-11-20,21:21:18,S002,Westside Mall,P1025,Pasta 500g,Pantry,2,2.19,25,3.29,Debit Card,Non-Member,C118
+T8001199,2024-11-20,21:21:45,S002,Westside Mall,P1016,Orange Juice 1L,Beverages,4,4.05,0,16.20,Debit Card,Member,C113
+T8001200,2024-11-20,21:22:43,S001,Downtown,P1038,Eggs 12pk,Dairy,5,5.28,0,26.40,Credit Card,Member,C105
+T8001201,2024-11-20,21:23:20,S002,Westside Mall,P1035,Frozen Pizza,Frozen,1,7.17,0,7.17,Mobile Wallet,Member,C105
+T8001202,2024-11-20,21:23:37,S004,East Market,P1011,Spinach 250g,Produce,1,2.31,25,1.73,Credit Card,Member,C115
+T8001203,2024-11-20,21:23:39,S003,North Plaza,P1040,Honey 500g,Pantry,2,8.83,0,17.66,Gift Card,Member,C107
+T8001204,2024-11-20,21:23:44,S003,North Plaza,P1028,Tomato Sauce 500g,Pantry,3,3.07,5,8.75,Mobile Wallet,Member,C108
+T8001205,2024-11-20,21:24:22,S003,North Plaza,P1009,Apples 1kg,Produce,3,3.08,0,9.24,Credit Card,Non-Member,C107
+T8001206,2024-11-20,21:25:04,S005,Southgate,P1008,Bananas 1kg,Produce,4,1.21,0,4.84,Debit Card,Non-Member,C101
+T8001207,2024-11-20,21:25:07,S002,Westside Mall,P1018,Mineral Water 1.5L,Beverages,2,1.19,5,2.26,Debit Card,Member,C113
+T8001208,2024-11-20,21:25:19,S002,Westside Mall,P1030,Paper Towels 6pk,Household,1,8.55,0,8.55,Cash,Non-Member,C101
+T8001209,2024-11-20,21:27:04,S005,Southgate,P1037,Frozen Veggies 1kg,Frozen,1,5.03,0,5.03,Gift Card,Member,C105
+T8001210,2024-11-20,21:27:56,S005,Southgate,P1027,Olive Oil 1L,Pantry,1,10.96,5,10.41,Debit Card,Non-Member,C112
+T8001211,2024-11-20,21:28:46,S005,Southgate,P1018,Mineral Water 1.5L,Beverages,6,1.12,0,6.72,Credit Card,Non-Member,C102
+T8001212,2024-11-20,21:29:13,S004,East Market,P1021,Potato Chips 150g,Snacks,2,3.02,10,5.44,Gift Card,Member,C115
+T8001213,2024-11-20,21:29:56,S004,East Market,P1022,Chocolate Bar,Snacks,4,2.26,20,7.23,Mobile Wallet,Member,C111
+T8001214,2024-11-20,21:30:28,S003,North Plaza,P1012,Chicken Breast 1kg,Meat,1,12.91,0,12.91,Gift Card,Member,C103
+T8001215,2024-11-20,21:30:53,S001,Downtown,P1009,Apples 1kg,Produce,2,2.91,0,5.82,Gift Card,Member,C116
+T8001216,2024-11-20,21:31:27,S003,North Plaza,P1013,Ground Beef 1kg,Meat,3,8.59,5,24.48,Cash,Member,C109
+T8001217,2024-11-20,21:32:05,S005,Southgate,P1021,Potato Chips 150g,Snacks,2,2.94,15,5.00,Mobile Wallet,Non-Member,C110
+T8001218,2024-11-20,21:33:27,S001,Downtown,P1001,Whole Milk 1L,Dairy,1,3.62,5,3.44,Debit Card,Member,C119
+T8001219,2024-11-20,21:33:49,S001,Downtown,P1016,Orange Juice 1L,Beverages,3,4.11,5,11.71,Gift Card,Member,C118
+T8001220,2024-11-20,21:33:58,S004,East Market,P1040,Honey 500g,Pantry,2,8.62,5,16.38,Gift Card,Member,C120
+T8001221,2024-11-20,21:34:36,S004,East Market,P1033,Shampoo 400ml,Personal Care,2,7.06,0,14.12,Cash,Member,C105
+T8001222,2024-11-20,21:35:02,S002,Westside Mall,P1026,Rice 2kg,Pantry,1,6.35,5,6.03,Debit Card,Member,C112
+T8001223,2024-11-20,21:35:23,S004,East Market,P1010,Tomatoes 1kg,Produce,2,3.65,0,7.30,Credit Card,Member,C119
+T8001224,2024-11-20,21:35:43,S001,Downtown,P1008,Bananas 1kg,Produce,1,1.37,0,1.37,Debit Card,Non-Member,C118
+T8001225,2024-11-20,21:36:11,S004,East Market,P1018,Mineral Water 1.5L,Beverages,2,1.28,0,2.56,Debit Card,Member,C116
+T8001226,2024-11-20,21:37:12,S001,Downtown,P1013,Ground Beef 1kg,Meat,3,9.03,25,20.32,Credit Card,Non-Member,C115
+T8001227,2024-11-20,21:37:13,S005,Southgate,P1020,Green Tea 25 bags,Beverages,5,4.22,0,21.10,Credit Card,Member,C111
+T8001228,2024-11-20,21:37:41,S003,North Plaza,P1013,Ground Beef 1kg,Meat,1,9.92,0,9.92,Credit Card,Member,C106
+T8001229,2024-11-20,21:37:53,S001,Downtown,P1004,Butter 250g,Dairy,1,5.29,20,4.23,Credit Card,Member,C105
+T8001230,2024-11-20,21:37:58,S003,North Plaza,P1031,Laundry Detergent 2L,Household,1,13.03,0,13.03,Mobile Wallet,Member,C120
+T8001231,2024-11-20,21:38:05,S003,North Plaza,P1008,Bananas 1kg,Produce,6,1.23,15,6.27,Gift Card,Member,C104
+T8001232,2024-11-20,21:38:33,S004,East Market,P1013,Ground Beef 1kg,Meat,1,9.94,5,9.44,Gift Card,Member,C117
+T8001233,2024-11-20,21:38:46,S005,Southgate,P1031,Laundry Detergent 2L,Household,2,13.98,10,25.16,Debit Card,Member,C110
+T8001234,2024-11-20,21:38:53,S001,Downtown,P1007,Bagels 6pk,Bakery,3,5.08,0,15.24,Mobile Wallet,Member,C115
+T8001235,2024-11-20,21:40:26,S001,Downtown,P1025,Pasta 500g,Pantry,3,2.40,0,7.20,Credit Card,Member,C115
+T8001236,2024-11-20,21:40:40,S005,Southgate,P1034,Hand Soap 300ml,Personal Care,6,3.60,0,21.60,Debit Card,Member,C116
+T8001237,2024-11-20,21:41:43,S003,North Plaza,P1031,Laundry Detergent 2L,Household,1,13.53,25,10.15,Debit Card,Member,C110
+T8001238,2024-11-20,21:41:47,S002,Westside Mall,P1039,Cereal 500g,Pantry,3,5.30,0,15.90,Mobile Wallet,Member,C117
+T8001239,2024-11-20,21:42:06,S004,East Market,P1028,Tomato Sauce 500g,Pantry,2,3.20,5,6.08,Cash,Non-Member,C112
+T8001240,2024-11-20,21:42:16,S003,North Plaza,P1014,Salmon Fillet 500g,Seafood,3,15.31,0,45.93,Mobile Wallet,Non-Member,C115
+T8001241,2024-11-20,21:44:33,S002,Westside Mall,P1019,Coffee Beans 500g,Beverages,1,14.25,10,12.83,Gift Card,Member,C106
+T8001242,2024-11-20,21:45:03,S001,Downtown,P1018,Mineral Water 1.5L,Beverages,2,1.33,0,2.66,Gift Card,Non-Member,C113
+T8001243,2024-11-20,21:45:08,S005,Southgate,P1013,Ground Beef 1kg,Meat,1,10.06,15,8.55,Cash,Non-Member,C118
+T8001244,2024-11-20,21:45:15,S004,East Market,P1007,Bagels 6pk,Bakery,3,4.67,0,14.01,Mobile Wallet,Member,C112
+T8001245,2024-11-20,21:46:12,S004,East Market,P1037,Frozen Veggies 1kg,Frozen,4,4.72,20,15.10,Credit Card,Member,C114
+T8001246,2024-11-20,21:46:18,S003,North Plaza,P1017,Cola 2L,Beverages,2,2.98,0,5.96,Gift Card,Non-Member,C114
+T8001247,2024-11-20,21:46:23,S003,North Plaza,P1039,Cereal 500g,Pantry,3,5.38,10,14.53,Mobile Wallet,Member,C108
+T8001248,2024-11-20,21:50:43,S002,Westside Mall,P1032,Toothpaste 100ml,Personal Care,4,4.08,0,16.32,Gift Card,Non-Member,C107
+T8001249,2024-11-20,21:51:37,S001,Downtown,P1014,Salmon Fillet 500g,Seafood,3,14.53,20,34.87,Credit Card,Member,C117
+T8001250,2024-11-20,21:52:55,S001,Downtown,P1023,Mixed Nuts 250g,Snacks,2,8.47,5,16.09,Mobile Wallet,Member,C104
+T8001251,2024-11-20,21:53:18,S002,Westside Mall,P1009,Apples 1kg,Produce,3,3.20,15,8.16,Debit Card,Member,C119
+T8001252,2024-11-20,21:53:28,S002,Westside Mall,P1019,Coffee Beans 500g,Beverages,2,12.44,0,24.88,Credit Card,Non-Member,C112
+T8001253,2024-11-20,21:53:49,S003,North Plaza,P1036,Ice Cream 1L,Frozen,3,5.50,0,16.50,Cash,Member,C115
+T8001254,2024-11-20,21:54:39,S003,North Plaza,P1018,Mineral Water 1.5L,Beverages,2,1.11,5,2.11,Mobile Wallet,Member,C104
+T8001255,2024-11-20,21:54:57,S002,Westside Mall,P1017,Cola 2L,Beverages,1,2.58,20,2.06,Gift Card,Non-Member,C115
+T8001256,2024-11-20,21:57:13,S002,Westside Mall,P1035,Frozen Pizza,Frozen,1,7.34,0,7.34,Credit Card,Member,C111
+T8001257,2024-11-20,21:58:42,S002,Westside Mall,P1019,Coffee Beans 500g,Beverages,4,12.88,0,51.52,Mobile Wallet,Member,C101
+T8001258,2024-11-20,21:59:37,S001,Downtown,P1009,Apples 1kg,Produce,1,3.10,0,3.10,Debit Card,Non-Member,C103
+T8001259,2024-11-20,21:59:38,S002,Westside Mall,P1034,Hand Soap 300ml,Personal Care,1,3.15,20,2.52,Gift Card,Non-Member,C107
